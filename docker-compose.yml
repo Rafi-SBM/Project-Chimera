@@ -1,0 +1,66 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_DB: chimera
+      POSTGRES_USER: chimera
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-chimera-local-only}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - chimera_postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U chimera -d chimera"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "127.0.0.1:56379:6379"
+    volumes:
+      - chimera_redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["local-model"]
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - chimera_ollama:/root/.ollama
+  backend:
+    profiles: ["app"]
+    build: .
+    env_file: .env
+    environment:
+      APP_ENV: production
+      AUTO_CREATE_DB_SCHEMA: "false"
+      DATABASE_URL: postgresql+psycopg://chimera:${POSTGRES_PASSWORD:-chimera-local-only}@postgres:5432/chimera
+      REDIS_URL: redis://redis:6379/0
+      WORKFLOW_CHECKPOINTER: postgres
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      OLLAMA_BASE_URL: http://ollama:11434
+      PORT: "8000"
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+  frontend:
+    profiles: ["app"]
+    build:
+      context: frontend
+      args:
+        NEXT_PUBLIC_BACKEND_URL: http://localhost:8000
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on: [backend]
+volumes:
+  chimera_postgres:
+  chimera_redis:
+  chimera_ollama:

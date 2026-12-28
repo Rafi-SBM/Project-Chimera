@@ -1,0 +1,190 @@
+{
+  "question": "How does microgravity affect bone loss in mice?",
+  "persona": "Research Scientist",
+  "seconds": 97.116,
+  "cached_answer": false,
+  "roles": [
+    "orchestrator",
+    "nasa_data",
+    "librarian",
+    "cartographer",
+    "analyst",
+    "communicator",
+    "reviewer",
+    "auditor"
+  ],
+  "expected_no_evidence": false,
+  "source_pmids": [
+    "31036903",
+    "37880864",
+    "40138271",
+    "23637819"
+  ],
+  "audit": {
+    "grounding_score": 1.0,
+    "is_grounded": true,
+    "needs_correction": false,
+    "reflexion_note": "Every checked claim has a model-selected, exact source quote. This is automated source-support checking, not independent scientific validation.",
+    "audit_status": "PASSED",
+    "claim_checks": [
+      {
+        "claim_id": "C1",
+        "source_id": "S3",
+        "evidence_id": "S3:E4",
+        "original_evidence_id": "S3:E4",
+        "model_supported": true,
+        "quote": "cortical bone loss occurring in the femur, but not in L2 vertebrae.",
+        "supported": true
+      },
+      {
+        "claim_id": "C2",
+        "source_id": "S4",
+        "evidence_id": "S4:E6",
+        "original_evidence_id": "S4:E6",
+        "model_supported": true,
+        "quote": "TRAP-positive osteoclast-covered trabecular bone surfaces also increased in microgravity by 170% (p = 0.004), indicating osteoclastic bone degeneration.",
+        "supported": true
+      },
+      {
+        "claim_id": "C3",
+        "source_id": "S3",
+        "evidence_id": "S3:E5",
+        "original_evidence_id": "S3:E5",
+        "model_supported": true,
+        "quote": "The lack of bone degenerative effects in the spine in combination with same-animal paired losses in the femur suggests that space radiation levels in Low Earth Orbit or other systemic stresses are not likely to",
+        "supported": true
+      }
+    ],
+    "score_basis": "claims_with_valid_source_quotes",
+    "generation_metrics": {
+      "input_tokens": 2402,
+      "cached_input_tokens": 2119,
+      "output_tokens": 251,
+      "model_load_ms": 27.303,
+      "prompt_eval_ms": 2169.829,
+      "generation_ms": 18690.784,
+      "total_ms": 20970.675
+    },
+    "identity_verification": "verified"
+  },
+  "retrieval": {
+    "strategy": "graph_rrf_rerank",
+    "graph_candidates": 32,
+    "reranked_candidates": 20,
+    "reranker_cache_hits": 0,
+    "best_reranker_score": 7.055596351623535,
+    "minimum_reranker_score": -5.0,
+    "relevance_rejections": 1,
+    "rejection_reason": null,
+    "timings": {
+      "bm25_ms": 799.5481669786386,
+      "dense_ms": 1952.147958043497,
+      "graph_ms": 883.7395419832319,
+      "fusion_ms": 4.3431249796412885,
+      "rerank_ms": 1103.311292012222
+    },
+    "semantic_candidates": 26,
+    "keyword_candidates": 37,
+    "phrase_candidates": 0,
+    "fused_candidates": 79,
+    "returned": 19,
+    "reranking_enabled": true,
+    "matched_entities": [
+      {
+        "id": "gene:mice",
+        "name": "MICE"
+      },
+      {
+        "id": "organism:mice",
+        "name": "Mice"
+      }
+    ],
+    "communities": [
+      {
+        "id": 6,
+        "entities": [
+          "Bone and Bones",
+          "Calcium",
+          "Calcium",
+          "Bone Density",
+          "Bone Resorption",
+          "Stress, Mechanical",
+          "Osteoporosis",
+          "Femur"
+        ],
+        "method": "Louvain on publication/entity edges"
+      },
+      {
+        "id": 7,
+        "entities": [
+          "Adult",
+          "Rats",
+          "Weightlessness",
+          "Time Factors",
+          "Humans",
+          "Rats",
+          "Adaptation, Physiological",
+          "Middle Aged"
+        ],
+        "method": "Louvain on publication/entity edges"
+      },
+      {
+        "id": 2,
+        "entities": [
+          "Tissue",
+          "Cells, Cultured",
+          "Tissues",
+          "apoptosis",
+          "Cell Differentiation",
+          "Signal Transduction",
+          "Cell Proliferation",
+          "Cell Line"
+        ],
+        "method": "Louvain on publication/entity edges"
+      }
+    ],
+    "graph_nodes": 53936,
+    "graph_edges": 222465,
+    "community_count": 709,
+    "method": "two-hop graph expansion + Louvain community retrieval",
+    "identity_counts": {
+      "verified": 19
+    }
+  },
+  "persona_synthesis": {
+    "status": "generated",
+    "objective": "Prioritize study design, organisms, exposure conditions, biological mechanisms, conflicting evidence, and experiments needed to resolve uncertainty. Retain relevant scientific terminology.",
+    "origin": "analyst"
+  },
+  "generation_metrics": {
+    "analyst": {
+      "input_tokens": 3212,
+      "cached_input_tokens": 4,
+      "output_tokens": 189,
+      "model_load_ms": 77.029,
+      "prompt_eval_ms": 22953.172,
+      "generation_ms": 14429.966,
+      "total_ms": 37679.216
+    },
+    "reviewer": {
+      "input_tokens": 2672,
+      "cached_input_tokens": 2117,
+      "output_tokens": 244,
+      "model_load_ms": 17.08,
+      "prompt_eval_ms": 4349.353,
+      "generation_ms": 18993.818,
+      "total_ms": 23418.803
+    },
+    "auditor": {
+      "input_tokens": 2402,
+      "cached_input_tokens": 2119,
+      "output_tokens": 251,
+      "model_load_ms": 27.303,
+      "prompt_eval_ms": 2169.829,
+      "generation_ms": 18690.784,
+      "total_ms": 20970.675
+    }
+  },
+  "errors": [],
+  "passed": true
+}

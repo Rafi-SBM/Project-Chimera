@@ -1,0 +1,74 @@
+{
+  "benchmark": "Project Chimera complete graph-hybrid retrieval",
+  "measured_at": "2026-11-01T13:31:09.922721+00:00",
+  "cache_policy": "Uncached stage bypasses result AND reranker-score caches. Score reuse and full result hits are separate stages.",
+  "graph_nodes": 53936,
+  "graph_edges": 222465,
+  "graph_communities": 709,
+  "reranker_candidate_limit": 20,
+  "reranker_max_length": 256,
+  "corpus_size": 8946,
+  "bm25_documents": 8689,
+  "semantic_search_enabled": true,
+  "reranking_enabled": true,
+  "iterations": 3,
+  "queries": [
+    "radiation oxidative stress",
+    "microgravity bone loss",
+    "plant photosynthesis spaceflight",
+    "muscle atrophy",
+    "cardiovascular system mice",
+    "immune response microgravity"
+  ],
+  "limit": 8,
+  "environment": {
+    "python": "3.12.1",
+    "embedding_device": "cpu",
+    "reranker_device": "cpu",
+    "platform": "macOS-27.0.1-arm64-arm-64bit"
+  },
+  "stages": {
+    "bm25": {
+      "samples": 18,
+      "min_ms": 5.281,
+      "p50_ms": 9.648,
+      "p95_ms": 17.396,
+      "mean_ms": 10.272,
+      "max_ms": 22.186
+    },
+    "semantic_faiss": {
+      "samples": 18,
+      "min_ms": 10.181,
+      "p50_ms": 12.117,
+      "p95_ms": 14.734,
+      "mean_ms": 12.391,
+      "max_ms": 17.792
+    },
+    "uncached_graph_hybrid_rerank": {
+      "samples": 18,
+      "min_ms": 410.715,
+      "p50_ms": 428.91,
+      "p95_ms": 458.647,
+      "mean_ms": 432.243,
+      "max_ms": 469.503
+    },
+    "hybrid_with_cached_reranker_scores": {
+      "samples": 18,
+      "min_ms": 20.109,
+      "p50_ms": 45.257,
+      "p95_ms": 48.398,
+      "mean_ms": 41.795,
+      "max_ms": 48.757
+    },
+    "retrieval_cache_hit": {
+      "samples": 18,
+      "min_ms": 0.483,
+      "p50_ms": 0.597,
+      "p95_ms": 0.881,
+      "mean_ms": 0.638,
+      "max_ms": 0.924
+    }
+  },
+  "sub_50_ms_uncached_p95": false,
+  "sub_50_ms_cache_p95": true
+}

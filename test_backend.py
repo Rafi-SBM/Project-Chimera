@@ -6,6 +6,7 @@ import requests
 import json
 
 API_URL = "http://localhost:8000"
+__test__ = False
 
 def test_health():
     """Test health endpoint"""

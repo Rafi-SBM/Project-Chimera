@@ -1,0 +1,29 @@
+{
+  "scope": "Synthetic repeated-source prefix microbenchmark; not a full research run",
+  "samples": [
+    {
+      "role": "analyst",
+      "wall_seconds": 15.431,
+      "response": "{\"organism\":\"mice\"}",
+      "thinking_characters": 0,
+      "load_duration_seconds": 7.287,
+      "prompt_eval_duration_seconds": 7.534,
+      "eval_duration_seconds": 0.464,
+      "prompt_eval_count": 1165,
+      "eval_count": 8,
+      "done_reason": "stop"
+    },
+    {
+      "role": "reviewer",
+      "wall_seconds": 0.807,
+      "response": "{\"organism\":\"mice\"}",
+      "thinking_characters": 0,
+      "load_duration_seconds": 0.019,
+      "prompt_eval_duration_seconds": 0.251,
+      "eval_duration_seconds": 0.493,
+      "prompt_eval_count": 1165,
+      "eval_count": 8,
+      "done_reason": "stop"
+    }
+  ]
+}

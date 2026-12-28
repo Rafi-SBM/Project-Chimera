@@ -1,30 +1,71 @@
+# Prepared for later deployment. Creating these resources incurs hosting charges.
 services:
-  # Backend API Service
   - type: web
     name: chimera-backend-api
-    env: python
+    runtime: python
     region: oregon
-    plan: free
-    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
-    startCommand: cd backend && uvicorn main_agents:app --host 0.0.0.0 --port $PORT
+    plan: 2c-4g
+    buildCommand: pip install -r requirements.txt && python scripts/prepare_runtime.py --warm-models
+    preDeployCommand: python -m alembic upgrade head
+    startCommand: python -m uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /livez
     envVars:
       - key: PYTHON_VERSION
-        value: 3.11.9
-      - key: GOOGLE_API_KEY
-        sync: false
-      - key: JWT_SECRET_KEY
+        value: 3.12.12
+      - key: SECRET_KEY
         generateValue: true
-      - key: JWT_ALGORITHM
-        value: HS256
-  
-  # Frontend Static Site
+      - key: APP_ENV
+        value: production
+      - key: AUTO_CREATE_DB_SCHEMA
+        value: "false"
+      - key: DATABASE_URL
+        fromDatabase: {name: chimera-postgres, property: connectionString}
+      - key: REDIS_URL
+        fromService: {name: chimera-redis, type: keyvalue, property: connectionString}
+      - key: WORKFLOW_CHECKPOINTER
+        value: postgres
+      - key: CORS_ORIGINS
+        sync: false
+      - key: LLM_PROVIDER
+        value: omniroute
+      - key: OMNIROUTE_BASE_URL
+        sync: false
+      - key: OMNIROUTE_API_KEY
+        sync: false
+      - key: OMNIROUTE_MODEL
+        sync: false
+      - key: ENABLE_OLLAMA_FALLBACK
+        value: "false"
+      - key: ALLOW_LIVE_NASA_FETCH
+        value: "true"
+      - key: ENABLE_LANGFUSE
+        value: "false"
+      - key: FAISS_INDEX_DIR
+        value: data/faiss_index_broad
+      - key: HF_HOME
+        value: /opt/render/project/src/.cache/huggingface
+  - type: keyvalue
+    name: chimera-redis
+    region: oregon
+    plan: starter
+    ipAllowList: []
   - type: web
     name: chimera-frontend
-    env: static
+    runtime: node
     region: oregon
-    plan: free
-    buildCommand: cd frontend-react && npm install && npm run build
-    staticPublishPath: frontend-react/dist
+    plan: 0.5c-512mb
+    buildCommand: cd frontend && npm ci && npm run build
+    startCommand: cd frontend && npm start -- --port $PORT
     envVars:
-      - key: VITE_BACKEND_URL
-        value: https://chimera-backend-api.onrender.com
+      - key: NODE_VERSION
+        value: "22"
+      - key: NEXT_PUBLIC_BACKEND_URL
+        sync: false
+
+databases:
+  - name: chimera-postgres
+    region: oregon
+    plan: basic-256mb
+    databaseName: chimera
+    user: chimera
+    ipAllowList: []

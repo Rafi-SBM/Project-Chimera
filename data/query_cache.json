@@ -1,0 +1,260 @@
+{
+  "7d31fdc2b96533089655ba8dc6f68f7b": {
+    "_meta": {
+      "cache_version": 7,
+      "persona": "Research Scientist",
+      "timestamp": "2026-09-28T16:14:52.641016Z"
+    },
+    "payload": {
+      "brief": {
+        "consensus": "Confidence: Unverified (provider unavailable) (analyzed across 50 indexed records)\n\nThe local index returned 50 records for this query [Ref-1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5460239/). The available metadata includes these relevant titles: Interplay of space radiation and microgravity in DNA damage and DNA damage response.; Synergistic Effects of Weightlessness, Isoproterenol, and Radiation on DNA Damage Response and Cytokine Production in Immune Cells; Detection of Genes in Arabidopsis thaliana L [Ref-2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6275019/). Responding to DNA Damage from Radiation and Other Stressors in Spaceflight [Ref-3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8234954/). Abstract evidence is available in the index, but no model synthesis was completed because the analysis provider was unavailable [Ref-4](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10789781/).",
+        "contradictions": "Methodological Variations Detected:\n- Contradictions were not evaluated because a verified synthesis was not completed.",
+        "knowledge_gaps": "Recommended Research Directions:\n- Retry when the analysis provider is healthy so the indexed abstracts can be synthesized.\n- Capture study design, organism, exposure duration, and control conditions for comparison.\n- Validate the query concepts (Cell, Cells, Space Radiation, radiation, space) against full-text evidence.",
+        "confidence": "Unverified (provider unavailable)",
+        "analysis_method": "Deterministic metadata fallback",
+        "review_status": "UNVERIFIED_PROVIDER_ERROR"
+      },
+      "evidence": [
+        {
+          "title": "Interplay of space radiation and microgravity in DNA damage and DNA damage response.",
+          "year": "2017",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5460239/",
+          "journal": "NPJ Microgravity"
+        },
+        {
+          "title": "Synergistic Effects of Weightlessness, Isoproterenol, and Radiation on DNA Damage Response and Cytokine Production in Immune Cells",
+          "year": "2018",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6275019/",
+          "journal": "International Journal of Molecular Sciences"
+        },
+        {
+          "title": "Detection of Genes in Arabidopsis thaliana L. Responding to DNA Damage from Radiation and Other Stressors in Spaceflight",
+          "year": "2021",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8234954/",
+          "journal": "Genes"
+        },
+        {
+          "title": "Chromosomal positioning and epigenetic architecture influence DNA methylation patterns triggered by galactic cosmic radiation",
+          "year": "2024",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10789781/",
+          "journal": "Scientific Reports"
+        },
+        {
+          "title": "Dose- and Ion-Dependent Effects in the Oxidative Stress Response to Space-Like Radiation Exposure in the Skeletal System",
+          "year": "2017",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5666799/",
+          "journal": "International Journal of Molecular Sciences"
+        },
+        {
+          "title": "Cardiovascular progenitor cells cultured aboard the International Space Station exhibit altered developmental and functional properties",
+          "year": "2018",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6062551/",
+          "journal": "NPJ Microgravity"
+        },
+        {
+          "title": "Resistance of Bacillus subtilis Spore DNA to Lethal Ionizing Radiation Damage Relies Primarily on Spore Core Components and DNA Repair, with Minor Effects of Oxygen Radical Detoxification",
+          "year": "2014",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3911009/",
+          "journal": "Applied and Environmental Microbiology"
+        },
+        {
+          "title": "Genomic stability in response to high versus low linear energy transfer radiation in Arabidopsis thaliana",
+          "year": "2014",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4033213/",
+          "journal": "Frontiers in Plant Science"
+        }
+      ],
+      "highlighted_concepts": [
+        "radiation",
+        "space",
+        "Cell",
+        "Cells",
+        "Space Radiation"
+      ],
+      "follow_up_questions": [
+        "What methodological differences might explain the contradictory findings?",
+        "What molecular mechanisms underlie the effects on radiation?",
+        "Are there any longitudinal studies tracking long-term effects?"
+      ],
+      "persona": "Research Scientist",
+      "audit": {
+        "grounding_score": 0.0,
+        "is_grounded": false,
+        "needs_correction": false,
+        "reflexion_note": "Audit skipped because the analysis provider did not return a verified evidence synthesis.",
+        "audit_status": "UNVERIFIED"
+      }
+    }
+  },
+  "22917aac15c785a2d5a5280bf1a6117c": {
+    "_meta": {
+      "cache_version": 7,
+      "persona": "Research Scientist",
+      "timestamp": "2026-09-28T16:15:58.310758Z"
+    },
+    "payload": {
+      "brief": {
+        "consensus": "Confidence: Unverified (provider unavailable) (analyzed across 50 indexed records)\n\nThe local index returned 50 records for this query [Ref-1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4110898/). The available metadata includes these relevant titles: Fifteen days of microgravity causes growth in calvaria of mice; Microgravity Stress: Bone and Connective Tissue; Spaceflight-induced bone loss alters failure mode and reduces bending strength in murine spinal segments [Ref-2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11579474/).. Abstract evidence is available in the index, but no model synthesis was completed because the analysis provider was unavailable [Ref-3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5477841/).",
+        "contradictions": "Methodological Variations Detected:\n- Contradictions were not evaluated because a verified synthesis was not completed.",
+        "knowledge_gaps": "Recommended Research Directions:\n- Retry when the analysis provider is healthy so the indexed abstracts can be synthesized.\n- Capture study design, organism, exposure duration, and control conditions for comparison.\n- Validate the query concepts (Bone, Microgravity, bone, microgravity) against full-text evidence.",
+        "confidence": "Unverified (provider unavailable)",
+        "analysis_method": "Deterministic metadata fallback",
+        "review_status": "UNVERIFIED_PROVIDER_ERROR"
+      },
+      "evidence": [
+        {
+          "title": "Fifteen days of microgravity causes growth in calvaria of mice",
+          "year": "2013",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4110898/",
+          "journal": "Bone"
+        },
+        {
+          "title": "Microgravity Stress: Bone and Connective Tissue",
+          "year": "2024",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11579474/",
+          "journal": "Scientific Reports"
+        },
+        {
+          "title": "Spaceflight-induced bone loss alters failure mode and reduces bending strength in murine spinal segments.",
+          "year": "2015",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5477841/",
+          "journal": "Journal of orthopaedic research : official publication of the Orthopaedic Research Society"
+        },
+        {
+          "title": "Microgravity induces pelvic bone loss through osteoclastic activity, osteocytic osteolysis, and osteoblastic cell cycle inhibition by CDKN1a/p21",
+          "year": "2013",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3630201/",
+          "journal": "PLoS ONE"
+        },
+        {
+          "title": "Stem Cell Health and Tissue Regeneration in Microgravity",
+          "year": "2025",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988870/",
+          "journal": "International Journal of Molecular Sciences"
+        },
+        {
+          "title": "37-day microgravity exposure in 16-week female C57BL/6J mice is associated with bone loss specific to weight-bearing skeletal sites.",
+          "year": "2025",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11940681/",
+          "journal": "PLOS One"
+        },
+        {
+          "title": "Prolonged Exposure to Microgravity Reduces Cardiac Contractility and Initiates Remodeling in Drosophila",
+          "year": "2020",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7787258/",
+          "journal": "Cell reports"
+        },
+        {
+          "title": "Simulated microgravity induces regionally distinct neurovascular and structural remodeling of skeletal muscle and cutaneous arteries in the rat",
+          "year": "2020",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7339929/",
+          "journal": "Frontiers in Physiology"
+        }
+      ],
+      "highlighted_concepts": [
+        "Bone",
+        "bone",
+        "Microgravity",
+        "microgravity"
+      ],
+      "follow_up_questions": [
+        "What methodological differences might explain the contradictory findings?",
+        "What molecular mechanisms underlie the effects on Bone?",
+        "Are there any longitudinal studies tracking long-term effects?"
+      ],
+      "persona": "Research Scientist",
+      "audit": {
+        "grounding_score": 0.0,
+        "is_grounded": false,
+        "needs_correction": false,
+        "reflexion_note": "Audit skipped because the analysis provider did not return a verified evidence synthesis.",
+        "audit_status": "UNVERIFIED"
+      }
+    }
+  },
+  "8027a2512410530a75069ef95b37ef15": {
+    "_meta": {
+      "cache_version": 7,
+      "persona": "Research Scientist",
+      "timestamp": "2026-09-28T16:16:18.066356Z"
+    },
+    "payload": {
+      "brief": {
+        "consensus": "Confidence: Unverified (provider unavailable) (analyzed across 50 indexed records)\n\nThe local index returned 50 records for this query [Ref-1](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5460239/). The available metadata includes these relevant titles: Interplay of space radiation and microgravity in DNA damage and DNA damage response.; Chromosomal positioning and epigenetic architecture influence DNA methylation patterns triggered by galactic cosmic radiation; Synergistic Effects of Weightlessness, Isoproterenol, and Radiation on DNA Damage Response and Cytokine Production in Immune Cells [Ref-2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10789781/). Abstract evidence is available in the index, but no model synthesis was completed because the analysis provider was unavailable [Ref-3](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6275019/).",
+        "contradictions": "Methodological Variations Detected:\n- Contradictions were not evaluated because a verified synthesis was not completed.",
+        "knowledge_gaps": "Recommended Research Directions:\n- Retry when the analysis provider is healthy so the indexed abstracts can be synthesized.\n- Capture study design, organism, exposure duration, and control conditions for comparison.\n- Validate the query concepts (Space Radiation, radiation, space) against full-text evidence.",
+        "confidence": "Unverified (provider unavailable)",
+        "analysis_method": "Deterministic metadata fallback",
+        "review_status": "UNVERIFIED_PROVIDER_ERROR"
+      },
+      "evidence": [
+        {
+          "title": "Interplay of space radiation and microgravity in DNA damage and DNA damage response.",
+          "year": "2017",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5460239/",
+          "journal": "NPJ Microgravity"
+        },
+        {
+          "title": "Chromosomal positioning and epigenetic architecture influence DNA methylation patterns triggered by galactic cosmic radiation",
+          "year": "2024",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10789781/",
+          "journal": "Scientific Reports"
+        },
+        {
+          "title": "Synergistic Effects of Weightlessness, Isoproterenol, and Radiation on DNA Damage Response and Cytokine Production in Immune Cells",
+          "year": "2018",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6275019/",
+          "journal": "International Journal of Molecular Sciences"
+        },
+        {
+          "title": "Detection of Genes in Arabidopsis thaliana L. Responding to DNA Damage from Radiation and Other Stressors in Spaceflight",
+          "year": "2021",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8234954/",
+          "journal": "Genes"
+        },
+        {
+          "title": "Dose- and Ion-Dependent Effects in the Oxidative Stress Response to Space-Like Radiation Exposure in the Skeletal System",
+          "year": "2017",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5666799/",
+          "journal": "International Journal of Molecular Sciences"
+        },
+        {
+          "title": "Reactivation of Latent Epstein-Barr Virus: A Comparison after Exposure to Gamma, Proton, Carbon, and Iron Radiation",
+          "year": "2018",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6213004/",
+          "journal": "International Journal of Molecular Sciences"
+        },
+        {
+          "title": "Effect of simulated cosmic radiation on cytomegalovirus reactivation and lytic replication.",
+          "year": "2024",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11477029/",
+          "journal": "International Journal of Molecular Sciences"
+        },
+        {
+          "title": "Effects of low-dose rate \u0152\u2265-irradiation combined with simulated microgravity on markers of oxidative stress, DNA methylation potential, and remodeling in the mouse heart",
+          "year": "2017",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5498037/",
+          "journal": "PLoS ONE"
+        }
+      ],
+      "highlighted_concepts": [
+        "radiation",
+        "space",
+        "Space Radiation"
+      ],
+      "follow_up_questions": [
+        "What methodological differences might explain the contradictory findings?",
+        "What molecular mechanisms underlie the effects on radiation?",
+        "Are there any longitudinal studies tracking long-term effects?"
+      ],
+      "persona": "Research Scientist",
+      "audit": {
+        "grounding_score": 0.0,
+        "is_grounded": false,
+        "needs_correction": false,
+        "reflexion_note": "Audit skipped because the analysis provider did not return a verified evidence synthesis.",
+        "audit_status": "UNVERIFIED"
+      }
+    }
+  }
+}

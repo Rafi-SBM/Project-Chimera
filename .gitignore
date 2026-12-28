@@ -1,12 +1,9 @@
-# Markdown files
-*.md
-
 # Virtual Environment
 venv/
 env/
 ENV/
 
-# Environment Variables
+# Environment Variables (contains secrets)
 .env
 
 # Python
@@ -22,8 +19,11 @@ __pycache__/
 *.swp
 *.swo
 
-# Data files (large CSV)
+# Data files (large CSV — tracked via Git LFS or downloaded on setup)
 data/*.csv
+
+# Database files
+*.db
 
 # Streamlit cache
 .streamlit/
@@ -41,3 +41,28 @@ node_modules/
 # Build directories
 dist/
 build/
+.next/
+
+# Test reports (generated locally)
+space_biology_*_queries_report.md
+
+# Export scripts (utility, not part of app)
+export_*.py
+
+# Extras folder (interview FAQs, study notes)
+extras_a/
+
+# Local runtime and generated evidence database
+.venv/
+data/evidence.sqlite3
+data/*.building
+
+data/pubmed_records.sqlite3
+data/graph_communities.json
+
+# Over GitHub's 100 MB file limit; the app loads this data from data/runtime_bundle.tar.gz
+data/publications_expanded.json
+data/pmc_full_text_cache.json
+
+# TypeScript build cache
+*.tsbuildinfo

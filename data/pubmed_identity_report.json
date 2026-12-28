@@ -1,0 +1,1552 @@
+{
+  "checked": 8946,
+  "statuses": {
+    "verified": 8689,
+    "mismatch": 257
+  },
+  "policy": "Title similarity >= 0.90 and compatible PMCID; mismatches excluded from research briefs",
+  "mismatches": [
+    {
+      "pmid": "40243850",
+      "local_title": "Stem Cell Health and Tissue Regeneration in Microgravity",
+      "pubmed_title": "Microgravity and Cellular Biology: Insights into Cellular Responses and Implications for Human Health.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33806638",
+      "local_title": "Microgravity Reduces the Differentiation and Regenerative Potential of Embryonic Stem Cells",
+      "pubmed_title": "Selective Proliferation of Highly Functional Adipose-Derived Stem Cells in Microgravity Culture with Stirred Microspheres.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39464868",
+      "local_title": "Functional redundancy between trans-Golgi network SNARE family members in Arabidopsis thaliana.",
+      "pubmed_title": "Identification of a novel Golgi-localized putative glycosyltransferase protein in Arabidopsis thaliana.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28399805",
+      "local_title": "Root growth movements: Waving and skewing.",
+      "pubmed_title": "TNO1, a TGN-localized SNARE-interacting protein, modulates root skewing in Arabidopsis thaliana.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32047838",
+      "local_title": "Innate immune responses of Drosophila melanogaster are altered by spaceflight.",
+      "pubmed_title": "Spaceflight and simulated microgravity conditions increase virulence of Serratia marcescens in the Drosophila melanogaster infection model.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34975959",
+      "local_title": "Regulation of plant gravity sensing and signaling by the actin cytoskeleton.",
+      "pubmed_title": "Bundling up the Role of the Actin Cytoskeleton in Primary Root Growth.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39567640",
+      "local_title": "Microgravity Stress: Bone and Connective Tissue",
+      "pubmed_title": "Impact of microgravity and lunar gravity on murine skeletal and immune systems during space travel.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "27551073",
+      "local_title": "Evidence for extensive horizontal gene transfer from the draft genome of a tardigrade",
+      "pubmed_title": "Correction for Boothby et al., Evidence for extensive horizontal gene transfer from the draft genome of a tardigrade.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38796644",
+      "local_title": "Tardigrades Use Intrinsically Disordered Proteins to Survive Desiccation.",
+      "pubmed_title": "Tardigrade secretory proteins protect biological structures from desiccation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39960155",
+      "local_title": "Desiccation of Hypsibius exemplaris",
+      "pubmed_title": "Correction to: The Evolution of Temperature and Desiccation-Related Protein Families in Tardigrada Reveals a Complex Acquisition of Extremotolerance.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39566968",
+      "local_title": "The biology of tardigrade disordered proteins in extreme stress tolerance.",
+      "pubmed_title": "Possible roles of CAHS proteins from Tardigrade in osmotic stress tolerance in mammalian cells.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31844325",
+      "local_title": "Spaceflight Activates Lipotoxic Pathways in Mouse Liver",
+      "pubmed_title": "Multi-omics analysis of multiple missions to space reveal a theme of lipid dysregulation in mouse liver.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38664855",
+      "local_title": "Development and characterization of two porcine monocyte-derived macrophage cell lines.",
+      "pubmed_title": "Antiviral screening of natural, anti-inflammatory compound library against African swine fever virus.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40123744",
+      "local_title": "Effects of skeletal unloading on the antibody repertoire of tetanus toxoid and/or CpG treated C57BL/6J mice.",
+      "pubmed_title": "Preclinical development of TAK-754, a high-performance AAV8-based vector expressing coagulation factor VIII.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33870146",
+      "local_title": "GeneLab: Omics database for spaceflight experiments",
+      "pubmed_title": "NASA GeneLab RNA-seq consensus pipeline: standardized processing of short-read RNA-seq data.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31121355",
+      "local_title": "Bone remodeling is regulated by inner ear vestibular signals",
+      "pubmed_title": "The CaV1.2 L-type calcium channel regulates bone homeostasis in the middle and inner ear.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37524737",
+      "local_title": "Strategies, research priorities, and challenges for the exploration of space beyond low-Earth orbit",
+      "pubmed_title": "Paving the way to better understand the effects of prolonged spaceflight on operational performance and its neural bases.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32528506",
+      "local_title": "The Plant Health Monitoring System of the EDEN ISS Space Greenhouse in Antarctica during the 2018 experiment phase",
+      "pubmed_title": "Biomass Production of the EDEN ISS Space Greenhouse in Antarctica During the 2018 Experiment Phase.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33947809",
+      "local_title": "Microbiome metadata standards: Report of the National Microbiome Data Collaborative's workshop and follow-on activities.",
+      "pubmed_title": "Correction for Vangay et al., \"Microbiome Metadata Standards: Report of the National Microbiome Data Collaborative's Workshop and Follow-On Activities\".",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "22057319",
+      "local_title": "Extracellular nucleotides elicit cytosolic free calcium oscillations in Arabidopsis.",
+      "pubmed_title": "Release of extracellular purines from plant roots and effect on ion fluxes.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40251159",
+      "local_title": "Calcium, mechanical signaling, and tip growth",
+      "pubmed_title": "Mechanosensing antagonizes ethylene signaling to promote root gravitropism in rice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "27261066",
+      "local_title": "A ROS-assisted calcium wave dependent on AtRBOHD and TPC1 propagates the systemic response to salt stress in Arabidopsis roots",
+      "pubmed_title": "A ROS-Assisted Calcium Wave Dependent on the AtRBOHD NADPH Oxidase and TPC1 Cation Channel Propagates the Systemic Response to Salt Stress.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32938754",
+      "local_title": "ROS, calcium and electric signals: Key mediators of rapid systemic signaling in plants",
+      "pubmed_title": "Vascular Bundles Mediate Systemic Reactive Oxygen Signaling during Light Stress.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39994230",
+      "local_title": "Glutamate triggers long-distance, calcium-based plant defense signaling.",
+      "pubmed_title": "Glutathione triggers leaf-to-leaf, calcium-based plant defense signaling.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39833543",
+      "local_title": "Hindlimb Unloading: Rodent Analog for Microgravity",
+      "pubmed_title": "Single-cell RNA sequencing of the carotid artery and femoral artery of rats exposed to hindlimb unloading.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "25565653",
+      "local_title": "Skeletal tissue regulation by catalase over-expression in mitochondria",
+      "pubmed_title": "The role of alterations in mitochondrial dynamics and PGC-1\u03b1 over-expression in fast muscle atrophy following hindlimb unloading.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40295272",
+      "local_title": "Yeast in Space",
+      "pubmed_title": "Cryptococcus albidus meningitis: A case report and literature review.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39962314",
+      "local_title": "Endocrine Effects of Space Flight",
+      "pubmed_title": "Behavioral and multiomics analysis of 3D clinostat simulated microgravity effect in mice focusing on the central nervous system.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35630155",
+      "local_title": "Role of shear stress on renal proximal tubular cells for nephrotoxicity assays",
+      "pubmed_title": "Three-Dimensional Kidney-on-a-Chip Assessment of Contrast-Induced Kidney Injury: Osmolality and Viscosity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39418011",
+      "local_title": "Bone hemodynamic responses to changes in external pressure.",
+      "pubmed_title": "The Effect of Different Concentrations of Epinephrine in Otoendoscopic Surgery on Surgical Field Clarity: A Double-Blind, Randomized Study.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28962911",
+      "local_title": "Back pain in space and post-flight spine injury: Mechanisms and countermeasure development",
+      "pubmed_title": "From the international space station to the clinic: how prolonged unloading may disrupt lumbar spine stability.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36950655",
+      "local_title": "Oxygen dependency of germinating Brassica seeds.",
+      "pubmed_title": "Amelioration of the physio-biochemical responses to salinity stress and computing the primary germination index components in cauliflower on seed priming.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "23112188",
+      "local_title": "Expression and characterization of the bacterial mechanosensitive channel MscS in Xenopus laevis oocytes",
+      "pubmed_title": "MscS-Like10 is a stretch-activated ion channel from Arabidopsis thaliana with a preference for anions.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "29561262",
+      "local_title": "United in Diversity: Mechanosensitive Ion Channels in Plants",
+      "pubmed_title": "The signaling lipid sphingosine 1-phosphate regulates mechanical pain.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39342744",
+      "local_title": "Hyperoxia inhibits T cell activation in mice",
+      "pubmed_title": "Over-activation of iNKT cells aggravate lung injury in bronchopulmonary dysplasia mice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30771686",
+      "local_title": "n-3 Polyunsaturated fatty acids supplementation in peripheral artery disease: the OMEGA-PAD trial",
+      "pubmed_title": "Fish Oil Increases Specialized Pro-resolving Lipid Mediators in PAD (The OMEGA-PAD II Trial).",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "26232415",
+      "local_title": "Focal enhancement of the skeleton to exercise correlates to mesenchymal stem cell responsivity rather than peak external forces.",
+      "pubmed_title": "Focal enhancement of the skeleton to exercise correlates with responsivity of bone marrow mesenchymal stem cells rather than peak external forces.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "27507239",
+      "local_title": "A novel phototropic response to red light is revealed in microgravity.",
+      "pubmed_title": "A novel blue-light phototropic response is revealed in roots of Arabidopsis thaliana in microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35856037",
+      "local_title": "Plant cell proliferation and growth are altered by microgravity conditions in spaceflight.",
+      "pubmed_title": "Recent transcriptomic studies to elucidate the plant adaptive response to spaceflight and to simulated space environments.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38172193",
+      "local_title": "Conducting plant experiments in space and on the Moon",
+      "pubmed_title": "Effects of altered gravity on growth and morphology in Wolffia globosa implications for bioregenerative life support systems and space-based agriculture.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36938359",
+      "local_title": "Genomic and phenotypic characterization of Burkholderia isolates from the potable water system of the International Space Station",
+      "pubmed_title": "Microbial isolation and characterization from two flex lines from the urine processor assembly onboard the international space station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40236754",
+      "local_title": "Exploration of space to achieve scientific breakthroughs",
+      "pubmed_title": "The Last Mile in Beta-Cell Replacement Therapy for Type 1 Diabetes: Time to Grow Up.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40278861",
+      "local_title": "Effects of spaceflight on the brain",
+      "pubmed_title": "Disturbances in human position sense during alterations in gravity: a parabolic flight experiment.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38202381",
+      "local_title": "Growth chambers on the International Space Station for large plants",
+      "pubmed_title": "Bread Wheat in Space Flight: Is There a Difference in Kernel Quality?",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31463387",
+      "local_title": "Auxin: Shape matters.",
+      "pubmed_title": "Turbidity matters: differential effect of a 2,4-D formulation on the structure of microbial communities from clear and turbid freshwater systems.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31805482",
+      "local_title": "Microgravity alters the expression of salivary proteins",
+      "pubmed_title": "Effects of spaceflight on the mouse submandibular gland.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38989048",
+      "local_title": "Effects of spaceflight on the mouse submandibular gland",
+      "pubmed_title": "Upregulation of Amy1 in the salivary glands of mice exposed to a lunar gravity environment using the multiple artificial gravity research system.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37449525",
+      "local_title": "The cyclic nucleotide-gated channel CNGC14 regulates root gravitropism in Arabidopsis thaliana.",
+      "pubmed_title": "The AUX1-AFB1-CNGC14 module establishes a longitudinal root surface pH profile.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37324680",
+      "local_title": "Endosidin2 targets conserved exocyst complex subunit EXO70 to inhibit exocytosis",
+      "pubmed_title": "The EXO70 inhibitor Endosidin2 alters plasma membrane protein composition in Arabidopsis roots.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39765755",
+      "local_title": "Experimental Evolution of Bacillus subtilis",
+      "pubmed_title": "Thermal Plasticity and Evolutionary Constraints in Bacillus: Implications for Climate Change Adaptation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33232584",
+      "local_title": "Organotypic 3D cell culture models: using the rotating wall vessel to study host-pathogen interactions.",
+      "pubmed_title": "3D Oral and Cervical Tissue Models for Studying Papillomavirus Host-Pathogen Interactions.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33254543",
+      "local_title": "Effects of Sex and Gender on Adaptation to Space: Immune System",
+      "pubmed_title": "Hypotheses about sub-optimal hydration in the weeks before coronavirus disease (COVID-19) as a risk factor for dying from COVID-19.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40060518",
+      "local_title": "Rapid phenotypic response of LSMMG-'primed' Candida albicans.",
+      "pubmed_title": "Candida albicans Colonization Modulates Murine Ethanol Consumption and Behavioral Responses Through Elevation of Serum Prostaglandin E2 and Impact on the Striatal Dopamine System.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40026331",
+      "local_title": "Plant growth strategies are remodeled by spaceflight",
+      "pubmed_title": "Ginsenoside Reshapes Intestinal Microecology to Alleviate Microgravity Stress.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38089794",
+      "local_title": "Spaceflight transcriptomes: unique responses to a novel environment.",
+      "pubmed_title": "Integrative transcriptomics and proteomics profiling of Arabidopsis thaliana elucidates novel mechanisms underlying spaceflight adaptation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30246146",
+      "local_title": "Fundamental plant biology enabled by the space shuttle.",
+      "pubmed_title": "Characterization of Aspergillus niger Isolated from the International Space Station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36983782",
+      "local_title": "Organ-specific remodeling of the Arabidopsis transcriptome in response to spaceflight.",
+      "pubmed_title": "Brachypodium distachyon Seedlings Display Accession-Specific Morphological and Transcriptomic Responses to the Microgravity Environment of the International Space Station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40141326",
+      "local_title": "Basal signaling regulates plant growth and development",
+      "pubmed_title": "Genome-Wide Analysis of the PERK Gene Family in Brassica napus L. and Their Potential Roles in Clubroot Disease.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37664111",
+      "local_title": "Lab-on-a-chip approaches for space-biology research.",
+      "pubmed_title": "Reviewing the state of biosensors and lab-on-a- chip technologies: opportunities for extreme environments and space exploration.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37513002",
+      "local_title": "Plant chemical genomics: gravity sensing and response.",
+      "pubmed_title": "Sequencing the Genomes of the First Terrestrial Fungal Lineages: What Have We Learned?",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30104351",
+      "local_title": "Homotypic vacuole fusion requires VTI11 and is regulated by phosphoinositides",
+      "pubmed_title": "Phosphoinositides control the localization of HOPS subunit VPS41, which together with VPS33 mediates vacuole fusion in plants.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38314043",
+      "local_title": "Influence of gonadectomy on muscle health in micro- and partial-gravity environments in rats.",
+      "pubmed_title": "Sex differences in muscle health in simulated micro- and partial-gravity environments in rats.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40297099",
+      "local_title": "The partial weight-bearing rat model using a pelvic harness does not impact stress or hindlimb blood flow.",
+      "pubmed_title": "Blood Flow Restriction Training: A Tool to Enhance Rehabilitation and Build Athlete Resiliency.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40155631",
+      "local_title": "Autophagy and its consequences for platelet biology",
+      "pubmed_title": "Identification of therapeutic targets for chronic kidney disease through Mendelian randomization analysis of druggable genes.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34925230",
+      "local_title": "Role of oestrogen receptor signaling in skeletal response to leptin in female ob/ob mice.",
+      "pubmed_title": "The Role of Estrogen Receptor \u03b1 in Response to Longitudinal Bone Growth in ob/ob Mice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36557243",
+      "local_title": "Metabolic Coupling Between Bone Marrow Adipose Tissue and Hematopoiesis",
+      "pubmed_title": "Mannose Receptor Deficiency Impacts Bone Marrow and Circulating Immune Cells during High Fat Diet Induced Obesity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40273127",
+      "local_title": "Microfluidic Device for Studying Nematodes",
+      "pubmed_title": "Development of a size-separation technique to isolate Caenorhabditis elegans embryos using mesh filters.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37494371",
+      "local_title": "Microbial existence in controlled habitats and their resistance to space conditions",
+      "pubmed_title": "Wild mouse gut microbiota limits initial tuberculosis infection in BALB/c mice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34489467",
+      "local_title": "Microbial Characteristics of ISS Environmental Surfaces",
+      "pubmed_title": "Longitudinal characterization of multispecies microbial populations recovered from spaceflight potable water.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32670208",
+      "local_title": "Characterization of Aspergillus niger Isolated from the International Space Station",
+      "pubmed_title": "Metabolomic Analysis of Aspergillus niger Isolated From the International Space Station Reveals Enhanced Production Levels of the Antioxidant Pyranonigrin A.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40297318",
+      "local_title": "Advances in Space Microbiology",
+      "pubmed_title": "MHC Diversity Across Time and Space.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40243802",
+      "local_title": "Investigation of Spaceflight Induced Changes to Astronaut Microbiomes",
+      "pubmed_title": "Molecular Mechanism of Microgravity-Induced Intestinal Flora Dysbiosis on the Abnormalities of Liver and Brain Metabolism.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37344487",
+      "local_title": "Mitigation and use of biofilms in space for the benefit of human space exploration",
+      "pubmed_title": "Microbial applications for sustainable space exploration beyond low Earth orbit.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37308480",
+      "local_title": "CubeSats for microbiology and astrobiology research",
+      "pubmed_title": "Future space experiment platforms for astrobiology and astrochemistry research.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34993644",
+      "local_title": "In situ resource utilisation: The potential for space biomining",
+      "pubmed_title": "The smallest space miners: principles of space biomining.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41528136",
+      "local_title": "Transposon sequencing reveals",
+      "pubmed_title": "Transposon sequencing reveals Burkholderia gene fitness in a spaceflight-relevant plant-pathogen interaction.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39120043",
+      "local_title": "Supercritical CO",
+      "pubmed_title": "Supercritical CO2 and Subcritical H2O Analysis Instrument: Automated Lipid Analysis for In Situ Planetary Life Detection.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37754785",
+      "local_title": "Draft genome sequencing of",
+      "pubmed_title": "Draft genome sequencing of Naganishia species isolated from the polar environments.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35866402",
+      "local_title": "IL-2 and Zoledronic Acid Therapy Restores the",
+      "pubmed_title": "IL-2 and Zoledronic Acid Therapy Restores the In Vivo Anti-Leukemic Activity of Human Lymphocytes Pre-Exposed to Simulated Microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35711662",
+      "local_title": "Spaceflight Analogue Culture Enhances the Host-Pathogen Interaction Between",
+      "pubmed_title": "Spaceflight Analogue Culture Enhances the Host-Pathogen Interaction Between Salmonella and a 3-D Biomimetic Intestinal Co-Culture Model.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34804348",
+      "local_title": "Orbiting and",
+      "pubmed_title": "Orbiting and In-Situ Lidars for Earth and Planetary Applications.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34512371",
+      "local_title": "Head-Down-Tilt Bed Rest With Elevated CO",
+      "pubmed_title": "Head-Down-Tilt Bed Rest With Elevated CO2: Effects of a Pilot Spaceflight Analog on Neural Function and Performance During a Cognitive-Motor Dual Task.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33926205",
+      "local_title": "",
+      "pubmed_title": "Fusarium oxysporum as an Opportunistic Fungal Pathogen on Zinnia hybrida Plants Grown on board the International Space Station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33888293",
+      "local_title": "Response to Comments on \"EcAMSat spaceflight measurements of the role of \u03c3",
+      "pubmed_title": "Response to Comments on \"EcAMSat spaceflight measurements of the role of \u03c3s in antibiotic resistance of stationary phase Escherichia coli in microgravity\".",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33630672",
+      "local_title": "Effects of head-down tilt bed rest plus elevated CO",
+      "pubmed_title": "Effects of head-down tilt bed rest plus elevated CO2 on cognitive performance.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33296611",
+      "local_title": "The effects of a spaceflight analog with elevated CO",
+      "pubmed_title": "The effects of a spaceflight analog with elevated CO2 on sensorimotor adaptation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32973700",
+      "local_title": "Validating an Automated Nucleic Acid Extraction Device for",
+      "pubmed_title": "Validating an Automated Nucleic Acid Extraction Device for Omics in Space Using Whole Cell Microbial Reference Standards.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32196672",
+      "local_title": "Unchanged cerebrovascular CO",
+      "pubmed_title": "Unchanged cerebrovascular CO2 reactivity and hypercapnic ventilatory response during strict head-down tilt bed rest in a mild hypercapnic environment.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31987476",
+      "local_title": "EcAMSat spaceflight measurements of the role of \u03c3",
+      "pubmed_title": "EcAMSat spaceflight measurements of the role of \u03c3s in antibiotic resistance of stationary phase Escherichia coli in microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31905771",
+      "local_title": "Nanosatellites for Biology in Space: In Situ Measurement of",
+      "pubmed_title": "Nanosatellites for Biology in Space: In Situ Measurement of Bacillus subtilis Spore Germination and Growth after 6 Months in Low Earth Orbit on the O/OREOS Mission.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31905002",
+      "local_title": "BioSentinel: Long-Term",
+      "pubmed_title": "BioSentinel: Long-Term Saccharomyces cerevisiae Preservation for a Deep Space Biosensor Mission.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31680909",
+      "local_title": "Head Down Tilt Bed Rest Plus Elevated CO",
+      "pubmed_title": "Head Down Tilt Bed Rest Plus Elevated CO2 as a Spaceflight Analog: Effects on Cognitive and Sensorimotor Performance.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31667336",
+      "local_title": "Thermophysical properties of liquid Zr",
+      "pubmed_title": "Thermophysical properties of liquid Zr52.5Cu17.9Ni14.6Al10Ti5-prospects for bulk metallic glass manufacturing in space.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31486680",
+      "local_title": "Introducing",
+      "pubmed_title": "Introducing Vibrio natriegens as a Microbial Model Organism for Microgravity Research.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30647159",
+      "local_title": "Evaluation of Acquired Antibiotic Resistance in",
+      "pubmed_title": "Evaluation of Acquired Antibiotic Resistance in Escherichia coli Exposed to Long-Term Low-Shear Modeled Microgravity and Background Antibiotic Exposure.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28649637",
+      "local_title": "The adaptation of",
+      "pubmed_title": "The adaptation of Escherichia coli cells grown in simulated microgravity for an extended period is both phenotypic and genomic.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "42688816",
+      "local_title": "Storage stability of",
+      "pubmed_title": "Storage stability of Bacillus licheniformis after Shijian-19 satellite flight.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "42516574",
+      "local_title": "Assessment of",
+      "pubmed_title": "Assessment of Saccharomyces cerevisiae Survival Upon Exposure to Transient High Pressure and Temperature in a High-Intensity Shock Tube for Astrobiology (HISTA).",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "42505831",
+      "local_title": "Hypervirulence Characteristics of Spaceflight-Mutated",
+      "pubmed_title": "Hypervirulence Characteristics of Spaceflight-Mutated Beauveria bassiana Isolate for Integrated Control of Sweet Potato Foliar and Soil Pests.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "42483610",
+      "local_title": "Simulated Microgravity Reprograms Host Cell Architecture and Mitochondrial Function, Altering",
+      "pubmed_title": "Simulated Microgravity Reprograms Host Cell Architecture and Mitochondrial Function, Altering Toxoplasma gondii Growth.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "42423315",
+      "local_title": "A Comprehensive Radiobiological Characterization of Anhydrobiotic",
+      "pubmed_title": "A Comprehensive Radiobiological Characterization of Anhydrobiotic Saccharomyces cerevisiae.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "42345222",
+      "local_title": "",
+      "pubmed_title": "Fictibacillus tiangongensis sp. nov., isolated from the China Space Station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "42295208",
+      "local_title": "Metagenome-assembled genome sequence of an uncultured",
+      "pubmed_title": "Metagenome-assembled genome sequence of an uncultured Roseburia sp. generated from mouse fecal DNA from the International Space Station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "42005541",
+      "local_title": "Microbial community characterization in semi-hydroponic systems of Starbor kale (",
+      "pubmed_title": "Microbial community characterization in semi-hydroponic systems of Starbor kale (Brassica oleracea L.) grown under normal gravity and simulated microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41897386",
+      "local_title": "Acceleration and Light-Induced Changes in Cytosolic cAMP Concentration in",
+      "pubmed_title": "Acceleration and Light-Induced Changes in Cytosolic cAMP Concentration in Euglena gracilis.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41824581",
+      "local_title": "0.33",
+      "pubmed_title": "0.33g mitigates muscle atrophy while 0.67g preserves muscle function and myofiber type composition in mice during spaceflight.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41775069",
+      "local_title": "",
+      "pubmed_title": "In situprinting of biphasic jammed inks for conformal deposition on convex anatomical surfaces, with microgravity validation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41740629",
+      "local_title": "The effects of elevated CO",
+      "pubmed_title": "The effects of elevated CO2 on brain and ocular signal intensity with intravenous contrast MRI.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41729099",
+      "local_title": "",
+      "pubmed_title": "Simulated microgravity induces cerebral dysfunction by disturbing protective microbiota-metabolite-microglia signaling across the gut\u2012brain axis.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41704906",
+      "local_title": "",
+      "pubmed_title": "Lactobacillus rhamnosus GG mitigates bone loss induced by mechanical unloading via regulation of the gut-bone axis.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41641988",
+      "local_title": "High extracellular polymeric substance production and biofilm-forming capacity of",
+      "pubmed_title": "High extracellular polymeric substance production and biofilm-forming capacity of Ralstonia pickettii isolates from ISS potable water.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41515919",
+      "local_title": "Simulated Microgravity-Induced Changes in SUMOylation and Protein Expression in",
+      "pubmed_title": "Simulated Microgravity-Induced Changes in SUMOylation and Protein Expression in Saccharomyces cerevisiae.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41397306",
+      "local_title": "Simulated Microgravity Enhances Germ Tube Elongation by",
+      "pubmed_title": "Simulated Microgravity Enhances Germ Tube Elongation by Golovinomyces cichoracearum on Cucurbita pepo and Arabidopsis thaliana Leaves.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41382994",
+      "local_title": "A comprehensive guide to genome",
+      "pubmed_title": "A comprehensive guide to genome-wide DNA methylation research in neuropsychiatric disorders and its implications for deep-space environments.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41111911",
+      "local_title": "The influence of different storage conditions on",
+      "pubmed_title": "The influence of different storage conditions on Limnospira indica, a promising candidate for air revitalization in space.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "41025808",
+      "local_title": "Effects of simulated microgravity on biological features and virulence of the fungal pathogen",
+      "pubmed_title": "Effects of simulated microgravity on biological features and virulence of the fungal pathogen Cryptococcus neoformans.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40969512",
+      "local_title": "Effect of",
+      "pubmed_title": "Effect of hfq (Host Factor for RNA Phase Q \u03b2 Replicase) on Environmental Tolerance of Escherichia coli Under Simulated Microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40955546",
+      "local_title": "Feasibility of the reaction between (",
+      "pubmed_title": "Feasibility of the reaction between (R)-3-hydroxybutyrate & hydroxyl radicals.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40819549",
+      "local_title": "ALKBH5-mediated m",
+      "pubmed_title": "ALKBH5-mediated m6A demethylation modification of RAD51 inhibits osteogenic differentiation via promoting DNA damage in osteoporosis.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40788776",
+      "local_title": "Resilience of Hybrid Bioelectrodes in an Ionizing Environment: A Space Simulation Study of",
+      "pubmed_title": "Resilience of Hybrid Bioelectrodes in an Ionizing Environment: A Space Simulation Study of Limnospira indica Under Gamma Radiation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40774728",
+      "local_title": "Activation of the visual system by space radiation: A novel study on Ca",
+      "pubmed_title": "Activation of the visual system by space radiation: A novel study on Ca2+ signalling in ex-vivo rabbit eyes exposed to visible light, X-rays and high-energy protons.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40576322",
+      "local_title": "Optimized combination methods for exploring novel space environment-responsive genes and their roles: insights from space-flown",
+      "pubmed_title": "Optimized combination methods for exploring novel space environment-responsive genes and their roles: insights from space-flown C. elegans and their implications for astronauts.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40550811",
+      "local_title": "CeO",
+      "pubmed_title": "CeO2 nanomaterial regulates wheat endophytic and rhizospheric bacteria to enhance resistance under simulated microgravity stress.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40507931",
+      "local_title": "Adoptive Transfer of Lepr",
+      "pubmed_title": "Adoptive Transfer of Lepr+ Bone Marrow Cells Attenuates the Osteopetrotic Phenotype of db/db Mice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40391897",
+      "local_title": "Genomic description of",
+      "pubmed_title": "Genomic description of Microbacterium mcarthurae sp. nov., a bacterium collected from the International Space Station that exhibits unique antimicrobial-resistant and virulent phenotype.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40272176",
+      "local_title": "Impact of simulated microgravity on the growth and proteomic profile of",
+      "pubmed_title": "Impact of simulated microgravity on the growth and proteomic profile of Enterobacter cloacae.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40242353",
+      "local_title": "Evaluation of the",
+      "pubmed_title": "Evaluation of the Salmonella type 3 secretion system (T3SS) as part of a protein production platform for space biology applications.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40214494",
+      "local_title": "The Growth of Soybean (",
+      "pubmed_title": "The Growth of Soybean (Glycine max) Under Salt Stress Is Modulated in Simulated Microgravity Conditions.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40143237",
+      "local_title": "Transcriptional Upregulation of HERV-",
+      "pubmed_title": "Transcriptional Upregulation of HERV-env Genes Under Simulated Microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40066315",
+      "local_title": "",
+      "pubmed_title": "Cellulophaga algicola alginate lyase and Pseudomonas aeruginosa Psl glycoside hydrolase inhibit biofilm formation by Pseudomonas aeruginosa CF2843 on three-dimensional aggregates of lung epithelial cells.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "40005052",
+      "local_title": "Alteration of Gastrointestinal Function and the Ameliorative Effects of",
+      "pubmed_title": "Alteration of Gastrointestinal Function and the Ameliorative Effects of Hericium erinaceus Polysaccharides in Tail Suspension Rats.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39926601",
+      "local_title": "",
+      "pubmed_title": "Thymus ad astra, or spaceflight-induced thymic involution.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39902202",
+      "local_title": "Under simulated microgravity and gravity, anthocyanin is regulated by",
+      "pubmed_title": "Under simulated microgravity and gravity, anthocyanin is regulated by DcaWRKY2 in Dendrobium catenatum leaves.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39795322",
+      "local_title": "Combined Effects of Microgravity and Chronic Low-Dose Gamma Radiation on",
+      "pubmed_title": "Combined Effects of Microgravity and Chronic Low-Dose Gamma Radiation on Brassica rapa Microgreens.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39777246",
+      "local_title": "Effects of",
+      "pubmed_title": "Effects of Bifidobacterium lactis BLa80 on fecal and mucosal flora and stem cell factor/c-kit signaling pathway in simulated microgravity rats.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39682141",
+      "local_title": "Simulated Galactic Cosmic Radiation Exposure-Induced Mammary Tumorigenesis in",
+      "pubmed_title": "Simulated Galactic Cosmic Radiation Exposure-Induced Mammary Tumorigenesis in ApcMin/+ Mice Coincides with Activation of ER\u03b1-ERR\u03b1-SPP1 Signaling Axis.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39610890",
+      "local_title": "Variations in DNA methylation and the role of regulatory factors in rice (",
+      "pubmed_title": "Variations in DNA methylation and the role of regulatory factors in rice (Oryza sativa) response to lunar orbit stressors.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39591367",
+      "local_title": "Imaging of Gut Bacterial Macroscopic Changes in Simulated Microgravity-Exposed Rats via",
+      "pubmed_title": "Imaging of Gut Bacterial Macroscopic Changes in Simulated Microgravity-Exposed Rats via In Vivo Metabolic Labeling.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39281851",
+      "local_title": "Is the ICP pulse waveform P2/P1 ratio during -6\u00b0 head-down tilt associated with relative VO",
+      "pubmed_title": "Is the ICP pulse waveform P2/P1 ratio during -6\u00b0 head-down tilt associated with relative VO2 peak? A non-invasive intracranial compliance monitoring approach.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39120147",
+      "local_title": "Response of",
+      "pubmed_title": "Response of Staphylococcus aureus physiology and Agr quorum sensing to low-shear modeled microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39117150",
+      "local_title": "Exposure to low (10 cGy) doses of",
+      "pubmed_title": "Exposure to low (10 cGy) doses of 4He ions leads to an apparent increase in risk taking propensity in female rats.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "39049874",
+      "local_title": "Differential network analysis reveals the key role of the ECM-receptor pathway in",
+      "pubmed_title": "Differential network analysis reveals the key role of the ECM-receptor pathway in \u03b1-particle-induced malignant transformation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38818738",
+      "local_title": "WormSpace",
+      "pubmed_title": "WormSpace \u03bc-TAS enabling automated on-chip multi-strain culturing and multi-function imaging of Caenorhabditis elegans at the single-worm level on the China Space Station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38726446",
+      "local_title": "Investigation of the simulated microgravity impact on heavy metal biosorption by",
+      "pubmed_title": "Investigation of the simulated microgravity impact on heavy metal biosorption by Saccharomyces cerevisiae.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38507696",
+      "local_title": "Hardware Development for Plant Cultivation Allowing",
+      "pubmed_title": "Hardware Development for Plant Cultivation Allowing In Situ Fluorescence Analysis of Calcium Fluxes in Plant Roots Under Microgravity and Ground-Control Conditions.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38467556",
+      "local_title": "Simulated microgravity increases CD226",
+      "pubmed_title": "Simulated microgravity increases CD226+ Lin- CD117- Sca1+ mesenchymal stem cells in mice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38399797",
+      "local_title": "Reduced",
+      "pubmed_title": "Reduced Pseudomonas aeruginosa Cell Size Observed on Planktonic Cultures Grown in the International Space Station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38370151",
+      "local_title": "Space biofilms - An overview of the morphology of",
+      "pubmed_title": "Space biofilms - An overview of the morphology of Pseudomonas aeruginosa biofilms grown on silicone and cellulose membranes on board the international space station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38330132",
+      "local_title": "A Black spaceflight legacy",
+      "pubmed_title": "A Black spaceflight legacyThe Space Race Lisa Cort\u00e9s and Diego Hurtado de Mendoza, directors National Geographic, 91 min, premiering 12 February 2024.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38203808",
+      "local_title": "",
+      "pubmed_title": "Atp6v1h Deficiency Blocks Bone Loss in Simulated Microgravity Mice through the Fos-Jun-Src-Integrin Pathway.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38202827",
+      "local_title": "",
+      "pubmed_title": "Auricularia auricula Anionic Polysaccharide Nanoparticles for Gastrointestinal Delivery of Pinus koraiensis Polyphenol Used in Bone Protection under Weightlessness.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38164004",
+      "local_title": "Enhancing cell-scale performance",
+      "pubmed_title": "Enhancing cell-scale performance via sustained release of the varicella-zoster virus antigen from a microneedle patch under simulated microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "38108009",
+      "local_title": "Use of a microgravity analog to explore the effects of simulated microgravity on the development of",
+      "pubmed_title": "Use of a microgravity analog to explore the effects of simulated microgravity on the development of Escherichia coli K12 biofilms.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37958979",
+      "local_title": "Modelled-Microgravity Reduces Virulence Factor Production in",
+      "pubmed_title": "Modelled-Microgravity Reduces Virulence Factor Production in Staphylococcus aureus through Downregulation of agr-Dependent Quorum Sensing.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37767028",
+      "local_title": "Modulation of wheatgrass (",
+      "pubmed_title": "Modulation of wheatgrass (Triticum aestivum Linn) toxicity against breast cancer cell lines by simulated microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37759400",
+      "local_title": "The Critical Role of The Piezo1/\u03b2-catenin/ATF4 Axis on The Stemness of Gli1",
+      "pubmed_title": "The Critical Role of The Piezo1/\u03b2-catenin/ATF4 Axis on The Stemness of Gli1+ BMSCs During Simulated Microgravity-Induced Bone Loss.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37753425",
+      "local_title": "Can",
+      "pubmed_title": "Can XunTian Tai Chi intervention improve the level of emotional regulation of crew members in the Controlled Ecological Life Support System?",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37686516",
+      "local_title": "Expression of Stem Cell Markers in High-LET Space Radiation-Induced Intestinal Tumors in",
+      "pubmed_title": "Expression of Stem Cell Markers in High-LET Space Radiation-Induced Intestinal Tumors in Apc1638N/+ Mouse Intestine.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37508484",
+      "local_title": "The Mechanoreception in",
+      "pubmed_title": "The Mechanoreception in Drosophila melanogaster Oocyte under Modeling Micro- and Hypergravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37266021",
+      "local_title": "Enabling deep-space experimentations on cyanobacteria by monitoring cell division resumption in dried",
+      "pubmed_title": "Enabling deep-space experimentations on cyanobacteria by monitoring cell division resumption in dried Chroococcidiopsis sp. 029 with accumulated DNA damage.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "37205911",
+      "local_title": "Fresh",
+      "pubmed_title": "Fresh Gastrodia elata Blume alleviates simulated weightlessness-induced cognitive impairment by regulating inflammatory and apoptosis-related pathways.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36983912",
+      "local_title": "",
+      "pubmed_title": "Homo sapiens-A Species Not Designed for Space Flight: Health Risks in Low Earth Orbit and Beyond, Including Potential Risks When Traveling beyond the Geomagnetic Field of Earth.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36861974",
+      "local_title": "The Space Environment Activates Capsular Polysaccharide Production in",
+      "pubmed_title": "The Space Environment Activates Capsular Polysaccharide Production in Lacticaseibacillus rhamnosus Probio-M9 by Mutating the wze (ywqD) Gene.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36672184",
+      "local_title": "The Effects of Combined Exposure to Simulated Microgravity, Ionizing Radiation, and Cortisol on the",
+      "pubmed_title": "The Effects of Combined Exposure to Simulated Microgravity, Ionizing Radiation, and Cortisol on the In Vitro Wound Healing Process.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36593461",
+      "local_title": "TiO",
+      "pubmed_title": "TiO2 nanostructured implant surface-mediated M2c polarization of inflammatory monocyte requiring intact cytoskeleton rearrangement.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36497128",
+      "local_title": "",
+      "pubmed_title": "Drosophila melanogaster Oocytes after Space Flight: The Early Period of Adaptation to the Force of Gravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36439260",
+      "local_title": "Estrogen receptor",
+      "pubmed_title": "Estrogen receptor \u03b1 regulates phenotypic switching and proliferation of vascular smooth muscle cells through the NRF1-OMI-mitophagy signaling pathway under simulated microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36422340",
+      "local_title": "Simulated Microgravity Created Using a Random Positioning Machine Induces Changes in the Physiology of the",
+      "pubmed_title": "Simulated Microgravity Created Using a Random Positioning Machine Induces Changes in the Physiology of the Fusarium solani Species Complex.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36212831",
+      "local_title": "Colony growth and biofilm formation of",
+      "pubmed_title": "Colony growth and biofilm formation of Aspergillus niger under simulated microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36110324",
+      "local_title": "3D bioprinting and Rigenera",
+      "pubmed_title": "3D bioprinting and Rigenera\u00ae micrografting technology: A possible countermeasure for wound healing in spaceflight.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "36033287",
+      "local_title": "MINERVA: A CubeSat for demonstrating DNA damage mitigation against space radiation in",
+      "pubmed_title": "MINERVA: A CubeSat for demonstrating DNA damage mitigation against space radiation in C. elegans by using genetic modification.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35924687",
+      "local_title": "Growth and biofilm formation of",
+      "pubmed_title": "Growth and biofilm formation of Cupriavidus metallidurans CH34 on different metallic and polymeric materials used in spaceflight applications.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35886847",
+      "local_title": "Sperm of Fruit Fly",
+      "pubmed_title": "Sperm of Fruit Fly Drosophila melanogaster under Space Flight.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35865919",
+      "local_title": "Cultivation of the Dematiaceous Fungus",
+      "pubmed_title": "Cultivation of the Dematiaceous Fungus Cladosporium sphaerospermum Aboard the International Space Station and Effects of Ionizing Radiation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35859306",
+      "local_title": "Cerebral Hemodynamics During Exposure to Hypergravity (+G",
+      "pubmed_title": "Cerebral Hemodynamics During Exposure to Hypergravity (+Gz) or Microgravity (0 G).",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35847112",
+      "local_title": "The International Space Station Environment Triggers Molecular Responses in",
+      "pubmed_title": "The International Space Station Environment Triggers Molecular Responses in Aspergillus niger.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35734453",
+      "local_title": "Simulating Extreme Environmental Conditions",
+      "pubmed_title": "Simulating Extreme Environmental Conditions via Mental Imagery: The Case of Microgravity and Weight Estimation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35721713",
+      "local_title": "Absence of P2Y",
+      "pubmed_title": "Absence of P2Y2 Receptor Does Not Prevent Bone Destruction in a Murine Model of Muscle Paralysis-Induced Bone Loss.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35711756",
+      "local_title": "Changes in Higher-Order Chromosomal Structure of",
+      "pubmed_title": "Changes in Higher-Order Chromosomal Structure of Klebsiella pneumoniae Under Simulated Microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35635525",
+      "local_title": "Growth Behavior and Transcriptome Profile Analysis of",
+      "pubmed_title": "Growth Behavior and Transcriptome Profile Analysis of Proteus mirabilis Strain Under Long- versus Short-Term Simulated Microgravity Environment.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35602950",
+      "local_title": "Pectin methylesterase gene",
+      "pubmed_title": "Pectin methylesterase gene AtPMEPCRA contributes to physiological adaptation to simulated and spaceflight microgravity in Arabidopsis.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35419331",
+      "local_title": "Gut Bacteria",
+      "pubmed_title": "Gut Bacteria Erysipelatoclostridium and Its Related Metabolite Ptilosteroid A Could Predict Radiation-Induced Intestinal Injury.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35186951",
+      "local_title": "",
+      "pubmed_title": "Ckip-1 3'-UTR Attenuates Simulated Microgravity-Induced Cardiac Atrophy.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35185612",
+      "local_title": "Role of Myostatin in Muscle Degeneration by Random Positioning Machine Exposure: An",
+      "pubmed_title": "Role of Myostatin in Muscle Degeneration by Random Positioning Machine Exposure: An in vitro Study for the Treatment of Sarcopenia.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35178402",
+      "local_title": "Transcriptomic Analysis of the Interaction Between",
+      "pubmed_title": "Transcriptomic Analysis of the Interaction Between FLOWERING LOCUS T Induction and Photoperiodic Signaling in Response to Spaceflight.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35163759",
+      "local_title": "Combined Impact of Magnetic Force and Spaceflight Conditions on",
+      "pubmed_title": "Combined Impact of Magnetic Force and Spaceflight Conditions on Escherichia coli Physiology.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35054415",
+      "local_title": "Proteomic Response of",
+      "pubmed_title": "Proteomic Response of Deinococcus radiodurans to Short-Term Real Microgravity during Parabolic Flight Reveals Altered Abundance of Proteins Involved in Stress Response and Cell Envelope Functions.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35008503",
+      "local_title": "Reciprocal Homer1a and Homer2 Isoform Expression Is a Key Mechanism for Muscle",
+      "pubmed_title": "Reciprocal Homer1a and Homer2 Isoform Expression Is a Key Mechanism for Muscle Soleus Atrophy in Spaceflown Mice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35008489",
+      "local_title": "Molecular Basis to Integrate Microgravity Signals into the Photoperiodic Flowering Pathway in",
+      "pubmed_title": "Molecular Basis to Integrate Microgravity Signals into the Photoperiodic Flowering Pathway in Arabidopsis thaliana under Spaceflight Condition.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "35000995",
+      "local_title": "",
+      "pubmed_title": "Through Astronaut Eyes: Photographing Early Human Spaceflight by Jennifer K. Levasseur (review).",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34948098",
+      "local_title": "Long-Term Sex- and Genotype-Specific Effects of",
+      "pubmed_title": "Long-Term Sex- and Genotype-Specific Effects of 56Fe Irradiation on Wild-Type and APPswe/PS1dE9 Transgenic Mice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34946018",
+      "local_title": "Potential of",
+      "pubmed_title": "Potential of Acidithiobacillus ferrooxidans to Grow on and Bioleach Metals from Mars and Lunar Regolith Simulants under Simulated Microgravity Conditions.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34880784",
+      "local_title": "Reduced Regional Cerebral Blood Flow Measured by",
+      "pubmed_title": "Reduced Regional Cerebral Blood Flow Measured by 99mTc-Hexamethyl Propylene Amine Oxime Single-Photon Emission Computed Tomography in Microgravity Simulated by 5-Day Dry Immersion.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34707486",
+      "local_title": "Multi-Domain Touchscreen-Based Cognitive Assessment of C57BL/6J Female Mice Shows Whole-Body Exposure to",
+      "pubmed_title": "Multi-Domain Touchscreen-Based Cognitive Assessment of C57BL/6J Female Mice Shows Whole-Body Exposure to 56Fe Particle Space Radiation in Maturity Improves Discrimination Learning Yet Impairs Stimulus-Response Rule-Based Habit Learning.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34691720",
+      "local_title": "Extraterrestrial artificial photosynthetic materials for",
+      "pubmed_title": "Extraterrestrial artificial photosynthetic materials for in-situ resource utilization.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34512577",
+      "local_title": "Effects of Simulated Microgravity on the Physiology of",
+      "pubmed_title": "Effects of Simulated Microgravity on the Physiology of Stenotrophomonas maltophilia and Multiomic Analysis.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34502148",
+      "local_title": "State of",
+      "pubmed_title": "State of Drosophila melanogaster Ovaries after a Full Cycle of Gametogenesis under Microgravity Modeling: Cellular Respiration and the Content of Cytoskeletal Proteins.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "34067415",
+      "local_title": "Mitochondrial Respiration in",
+      "pubmed_title": "Mitochondrial Respiration in Drosophila Ovaries after a Full Cycle of Oogenesis under Simulated Microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33926198",
+      "local_title": "Respiration Measurements of Individual Tardigrades of the Species",
+      "pubmed_title": "Respiration Measurements of Individual Tardigrades of the Species Richtersius cf coronifer as a Function of Temperature and Salinity and Termination of Anhydrobiosis.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33918741",
+      "local_title": "Analysis of Graviresponse and Biological Effects of Vertical and Horizontal Clinorotation in",
+      "pubmed_title": "Analysis of Graviresponse and Biological Effects of Vertical and Horizontal Clinorotation in Arabidopsis thaliana Root Tip.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33794227",
+      "local_title": "Effects of",
+      "pubmed_title": "Effects of 16O charged-particle irradiation on cognition, hippocampal morphology and mutagenesis in female mice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33493770",
+      "local_title": "Cryopreservation and CO",
+      "pubmed_title": "Cryopreservation and CO2-independent culture of 3D cardiac progenitors for spaceflight experiments.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33477454",
+      "local_title": "From Spaceflight to Mars",
+      "pubmed_title": "From Spaceflight to Mars g-Levels: Adaptive Response of A. Thaliana Seedlings in a Reduced Gravity Environment Is Enhanced by Red-Light Photostimulation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33282255",
+      "local_title": "In vitro probiotic screening and evaluation of space-induced mutant",
+      "pubmed_title": "In vitro probiotic screening and evaluation of space-induced mutant Lactobacillus plantarum.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "33074712",
+      "local_title": "Comparisons of Transcriptome Profiles from",
+      "pubmed_title": "Comparisons of Transcriptome Profiles from Bacillus subtilis Cells Grown in Space versus High Aspect Ratio Vessel (HARV) Clinostats Reveal a Low Degree of Concordance.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32983034",
+      "local_title": "Changes in",
+      "pubmed_title": "Changes in Vibrio natriegens Growth Under Simulated Microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32825268",
+      "local_title": "",
+      "pubmed_title": "Drosophila melanogaster Sperm under Simulated Microgravity and a Hypomagnetic Field: Motility and Cell Respiration.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32824857",
+      "local_title": "Effect of Heavy Ion",
+      "pubmed_title": "Effect of Heavy Ion 12C6+ Radiation on Lipid Constitution in the Rat Brain.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32676055",
+      "local_title": "Fitness of Outer Membrane Vesicles From",
+      "pubmed_title": "Fitness of Outer Membrane Vesicles From Komagataeibacter intermedius Is Altered Under the Impact of Simulated Mars-like Stressors Outside the International Space Station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32670032",
+      "local_title": "Late Effects of",
+      "pubmed_title": "Late Effects of 1H + 16O on Short-Term and Object Memory, Hippocampal Dendritic Morphology and Mutagenesis.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32457770",
+      "local_title": "Growth and Essential Carotenoid Micronutrients in",
+      "pubmed_title": "Growth and Essential Carotenoid Micronutrients in Lemna gibba as a Function of Growth Light Intensity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32318041",
+      "local_title": "",
+      "pubmed_title": "Aspergillus niger Spores Are Highly Resistant to Space Radiation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32290466",
+      "local_title": "Transcriptional Profiling of the Probiotic",
+      "pubmed_title": "Transcriptional Profiling of the Probiotic Escherichia coli Nissle 1917 Strain under Simulated Microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32197304",
+      "local_title": "Circumnutation and Growth of Inflorescence Stems of",
+      "pubmed_title": "Circumnutation and Growth of Inflorescence Stems of Arabidopsis thaliana in Response to Microgravity under Different Photoperiod Conditions.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32133389",
+      "local_title": "Effect of simulated microgravity on the antidiabetic properties of wheatgrass (",
+      "pubmed_title": "Effect of simulated microgravity on the antidiabetic properties of wheatgrass (Triticum aestivum) in streptozotocin-induced diabetic rats.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32034930",
+      "local_title": "miR-137 and its target T-type Ca",
+      "pubmed_title": "miR-137 and its target T-type CaV 3.1 channel modulate dedifferentiation and proliferation of cerebrovascular smooth muscle cells in simulated microgravity rats by regulating calcineurin/NFAT pathway.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31977256",
+      "local_title": "Growth of",
+      "pubmed_title": "Growth of Lactobacillus reuteri DSM17938 Under Two Simulated Microgravity Systems: Changes in Reuterin Production, Gastrointestinal Passage Resistance, and Stress Genes Expression Response.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31582787",
+      "local_title": "Changes of Gene Expression in Euglena gracilis Obtained During the 29",
+      "pubmed_title": "Changes of Gene Expression in Euglena gracilis Obtained During the 29th DLR Parabolic Flight Campaign.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31438970",
+      "local_title": "Administration of losartan preserves cardiomyocyte size and prevents myocardial dysfunction in tail-suspended mice by inhibiting p47",
+      "pubmed_title": "Administration of losartan preserves cardiomyocyte size and prevents myocardial dysfunction in tail-suspended mice by inhibiting p47phox phosphorylation, NADPH oxidase activation and MuRF1 expression.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31431669",
+      "local_title": "Space-like",
+      "pubmed_title": "Space-like 56Fe irradiation manifests mild, early sex-specific behavioral and neuropathological changes in wildtype and Alzheimer's-like transgenic mice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31421848",
+      "local_title": "Effects of exposure to",
+      "pubmed_title": "Effects of exposure to 12C and 4He particles on cognitive performance of intact and ovariectomized female rats.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "31300399",
+      "local_title": "Clinostat Rotation Affects Metabolite Transportation and Increases Organic Acid Production by",
+      "pubmed_title": "Clinostat Rotation Affects Metabolite Transportation and Increases Organic Acid Production by Aspergillus carbonarius, as Revealed by Differential Metabolomic Analysis.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30901811",
+      "local_title": "Altered Promoter and G-Box Binding Factor for",
+      "pubmed_title": "Altered Promoter and G-Box Binding Factor for 1-Deoxy-d-Xylulose-5-Phosphate Synthase Gene Grown from Poa pratensis Seeds after Spaceflight.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30664396",
+      "local_title": "Late Effects of",
+      "pubmed_title": "Late Effects of 16O-Particle Radiation on Female Social and Cognitive Behavior and Hippocampal Physiology.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30650610",
+      "local_title": "Short and Long-Term Changes in Social Odor Recognition and Plasma Cytokine Levels Following Oxygen (",
+      "pubmed_title": "Short and Long-Term Changes in Social Odor Recognition and Plasma Cytokine Levels Following Oxygen (16O) Ion Radiation Exposure.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30627557",
+      "local_title": "Molecular Cytogenetics of",
+      "pubmed_title": "Molecular Cytogenetics of Pisum sativum L. Grown under Spaceflight-Related Stress.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30623021",
+      "local_title": "Comparison of",
+      "pubmed_title": "Comparison of Bacillus subtilis transcriptome profiles from two separate missions to the International Space Station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30621014",
+      "local_title": "Long-Term Changes in Cognition and Physiology after Low-Dose",
+      "pubmed_title": "Long-Term Changes in Cognition and Physiology after Low-Dose 16O Irradiation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30619237",
+      "local_title": "Novel Antibiotic Testing Approaches Reveal Reduced Antibiotic Efficacy Against Shiga Toxin-Producing",
+      "pubmed_title": "Novel Antibiotic Testing Approaches Reveal Reduced Antibiotic Efficacy Against Shiga Toxin-Producing Escherichia coli O157:H7 Under Simulated Microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30588486",
+      "local_title": "Transcriptional profiling of the mutualistic bacterium",
+      "pubmed_title": "Transcriptional profiling of the mutualistic bacterium Vibrio fischeri and an hfq mutant under modeled microgravity.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30480196",
+      "local_title": "Neurovestibular Symptoms in Astronauts Immediately after",
+      "pubmed_title": "Neurovestibular Symptoms in Astronauts Immediately after Space Shuttle and International Space Station Missions.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30304778",
+      "local_title": "Whole-Body",
+      "pubmed_title": "Whole-Body 12C Irradiation Transiently Decreases Mouse Hippocampal Dentate Gyrus Proliferation and Immature Neuron Number, but Does Not Change New Neuron Survival Rate.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30038957",
+      "local_title": "Single-base resolution methylome analysis shows epigenetic changes in",
+      "pubmed_title": "Single-base resolution methylome analysis shows epigenetic changes in Arabidopsis seedlings exposed to microgravity spaceflight conditions on board the SJ-10 recoverable satellite.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "29760957",
+      "local_title": "Simulated microgravity induces a cellular regression of the mature phenotype in",
+      "pubmed_title": "Simulated microgravity induces a cellular regression of the mature phenotype in human primary osteoblasts.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "29753414",
+      "local_title": "Late effects of",
+      "pubmed_title": "Late effects of 1H irradiation on hippocampal physiology.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "29615983",
+      "local_title": "Spaceflight Modifies",
+      "pubmed_title": "Spaceflight Modifies Escherichia coli Gene Expression in Response to Antibiotic Exposure and Reveals Role of Oxidative Stress Response.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "29588808",
+      "local_title": "Physiologically based microenvironment for",
+      "pubmed_title": "Physiologically based microenvironment for in vitro neural differentiation of adipose-derived stem cells.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "29442810",
+      "local_title": "One-Pot Facile Synthesis of Pt Nanoparticles Using Cultural Filtrate of Microgravity Simulated Grown",
+      "pubmed_title": "One-Pot Facile Synthesis of Pt Nanoparticles Using Cultural Filtrate of Microgravity Simulated Grown P. chrysogenum and Their Activity on Bacteria and Cancer Cells.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "29357516",
+      "local_title": "Effects of -12\u00b0 head-down tilt with and without elevated levels of CO",
+      "pubmed_title": "Effects of -12\u00b0 head-down tilt with and without elevated levels of CO2 on cognitive performance: the SPACECOT study.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "29136391",
+      "local_title": "Effects of",
+      "pubmed_title": "Effects of 1H + 16O Charged Particle Irradiation on Short-Term Memory and Hippocampal Physiology in a Murine Model.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "29089932",
+      "local_title": "Cryptoendolithic Antarctic Black Fungus",
+      "pubmed_title": "Cryptoendolithic Antarctic Black Fungus Cryomyces antarcticus Irradiated with Accelerated Helium Ions: Survival and Metabolic Activity, DNA and Ultrastructural Damage.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28945526",
+      "local_title": "Whole-Body Exposure to",
+      "pubmed_title": "Whole-Body Exposure to 28Si-Radiation Dose-Dependently Disrupts Dentate Gyrus Neurogenesis and Proliferation in the Short Term and New Neuron Survival and Contextual Fear Conditioning in the Long Term.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28894439",
+      "local_title": "Phenotypic Changes Exhibited by",
+      "pubmed_title": "Phenotypic Changes Exhibited by E. coli Cultured in Space.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28649634",
+      "local_title": "",
+      "pubmed_title": "Pyrocystis noctiluca represents an excellent bioassay for shear forces induced in ground-based microgravity simulators (clinostat and random positioning machine).",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28529490",
+      "local_title": "Microgravity-Induced Transcriptome Adaptation in Mouse Paraspinal",
+      "pubmed_title": "Microgravity-Induced Transcriptome Adaptation in Mouse Paraspinal longissimus dorsi Muscle Highlights Insulin Resistance-Linked Genes.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28503167",
+      "local_title": "The Impact of Space Flight on Survival and Interaction of",
+      "pubmed_title": "The Impact of Space Flight on Survival and Interaction of Cupriavidus metallidurans CH34 with Basalt, a Volcanic Moon Analog Rock.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28154822",
+      "local_title": "Enriching Genomic Resources and Marker Development from Transcript Sequences of",
+      "pubmed_title": "Enriching Genomic Resources and Marker Development from Transcript Sequences of Jatropha curcas for Microgravity Studies.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "32624800",
+      "local_title": "Pressure reduction affects growth and morphology of",
+      "pubmed_title": "Pressure reduction affects growth and morphology of Chlamydomonas reinhardtii.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "27896266",
+      "local_title": "",
+      "pubmed_title": "In Vitro Bone Cell Models: Impact of Fluid Shear Stress on Bone Formation.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "27833821",
+      "local_title": "Hypergravity hinders axonal development of motor neurons in",
+      "pubmed_title": "Hypergravity hinders axonal development of motor neurons in Caenorhabditis elegans.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "27830189",
+      "local_title": "Characterization of",
+      "pubmed_title": "Characterization of Aspergillus fumigatus Isolates from Air and Surfaces of the International Space Station.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "27732068",
+      "local_title": "Hydrogen Isotopic Composition of Arctic and Atmospheric CH",
+      "pubmed_title": "Hydrogen Isotopic Composition of Arctic and Atmospheric CH4 Determined by a Portable Near-Infrared Cavity Ring-Down Spectrometer with a Cryogenic Pre-Concentrator.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "27662353",
+      "local_title": "Elevated End-Tidal Pco",
+      "pubmed_title": "Elevated End-Tidal Pco2 During Long-Duration Spaceflight.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "30090466",
+      "local_title": "",
+      "pubmed_title": "56Fe irradiation-induced cognitive deficits through oxidative stress in mice.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28725724",
+      "local_title": "Fluid dynamics alter",
+      "pubmed_title": "Fluid dynamics alter Caenorhabditis elegans body length via TGF-\u03b2/DBL-1 neuromuscular signaling.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "28725717",
+      "local_title": "The influence of simulated microgravity on the proteome of",
+      "pubmed_title": "The influence of simulated microgravity on the proteome of Daphnia magna.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    },
+    {
+      "pmid": "23794777",
+      "local_title": "Evaluation of the Fluids Mixing Enclosure System for Life Science Experiments During a Commercial",
+      "pubmed_title": "Evaluation of the Fluids Mixing Enclosure System for Life Science Experiments During a Commercial Caenorhabditis elegans Spaceflight Experiment.",
+      "reason": "Article title or PMCID does not match the resolved PMID"
+    }
+  ]
+}

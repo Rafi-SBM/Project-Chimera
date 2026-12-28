@@ -1,0 +1,25 @@
+{
+  "scope": "Known-paper retrieval checks using PubMed-verified anchor articles; not an exhaustive relevance or scientific correctness benchmark",
+  "cases": [
+    {"id":"bone","query":"How does microgravity induce pelvic bone loss through osteoclasts and CDKN1a p21 in mice?","pmids":["23637819"]},
+    {"id":"radiation","query":"Dose and ion dependent oxidative stress response to space-like radiation exposure in the skeletal system","pmids":["28994728"]},
+    {"id":"plant-trafficking","query":"How does TNO1 affect salt tolerance and vacuolar trafficking in Arabidopsis?","pmids":["21521696"]},
+    {"id":"plant-gravity","query":"TNO1 trans Golgi network protein gravitropism and lateral root emergence","pmids":["26617617"]},
+    {"id":"cardiovascular","query":"GeneLab space radiation cardiovascular system FYN reactive oxygen species","pmids":["30717456"]},
+    {"id":"rodent-mission","query":"How were mice trained and selected for the Bion-M 1 space mission?","pmids":["25133741"]},
+    {"id":"qpcr","query":"RNA isolation multiplex quantitative real time PCR gene expression validation on the International Space Station","pmids":["28877184"]},
+    {"id":"collagen","query":"Ex vivo ionizing radiation collagen structure mechanical properties mouse vertebrae","pmids":["31445224"]},
+    {"id":"immune","query":"Immune cfDNA mitochondrial and telomere length changes during short duration spaceflight","pmids":["38634106"]},
+    {"id":"biofilm","query":"Does spaceflight promote biofilm formation by Pseudomonas aeruginosa?","pmids":["23658630"]},
+    {"id":"photosynthesis","query":"Advanced Plant Habitat ISS hardware validation canopy photosynthesis reduced gravity","pmids":["32625217"]},
+    {"id":"muscle","query":"Mouse muscle atrophy during spaceflight metabolic crosstalk between liver and muscle","pmids":["36267920"]},
+    {"id":"circadian","query":"Circadian misalignment sleep and medication use before and during spaceflight","pmids":["28725719"]},
+    {"id":"mitochondria","query":"Multi-omics mitochondrial stress central biological hub spaceflight impact","pmids":["33242417"]},
+    {"id":"tardigrade","query":"TARDIKISS spaceflight antioxidant molecules in dry tardigrades","pmids":["25654086"]}
+  ],
+  "negative_controls": [
+    {"id":"recipe","query":"Give me a chocolate cake recipe with baking temperatures"},
+    {"id":"football","query":"Who won yesterday's football match?"},
+    {"id":"nonsense","query":"zxqv plutonium unicorn bookkeeping spreadsheet"}
+  ]
+}

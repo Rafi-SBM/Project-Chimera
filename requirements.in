@@ -1,0 +1,55 @@
+# Core AI Framework
+langchain>=0.1.0
+langgraph>=0.2.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.20
+langchain-huggingface>=0.0.1
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+pydantic-settings>=2.0.0
+
+# Backend API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+sse-starlette>=1.8.2
+
+# Authentication & Security
+python-jose[cryptography]>=3.3.0
+bcrypt>=4.0.0,<5.0.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy>=2.0.25
+psycopg[binary]>=3.2.0
+alembic>=1.13.0
+redis>=5.0.0
+langgraph-checkpoint-postgres>=3.1.0
+
+# Database & Data Handling
+neo4j>=5.16.0
+networkx>=3.2
+rank-bm25>=0.2.2
+numpy>=1.26.4
+pandas>=2.1.4
+beautifulsoup4>=4.12.3
+requests>=2.31.0
+
+# Async HTTP for dynamic scraping
+aiohttp>=3.9.1
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Additional utilities
+pyvis>=0.3.2
+markdown>=3.5.1
+
+# Observability, Async HTTP & Evaluation Harness
+langfuse>=2.50.0
+httpx>=0.27.0
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+
+# Trusted certificate bundle for NASA HTTPS connectors
+certifi>=2024.2.2

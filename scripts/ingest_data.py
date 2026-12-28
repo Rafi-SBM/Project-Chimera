@@ -61,7 +61,7 @@ class Neo4jIngester:
             session.run("CREATE CONSTRAINT IF NOT EXISTS FOR (st:Stressor) REQUIRE st.name IS UNIQUE")
             # Ensure unique genes/proteins
             session.run("CREATE CONSTRAINT IF NOT EXISTS FOR (g:GeneProtein) REQUIRE g.name IS UNIQUE")
-        print("✓ Database constraints created")
+        print("Database constraints created")
     
     def ingest_publication(self, title: str, url: str, info: PublicationInfo):
         """Ingest a single publication and its extracted information into the graph."""
@@ -107,7 +107,7 @@ class Neo4jIngester:
 
 def ingest_and_graph():
     """Main ingestion function."""
-    print("🚀 Starting NASA Space Biology Knowledge Graph Ingestion...")
+    print("Starting NASA Space Biology Knowledge Graph Ingestion...")
     
     # Initialize Neo4j connection
     ingester = Neo4jIngester()
@@ -132,19 +132,20 @@ def ingest_and_graph():
     csv_path = os.path.join(os.path.dirname(__file__), '../data/SB_publication_PMC.csv')
     
     if not os.path.exists(csv_path):
-        print(f"❌ Error: CSV file not found at {csv_path}")
+        print(f"Error: CSV file not found at {csv_path}")
         print("Please place SB_publication_PMC.csv in the data/ directory")
         return
     
     df = pd.read_csv(csv_path)
-    print(f"📊 Found {len(df)} publications to process")
+    df.columns = [str(column).replace("\ufeff", "").strip() for column in df.columns]
+    print(f"Found {len(df)} publications to process")
     
     successful = 0
     failed = 0
     
     for index, row in df.iterrows():
-        url = row['Link']
-        title = row['Title']
+        url = row.get('Link', '')
+        title = row.get('Title', 'Untitled')
         
         print(f"\n[{index + 1}/{len(df)}] Processing: {title[:60]}...")
         
@@ -154,7 +155,7 @@ def ingest_and_graph():
             documents = loader.load()
             
             if not documents:
-                print(f"  ⚠️  No content retrieved from {url}")
+                print(f"  No content retrieved from {url}")
                 failed += 1
                 continue
             
@@ -167,7 +168,7 @@ def ingest_and_graph():
                 "format_instructions": parser.get_format_instructions()
             })
             
-            print(f"  ✓ Extracted: Subject={response.main_subject}, "
+            print(f"  Extracted: Subject={response.main_subject}, "
                   f"Stressors={len(response.key_stressors)}, "
                   f"Genes={len(response.mentioned_genes_proteins)}")
             
@@ -179,14 +180,14 @@ def ingest_and_graph():
             time.sleep(1)
             
         except Exception as e:
-            print(f"  ❌ Error processing: {str(e)}")
+            print(f"  Error processing: {str(e)}")
             failed += 1
             continue
     
     ingester.close()
     
     print(f"\n{'='*60}")
-    print(f"✅ Ingestion Complete!")
+    print(f"Ingestion Complete!")
     print(f"   Successful: {successful}")
     print(f"   Failed: {failed}")
     print(f"   Total: {len(df)}")

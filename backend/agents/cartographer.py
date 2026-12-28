@@ -1,28 +1,14 @@
-"""
-The Cartographer Agent - Ultra-Fast Knowledge Graph Constructor
-Role: Structure data into an interconnected knowledge graph in MILLISECONDS
-Optimized for: Instant graph operations and pattern discovery
-"""
+# cartographer agent builds a graph connecting subjects and stressors from papers
 from typing import List, Dict, Any, Set, Tuple, Optional
 from collections import defaultdict
 import time
 
+from backend.config import get_settings
+from backend.knowledge_graph import BiologicalKnowledgeGraph
+
 
 class CartographerAgent:
-    """
-    The Cartographer: Master of Lightning-Fast Knowledge Structure
-    
-    **PERFORMANCE OPTIMIZATIONS:**
-    - Pre-indexes all relationships at initialization (~50ms one-time cost)
-    - Instant graph queries using pre-built inverted indices
-    - Cached graph statistics for <5ms retrieval
-    - Per-query graph operations: <20ms
-    
-    Responsibility: Build a massive, interconnected knowledge graph from raw data
-    - Create nodes for Publications, Subjects, Stressors, Genes, Findings
-    - Establish relationships between entities
-    - Enable efficient graph traversal and pattern discovery
-    """
+    # tracks relationships between organisms, space stressors, and publications
     
     def __init__(self):
         self.name = "The Cartographer"
@@ -42,12 +28,14 @@ class CartographerAgent:
         self.stressor_index = {}  # Normalized stressor -> canonical form
         self.is_initialized = False
         self.build_time = 0
+        self.settings = get_settings()
+        self.knowledge_graph = BiologicalKnowledgeGraph()
     
     def log(self, message: str) -> str:
         """Format log message with agent identity"""
         return f"[{self.name}] {message}"
     
-    def build_graph(self, publications: List[Dict[str, Any]]) -> Dict[str, Any]:
+    def build_graph(self, publications: List[Dict[str, Any]], datasets: Optional[List[Dict[str, Any]]] = None) -> Dict[str, Any]:
         """
         Build knowledge graph from publications with millisecond-level performance
         
@@ -63,9 +51,19 @@ class CartographerAgent:
             Graph statistics with build time
         """
         start_time = time.time()
+
+        # Rebuilds are deterministic and must not retain entities from a prior
+        # corpus snapshot.
+        self.graph['publications'].clear()
+        self.graph['subjects'].clear()
+        self.graph['stressors'].clear()
+        self.graph['connections'].clear()
+        self.subject_index.clear()
+        self.stressor_index.clear()
         
         for pub in publications:
-            pub_id = pub.get('pmid', '') or pub.get('title', '')[:50]
+            record_id = pub.get('id')
+            pub_id = str(record_id) if record_id is not None and str(record_id).strip() else (pub.get('pmid', '') or pub.get('title', '')[:50])
             
             # Store publication
             self.graph['publications'][pub_id] = pub
@@ -87,6 +85,11 @@ class CartographerAgent:
                 for stressor in pub.get('stressors', []):
                     key = (subject, stressor)
                     self.graph['connections'][key].append(pub_id)
+
+        typed_graph_stats = self.knowledge_graph.build(publications, datasets=datasets or [])
+        neo4j_sync = {'status': 'disabled'}
+        if self.settings.neo4j_sync_on_build:
+            neo4j_sync = self._sync_neo4j_if_configured()
         
         # Cache statistics for instant retrieval
         self.build_time = (time.time() - start_time) * 1000  # Convert to ms
@@ -104,10 +107,36 @@ class CartographerAgent:
             'avg_stressors_per_pub': round(
                 sum(len(pub.get('stressors', [])) for pub in self.graph['publications'].values()) / 
                 max(len(self.graph['publications']), 1), 2
-            )
+            ),
+            'graph_backend': typed_graph_stats['backend'],
+            'graph_nodes': typed_graph_stats['nodes'],
+            'graph_edges': typed_graph_stats['edges'],
+            'graph_node_types': typed_graph_stats['node_types'],
+            'graph_edge_types': typed_graph_stats['edge_types'],
+            'neo4j_sync': neo4j_sync,
         }
         
         return self.cached_stats
+
+    def _sync_neo4j_if_configured(self) -> Dict[str, Any]:
+        """Persist to Neo4j only when explicitly enabled and configured."""
+        import os
+
+        uri = os.getenv('NEO4J_URI', '').strip()
+        username = os.getenv('NEO4J_USERNAME', '').strip()
+        password = os.getenv('NEO4J_PASSWORD', '')
+        if not all((uri, username, password)):
+            return {'status': 'skipped', 'reason': 'NEO4J_URI/NEO4J_USERNAME/NEO4J_PASSWORD not configured'}
+        try:
+            return self.knowledge_graph.persist_to_neo4j(
+                uri,
+                username,
+                password,
+                database=self.settings.neo4j_database or None,
+            )
+        except Exception as exc:
+            self.log(f'Neo4j sync failed; retaining local NetworkX graph: {exc}')
+            return {'status': 'failed', 'error': str(exc)}
     
     def get_statistics(self) -> Dict[str, Any]:
         """Get cached graph statistics in <5ms"""
@@ -117,8 +146,13 @@ class CartographerAgent:
             'total_publications': len(self.graph['publications']),
             'unique_subjects': len(self.graph['subjects']),
             'unique_stressors': len(self.graph['stressors']),
-            'connections': len(self.graph['connections'])
+            'connections': len(self.graph['connections']),
+            **self.knowledge_graph.stats(),
         }
+
+    def query_typed_graph(self, entity_type: Optional[str] = None, name: Optional[str] = None, limit: int = 50) -> List[Dict[str, Any]]:
+        """Query the typed NetworkX graph without exposing its internal object."""
+        return self.knowledge_graph.query(entity_type=entity_type, name=name, limit=limit)
     
     def query_by_subject(self, subject: str, limit: Optional[int] = None) -> List[Dict[str, Any]]:
         """
@@ -208,6 +242,12 @@ class CartographerAgent:
             'subjects': len(self.graph['subjects']),
             'stressors': len(self.graph['stressors']),
             'subject_stressor_pairs': len(self.graph['connections']),
+            'datasets': self.knowledge_graph.stats().get('datasets', 0),
+            'graph_backend': self.knowledge_graph.stats().get('backend', 'networkx'),
+            'graph_nodes': self.knowledge_graph.stats().get('nodes', 0),
+            'graph_edges': self.knowledge_graph.stats().get('edges', 0),
+            'graph_node_types': self.knowledge_graph.stats().get('node_types', {}),
+            'graph_edge_types': self.knowledge_graph.stats().get('edge_types', {}),
             'top_subjects': sorted(
                 [(s, len(p)) for s, p in self.graph['subjects'].items()],
                 key=lambda x: x[1],

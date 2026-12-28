@@ -1,0 +1,14 @@
+{
+  "source": "NCBI PubMed",
+  "query": "((spaceflight[Title/Abstract] OR \"space flight\"[Title/Abstract] OR microgravity[Title/Abstract] OR \"space radiation\"[Title/Abstract]) AND (biolog*[Title/Abstract] OR plant*[Title/Abstract] OR cell*[Title/Abstract] OR mouse[Title/Abstract] OR mice[Title/Abstract] OR astronaut*[Title/Abstract]))",
+  "matched_by_ncbi": 8164,
+  "fetched_from_ncbi": 8159,
+  "merged_unique_records": 8946,
+  "records_with_abstract": 8619,
+  "generated_at_utc": "2026-09-29T17:32:09.915549+00:00",
+  "metadata_only": true,
+  "full_text_note": "Full text is retained separately only when PMC access permits it.",
+  "pmc_records_in_corpus": 3437,
+  "full_text_available": 3019,
+  "full_text_cache": "/Users/rafi/Downloads/Project-Chimera-master/data/pmc_full_text_cache.json"
+}

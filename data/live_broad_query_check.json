@@ -1,0 +1,133 @@
+{
+  "question": "How does microgravity affect bone loss in mice?",
+  "persona": "Research Scientist",
+  "seconds": 592.166,
+  "cached_answer": false,
+  "roles": [
+    "orchestrator",
+    "nasa_data",
+    "librarian",
+    "cartographer",
+    "analyst",
+    "communicator",
+    "reviewer",
+    "auditor",
+    "orchestrator",
+    "nasa_data",
+    "librarian",
+    "cartographer",
+    "analyst",
+    "communicator",
+    "reviewer",
+    "auditor"
+  ],
+  "expected_no_evidence": false,
+  "source_pmids": [
+    "40138271",
+    "23637819",
+    "40894391",
+    "36584865"
+  ],
+  "audit": {
+    "grounding_score": 0.0,
+    "is_grounded": false,
+    "needs_correction": false,
+    "reflexion_note": "Audit skipped because a source-backed synthesis and review did not complete.",
+    "audit_status": "UNVERIFIED",
+    "claim_checks": [],
+    "identity_verification": "verified"
+  },
+  "retrieval": {
+    "strategy": "graph_rrf_rerank",
+    "graph_candidates": 32,
+    "reranked_candidates": 20,
+    "reranker_cache_hits": 16,
+    "best_reranker_score": 6.550297737121582,
+    "minimum_reranker_score": -5.0,
+    "relevance_rejections": 1,
+    "rejection_reason": null,
+    "timings": {
+      "bm25_ms": 1041.8976260116324,
+      "dense_ms": 1167.741541925352,
+      "graph_ms": 886.1451660050079,
+      "fusion_ms": 2.1509170182980597,
+      "rerank_ms": 690.922292007599
+    },
+    "semantic_candidates": 33,
+    "keyword_candidates": 37,
+    "phrase_candidates": 0,
+    "fused_candidates": 87,
+    "returned": 19,
+    "reranking_enabled": true,
+    "matched_entities": [
+      {
+        "id": "gene:mice",
+        "name": "MICE"
+      },
+      {
+        "id": "organism:mice",
+        "name": "Mice"
+      }
+    ],
+    "communities": [
+      {
+        "id": 6,
+        "entities": [
+          "Bone and Bones",
+          "Calcium",
+          "Calcium",
+          "Bone Density",
+          "Bone Resorption",
+          "Stress, Mechanical",
+          "Osteoporosis",
+          "Femur"
+        ],
+        "method": "Louvain on publication/entity edges"
+      },
+      {
+        "id": 7,
+        "entities": [
+          "Adult",
+          "Rats",
+          "Weightlessness",
+          "Time Factors",
+          "Humans",
+          "Rats",
+          "Adaptation, Physiological",
+          "Middle Aged"
+        ],
+        "method": "Louvain on publication/entity edges"
+      },
+      {
+        "id": 2,
+        "entities": [
+          "Tissue",
+          "Cells, Cultured",
+          "Tissues",
+          "apoptosis",
+          "Cell Differentiation",
+          "Signal Transduction",
+          "Cell Proliferation",
+          "Cell Line"
+        ],
+        "method": "Louvain on publication/entity edges"
+      }
+    ],
+    "graph_nodes": 53936,
+    "graph_edges": 222465,
+    "community_count": 709,
+    "method": "two-hop graph expansion + Louvain community retrieval",
+    "identity_counts": {
+      "verified": 19
+    }
+  },
+  "persona_synthesis": {
+    "status": "fallback_shared_analysis",
+    "objective": "Prioritize study design, organisms, exposure conditions, biological mechanisms, conflicting evidence, and experiments needed to resolve uncertainty. Retain relevant scientific terminology."
+  },
+  "errors": [
+    "Source quote audit did not pass",
+    "Audience synthesis did not complete"
+  ],
+  "passed": false
+}

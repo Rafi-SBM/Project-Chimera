@@ -1,0 +1,47 @@
+{
+  "benchmark": "Project Chimera retrieval",
+  "corpus_size": 8946,
+  "bm25_documents": 8946,
+  "semantic_search_enabled": true,
+  "reranking_enabled": true,
+  "iterations": 2,
+  "queries": [
+    "radiation oxidative stress",
+    "microgravity bone loss",
+    "plant photosynthesis spaceflight",
+    "muscle atrophy",
+    "cardiovascular system mice",
+    "immune response microgravity"
+  ],
+  "limit": 5,
+  "environment": {
+    "python": "3.12.1",
+    "platform": "macOS-27.0-arm64-arm-64bit"
+  },
+  "stages": {
+    "bm25": {
+      "samples": 12,
+      "min_ms": 5.085,
+      "p50_ms": 9.683,
+      "p95_ms": 11.51,
+      "mean_ms": 9.201,
+      "max_ms": 11.995
+    },
+    "semantic_faiss": {
+      "samples": 12,
+      "min_ms": 10.009,
+      "p50_ms": 14.937,
+      "p95_ms": 58.345,
+      "mean_ms": 23.566,
+      "max_ms": 65.133
+    },
+    "hybrid_bm25_faiss": {
+      "samples": 12,
+      "min_ms": 598.769,
+      "p50_ms": 966.978,
+      "p95_ms": 24875.163,
+      "mean_ms": 5599.29,
+      "max_ms": 46965.355
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "question": "Which organism was studied in the Bion-M 1 training and selection paper? Answer in one short sentence.",
+  "persona": "Research Scientist",
+  "seconds": 478.027,
+  "cached_answer": false,
+  "roles": [
+    "orchestrator",
+    "nasa_data",
+    "librarian",
+    "cartographer",
+    "analyst",
+    "communicator",
+    "reviewer",
+    "auditor"
+  ],
+  "expected_no_evidence": false,
+  "source_pmids": [
+    "25133741",
+    "11537807"
+  ],
+  "audit": {
+    "grounding_score": 1.0,
+    "is_grounded": true,
+    "needs_correction": false,
+    "reflexion_note": "Every checked claim has a model-selected, exact source quote. This is automated source-support checking, not independent scientific validation.",
+    "audit_status": "PASSED",
+    "claim_checks": [
+      {
+        "claim_id": "C1",
+        "source_id": "S1",
+        "evidence_id": "S1:E2",
+        "quote": "The principal species for biomedical research in this project was the mouse.",
+        "supported": true
+      },
+      {
+        "claim_id": "C2",
+        "source_id": "S1",
+        "evidence_id": "S1:E9",
+        "quote": "Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet.",
+        "supported": true
+      },
+      {
+        "claim_id": "C3",
+        "source_id": "S1",
+        "evidence_id": "S1:E13",
+        "quote": "After the flight, mice were in good condition for biomedical studies and displayed signs of pronounced disadaptation to Earth's gravity.",
+        "supported": true
+      }
+    ],
+    "score_basis": "claims_with_valid_source_quotes",
+    "identity_verification": "verified"
+  },
+  "retrieval": {
+    "strategy": "graph_rrf_rerank",
+    "graph_candidates": 32,
+    "reranked_candidates": 20,
+    "reranker_cache_hits": 0,
+    "best_reranker_score": 4.3942975997924805,
+    "minimum_reranker_score": -5.0,
+    "relevance_rejections": 18,
+    "rejection_reason": null,
+    "timings": {
+      "bm25_ms": 1267.4473749357276,
+      "dense_ms": 1396.2746250326745,
+      "graph_ms": 725.2849159995094,
+      "fusion_ms": 5.7464169804006815,
+      "rerank_ms": 1275.3691250109114
+    },
+    "semantic_candidates": 34,
+    "keyword_candidates": 34,
+    "phrase_candidates": 0,
+    "fused_candidates": 85,
+    "returned": 2,
+    "reranking_enabled": true,
+    "matched_entities": [],
+    "communities": [
+      {
+        "id": 18,
+        "entities": [
+          "Astronauts",
+          "Aerospace Medicine",
+          "United States",
+          "Equipment Design",
+          "Isolation",
+          "Brain",
+          "United States National Aeronautics and Space Administration",
+          "Confinement"
+        ],
+        "method": "Louvain on publication/entity edges"
+      },
+      {
+        "id": 7,
+        "entities": [
+          "Adult",
+          "Rats",
+          "Weightlessness",
+          "Time Factors",
+          "Humans",
+          "Rats",
+          "Adaptation, Physiological",
+          "Middle Aged"
+        ],
+        "method": "Louvain on publication/entity edges"
+      },
+      {
+        "id": 2,
+        "entities": [
+          "Tissue",
+          "Cells, Cultured",
+          "Tissues",
+          "apoptosis",
+          "Cell Differentiation",
+          "Signal Transduction",
+          "Cell Proliferation",
+          "Cell Line"
+        ],
+        "method": "Louvain on publication/entity edges"
+      }
+    ],
+    "graph_nodes": 53936,
+    "graph_edges": 222465,
+    "community_count": 709,
+    "method": "two-hop graph expansion + Louvain community retrieval",
+    "identity_counts": {
+      "verified": 2
+    }
+  },
+  "persona_synthesis": {
+    "status": "generated",
+    "objective": "Prioritize study design, organisms, exposure conditions, biological mechanisms, conflicting evidence, and experiments needed to resolve uncertainty. Retain relevant scientific terminology."
+  },
+  "errors": [],
+  "passed": true
+}

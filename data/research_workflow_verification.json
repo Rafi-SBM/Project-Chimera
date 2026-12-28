@@ -1,0 +1,35 @@
+{
+  "question": "How does microgravity affect bone loss in mice?",
+  "persona": "Mission Architect",
+  "elapsed_seconds": 244.05,
+  "roles": [
+    "orchestrator",
+    "nasa_data",
+    "librarian",
+    "cartographer",
+    "analyst",
+    "communicator",
+    "reviewer",
+    "auditor"
+  ],
+  "plan_mode": "policy_fallback",
+  "persona_synthesis_status": "generated",
+  "source_count": 4,
+  "source_pmids": [
+    "40138271",
+    "23637819",
+    "40894391",
+    "36584865"
+  ],
+  "identity_statuses": [
+    "verified",
+    "verified",
+    "verified",
+    "verified"
+  ],
+  "audit_status": "PASSED",
+  "checked_claims": 4,
+  "all_claim_quotes_valid": true,
+  "graph_candidates": 32,
+  "limitation": "One exercised local scenario; automated quote checks do not replace expert scientific review."
+}

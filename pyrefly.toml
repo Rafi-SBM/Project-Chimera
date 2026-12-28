@@ -1,0 +1,16 @@
+# Pyrefly configuration file to resolve project virtual environment
+[environment]
+python = "venv/bin/python"
+python_version = "3.12"
+search_paths = [
+    ".",
+    "backend",
+    "backend/agents",
+    "venv/lib/python3.12/site-packages"
+]
+extra_paths = [
+    ".",
+    "backend",
+    "backend/agents",
+    "venv/lib/python3.12/site-packages"
+]

@@ -1,0 +1,106 @@
+{
+  "question": "Give me a chocolate cake recipe with baking temperatures",
+  "persona": "Research Scientist",
+  "seconds": 32.893,
+  "cached_answer": false,
+  "roles": [
+    "orchestrator",
+    "nasa_data",
+    "librarian",
+    "cartographer",
+    "analyst",
+    "communicator",
+    "reviewer",
+    "auditor"
+  ],
+  "expected_no_evidence": true,
+  "source_pmids": [],
+  "audit": {
+    "grounding_score": 0.0,
+    "is_grounded": false,
+    "needs_correction": false,
+    "reflexion_note": "Some source identities could not be verified against PubMed. Do not present these citations as verified. No source text is available for auditing.",
+    "audit_status": "UNVERIFIED",
+    "claim_checks": [],
+    "identity_verification": "unverified"
+  },
+  "retrieval": {
+    "strategy": "graph_rrf_rerank",
+    "graph_candidates": 32,
+    "reranked_candidates": 20,
+    "reranker_cache_hits": 0,
+    "best_reranker_score": -10.98405647277832,
+    "minimum_reranker_score": -5.0,
+    "relevance_rejections": 20,
+    "rejection_reason": "No sufficiently relevant sources passed the retrieval check",
+    "timings": {
+      "bm25_ms": 918.6780420131981,
+      "dense_ms": 1224.2736240150407,
+      "graph_ms": 1035.1009160513058,
+      "fusion_ms": 5.706208001356572,
+      "rerank_ms": 2555.2935000159778
+    },
+    "semantic_candidates": 24,
+    "keyword_candidates": 28,
+    "phrase_candidates": 0,
+    "fused_candidates": 77,
+    "returned": 0,
+    "reranking_enabled": true,
+    "matched_entities": [],
+    "communities": [
+      {
+        "id": 2,
+        "entities": [
+          "Tissue",
+          "Cells, Cultured",
+          "Tissues",
+          "apoptosis",
+          "Cell Differentiation",
+          "Signal Transduction",
+          "Cell Proliferation",
+          "Cell Line"
+        ],
+        "method": "Louvain on publication/entity edges"
+      },
+      {
+        "id": 1,
+        "entities": [
+          "Plant",
+          "Plants",
+          "Gravitation",
+          "Hypoxia",
+          "Rotation",
+          "Temperature",
+          "Heat",
+          "Arabidopsis"
+        ],
+        "method": "Louvain on publication/entity edges"
+      },
+      {
+        "id": 0,
+        "entities": [
+          "Mice",
+          "Cosmic Radiation",
+          "Mouse",
+          "Mice, Inbred C57BL",
+          "Spacecraft",
+          "oxidative stress",
+          "Radiation Dosage",
+          "Extraterrestrial Environment"
+        ],
+        "method": "Louvain on publication/entity edges"
+      }
+    ],
+    "graph_nodes": 53936,
+    "graph_edges": 222465,
+    "community_count": 709,
+    "method": "two-hop graph expansion + Louvain community retrieval",
+    "identity_counts": {}
+  },
+  "persona_synthesis": {
+    "status": "unavailable",
+    "objective": "Prioritize study design, organisms, exposure conditions, biological mechanisms, conflicting evidence, and experiments needed to resolve uncertainty. Retain relevant scientific terminology."
+  },
+  "errors": [],
+  "passed": true
+}

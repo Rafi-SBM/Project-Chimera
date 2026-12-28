@@ -20,6 +20,18 @@ from datetime import datetime, timedelta
 import time
 import re
 from collections import defaultdict
+from urllib.parse import urljoin
+import os
+import json
+import ssl
+import certifi
+import tempfile
+try:
+    DEFAULT_SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
+except Exception:
+    DEFAULT_SSL_CONTEXT = ssl.create_default_context()
+from backend.catalog import search_datasets
+from backend.config import get_settings
 
 
 class NASADataSourceManager:
@@ -39,13 +51,16 @@ class NASADataSourceManager:
     - Background refresh: Non-blocking
     """
     
-    def __init__(self, cache_ttl_minutes: int = 60):
+    def __init__(self, cache_ttl_minutes: int = 1440): # 24 hours
+        settings = get_settings()
         self.name = "NASA Data Source Manager"
+        self.cache_file = os.path.join(os.path.dirname(__file__), '..', '..', settings.nasa_cache_file)
+        self.allow_live_fetch = settings.allow_live_nasa_fetch
         
         # Data sources
         self.sources = {
             'biological_physical': {
-                'url': 'https://science.nasa.gov/biological-physical/data/',
+                'url': 'https://visualization.osdr.nasa.gov/biodata/api/v2/datasets/',
                 'name': 'NASA Biological & Physical Sciences',
                 'last_fetch': None,
                 'data': [],
@@ -67,10 +82,16 @@ class NASADataSourceManager:
             }
         }
         
+        snapshot = os.path.join(os.path.dirname(__file__), '..', '..', settings.dataset_json_file)
+        if os.path.exists(snapshot):
+            with open(snapshot) as handle:
+                self.sources['biological_physical']['data'] = json.load(handle)
+            self.sources['biological_physical']['status'] = 'indexed'
+
         # Performance settings
         self.cache_ttl = timedelta(minutes=cache_ttl_minutes)
         self.rate_limit_delay = 1.0  # 1 second between requests
-        self.timeout = 30  # 30 second timeout
+        self.timeout = min(max(int(getattr(settings, 'nasa_fetch_timeout_seconds', 10)), 5), 15)
         self.max_retries = 3
         
         # Statistics
@@ -86,7 +107,34 @@ class NASADataSourceManager:
         """Format log message"""
         return f"[{self.name}] {message}"
     
-    async def fetch_all_sources(self) -> Dict[str, Any]:
+    def restore_saved_listings(self) -> None:
+        """Load the last refreshed listings once, so a refresh survives a restart.
+
+        Snapshot records carry full metadata, so they win over refreshed entries
+        with the same accession and are never dropped by an older saved listing.
+        """
+        if self.stats['last_update'] or not os.path.exists(self.cache_file):
+            return
+        try:
+            with open(self.cache_file, 'r') as f:
+                saved = json.load(f)
+            last_update = datetime.fromisoformat(saved['stats']['last_update'].replace('Z', '+00:00')).replace(tzinfo=None)
+            for key, value in saved['sources'].items():
+                if key not in self.sources or not value.get('data'):
+                    continue
+                source = self.sources[key]
+                snapshot = {record.get('accession'): record for record in source['data']} if key == 'biological_physical' else {}
+                records = [snapshot.pop(record.get('accession'), record) for record in value['data']]
+                last_fetch = value.get('last_fetch')
+                source.update(
+                    data=records + list(snapshot.values()), status='cached',
+                    last_fetch=datetime.fromisoformat(last_fetch.replace('Z', '+00:00')).replace(tzinfo=None) if last_fetch else None)
+            self.stats['last_update'] = last_update
+            self.stats['total_records'] = sum(len(source['data']) for source in self.sources.values())
+        except (OSError, ValueError, KeyError, TypeError, AttributeError) as e:
+            self.log(f"Cache load error: {e}")
+
+    async def fetch_all_sources(self, force: bool = False) -> Dict[str, Any]:
         """
         Fetch data from all NASA sources in parallel
         
@@ -99,14 +147,23 @@ class NASADataSourceManager:
             Statistics about fetched data
         """
         start_time = time.time()
+
+        if not self.allow_live_fetch:
+            return {
+                'status': 'disabled',
+                'total_records': self.stats['total_records'],
+                'sources': {k: {'count': len(v['data']), 'status': 'disabled'} for k, v in self.sources.items()}
+            }
         
+        self.restore_saved_listings()
+
         # Check if cache is still fresh
-        if self._is_cache_fresh():
+        if not force and self._is_cache_fresh():
             return {
                 'status': 'cached',
                 'total_records': self.stats['total_records'],
                 'sources': {k: len(v['data']) for k, v in self.sources.items()},
-                'cache_age_minutes': (datetime.now() - self.stats['last_update']).seconds // 60
+                'cache_age_minutes': int((datetime.now() - self.stats['last_update']).total_seconds() // 60)
             }
         
         # Fetch all sources in parallel
@@ -120,9 +177,29 @@ class NASADataSourceManager:
         
         # Update statistics
         self.stats['last_update'] = datetime.now()
-        self.stats['sources_fetched'] = sum(1 for r in results if not isinstance(r, Exception))
+        self.stats['sources_fetched'] = sum(1 for v in self.sources.values() if v['status'] == 'success')
         self.stats['total_records'] = sum(len(source['data']) for source in self.sources.values())
         self.stats['fetch_times']['all_sources'] = round((time.time() - start_time) * 1000, 2)
+        
+        # Save to persistent cache
+        try:
+            os.makedirs(os.path.dirname(self.cache_file), exist_ok=True)
+            cache_stats = self.stats.copy()
+            if isinstance(cache_stats['last_update'], datetime):
+                cache_stats['last_update'] = cache_stats['last_update'].isoformat()
+            serializable_sources = {}
+            for key, source in self.sources.items():
+                serializable = dict(source)
+                if isinstance(serializable.get('last_fetch'), datetime):
+                    serializable['last_fetch'] = serializable['last_fetch'].isoformat()
+                serializable_sources[key] = serializable
+            cache_dir = os.path.dirname(self.cache_file) or "."
+            with tempfile.NamedTemporaryFile('w', dir=cache_dir, delete=False, encoding='utf-8') as f:
+                json.dump({'sources': serializable_sources, 'stats': cache_stats}, f)
+                temp_name = f.name
+            os.replace(temp_name, self.cache_file)
+        except Exception as e:
+            self.log(f"Cache save error: {e}")
         
         return {
             'status': 'success',
@@ -140,72 +217,31 @@ class NASADataSourceManager:
         return age < self.cache_ttl
     
     async def fetch_biological_physical_data(self) -> List[Dict[str, Any]]:
-        """
-        Scrape NASA Biological & Physical Sciences data portal
-        
-        **STRUCTURE:**
-        - Datasets with metadata
-        - Research projects
-        - Publications
-        """
-        source_key = 'biological_physical'
-        start_time = time.time()
-        
+        """Refresh the official OSDR dataset listing; retain the snapshot on outage."""
+        source = self.sources['biological_physical']
         try:
-            async with aiohttp.ClientSession() as session:
-                async with session.get(
-                    self.sources[source_key]['url'],
-                    timeout=aiohttp.ClientTimeout(total=self.timeout)
-                ) as response:
-                    if response.status != 200:
-                        self.sources[source_key]['status'] = f'error_{response.status}'
-                        return []
-                    
-                    html = await response.text()
-                    soup = BeautifulSoup(html, 'html.parser')
-                    
-                    # Parse data (structure depends on actual page)
-                    datasets = []
-                    
-                    # Look for dataset links or entries
-                    # This is a generic parser - actual implementation depends on page structure
-                    for item in soup.find_all(['article', 'div'], class_=re.compile('dataset|publication|project', re.I)):
-                        title_elem = item.find(['h1', 'h2', 'h3', 'h4', 'a'])
-                        if title_elem:
-                            datasets.append({
-                                'source': 'NASA Biological & Physical Sciences',
-                                'title': title_elem.get_text(strip=True),
-                                'url': self.sources[source_key]['url'],
-                                'type': 'dataset',
-                                'fetched_at': datetime.now().isoformat()
-                            })
-                    
-                    # If no specific elements found, look for links
-                    if not datasets:
-                        links = soup.find_all('a', href=True)
-                        for link in links[:50]:  # Limit to first 50 links
-                            text = link.get_text(strip=True)
-                            if text and len(text) > 10:  # Filter out navigation links
-                                datasets.append({
-                                    'source': 'NASA Biological & Physical Sciences',
-                                    'title': text,
-                                    'url': link['href'] if link['href'].startswith('http') else self.sources[source_key]['url'] + link['href'],
-                                    'type': 'resource',
-                                    'fetched_at': datetime.now().isoformat()
-                                })
-                    
-                    self.sources[source_key]['data'] = datasets
-                    self.sources[source_key]['last_fetch'] = datetime.now()
-                    self.sources[source_key]['status'] = 'success'
-                    self.stats['fetch_times'][source_key] = round((time.time() - start_time) * 1000, 2)
-                    
-                    return datasets
-        
-        except Exception as e:
-            self.sources[source_key]['status'] = f'error: {str(e)}'
-            self.stats['fetch_times'][source_key] = round((time.time() - start_time) * 1000, 2)
-            return []
-    
+            async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=self.timeout)) as session:
+                async with session.get(source['url'], ssl=DEFAULT_SSL_CONTEXT) as response:
+                    response.raise_for_status()
+                    listing = await response.json()
+            existing = {record.get('accession'): record for record in source['data']}
+            records = []
+            for accession in listing:
+                if not re.fullmatch(r'OSD-\d+', accession):
+                    continue
+                records.append(existing.get(accession) or {
+                    'accession': accession, 'title': accession,
+                    'url': f'https://osdr.nasa.gov/bio/repo/data/studies/{accession}',
+                    'source': 'NASA OSDR/GeneLab', 'type': 'dataset',
+                })
+            if not records:
+                raise ValueError('The OSDR listing contained no dataset accessions')
+            source.update(data=records, status='success', last_fetch=datetime.now())
+            return records
+        except Exception:
+            source['status'] = 'stale' if source['data'] else 'error'
+            return source['data']
+
     async def fetch_nslsl_data(self) -> List[Dict[str, Any]]:
         """
         Scrape NASA Space Life Sciences Lab data
@@ -219,7 +255,8 @@ class NASADataSourceManager:
         start_time = time.time()
         
         try:
-            async with aiohttp.ClientSession() as session:
+            connector = aiohttp.TCPConnector(ssl=DEFAULT_SSL_CONTEXT)
+            async with aiohttp.ClientSession(connector=connector) as session:
                 async with session.get(
                     self.sources[source_key]['url'],
                     timeout=aiohttp.ClientTimeout(total=self.timeout)
@@ -255,7 +292,7 @@ class NASADataSourceManager:
                                 lab_data.append({
                                     'source': 'NASA Space Life Sciences Lab',
                                     'title': text,
-                                    'url': link['href'] if link['href'].startswith('http') else self.sources[source_key]['url'] + link['href'],
+                                    'url': urljoin(self.sources[source_key]['url'], link['href']),
                                     'type': 'resource',
                                     'fetched_at': datetime.now().isoformat()
                                 })
@@ -285,7 +322,8 @@ class NASADataSourceManager:
         start_time = time.time()
         
         try:
-            async with aiohttp.ClientSession() as session:
+            connector = aiohttp.TCPConnector(ssl=DEFAULT_SSL_CONTEXT)
+            async with aiohttp.ClientSession(connector=connector) as session:
                 async with session.get(
                     self.sources[source_key]['url'],
                     timeout=aiohttp.ClientTimeout(total=self.timeout)
@@ -322,7 +360,7 @@ class NASADataSourceManager:
                                 tasks.append({
                                     'source': 'NASA Task Book',
                                     'title': text,
-                                    'url': link['href'] if link['href'].startswith('http') else self.sources[source_key]['url'] + link['href'],
+                                    'url': urljoin(self.sources[source_key]['url'], link['href']),
                                     'type': 'research_task',
                                     'fetched_at': datetime.now().isoformat()
                                 })
@@ -345,7 +383,7 @@ class NASADataSourceManager:
         
         **PERFORMANCE:**
         - Cached data: <10ms search time
-        - Uses simple keyword matching (fast)
+        - Ranks metadata by meaningful query terms; common words are ignored
         
         Args:
             query: Search keywords
@@ -354,26 +392,13 @@ class NASADataSourceManager:
         Returns:
             Matching records from all sources
         """
-        start_time = time.time()
-        query_lower = query.lower()
-        results = []
-        
-        for source_key, source_data in self.sources.items():
-            for record in source_data['data']:
-                title_lower = record.get('title', '').lower()
-                if any(keyword in title_lower for keyword in query_lower.split()):
-                    results.append({
-                        **record,
-                        'source_key': source_key,
-                        'relevance': sum(1 for keyword in query_lower.split() if keyword in title_lower)
-                    })
-        
-        # Sort by relevance
-        results.sort(key=lambda x: x.get('relevance', 0), reverse=True)
-        
-        search_time = round((time.time() - start_time) * 1000, 2)
-        
-        return results[:limit]
+        records = [
+            {**record, 'source_key': source_key}
+            for source_key, source_data in self.sources.items()
+            for record in source_data['data']
+        ]
+        # Questions carry many words; two meaningful matches keep results on topic.
+        return search_datasets(records, query, minimum_terms=2)[:limit]
     
     def get_all_data(self) -> Dict[str, List[Dict[str, Any]]]:
         """
@@ -392,7 +417,7 @@ class NASADataSourceManager:
             **self.stats,
             'sources': {
                 k: {
-                    'status': v['status'],
+                    'status': v['status'] if self.allow_live_fetch or v['data'] else 'disabled',
                     'count': len(v['data']),
                     'last_fetch': v['last_fetch'].isoformat() if v['last_fetch'] else None
                 }

@@ -1,0 +1,844 @@
+[
+  {
+    "query_number": 1,
+    "query": "What are the molecular mechanisms driving muscle atrophy in rodents during spaceflight?",
+    "elapsed_ms": 736820.28,
+    "confidence": "Medium Confidence",
+    "consensus": "<strong>Medium Confidence</strong> (analyzed across 31 NASA OSDR publications)<br/><br/>Spaceflight induces skeletal <span class=\"entity\">muscle</span> atrophy in mice, with metabolic crosstalk between liver and <span class=\"entity\">muscle</span>; drug repurposing targets for skeletal <span class=\"entity\">muscle</span> atrophy were identified in flown mice; mammalian and invertebrate models offer complementary mechanistic insights on <span class=\"entity\">muscle</span> responses to spaceflight <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>. The retrieved studies include mouse and <span class=\"entity\">rodent</span> models under spaceflight and hind-limb unloading conditions <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-2]</a>.",
+    "contradictions": "No major contradictions detected in the reviewed literature.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong>",
+    "evidence_count": 15,
+    "evidence_samples": [
+      {
+        "title": "Muscle atrophy phenotype gene expression during spaceflight is linked to a metabolic crosstalk in both the liver and the muscle in mice.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Detection of Target Genes for Drug Repurposing to Treat Skeletal Muscle Atrophy in Mice Flown in Spaceflight",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Mammalian and Invertebrate Models as Complementary Tools for Gaining Mechanistic Insight on Muscle Responses to Spaceflight",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Transcriptomics analysis reveals molecular alterations underpinning spaceflight dermatology.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11166967/",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight and hind limb unloading induces an arthritic phenotype in knee articular cartilage and menisci of rodents",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8131644/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "rodents",
+      "Rodent",
+      "Muscle",
+      "muscle"
+    ]
+  },
+  {
+    "query_number": 2,
+    "query": "How does high-LET space radiation induce complex DNA double-strand breaks in hematopoietic cells?",
+    "elapsed_ms": 572665.17,
+    "confidence": "Medium Confidence",
+    "consensus": "<strong>Medium Confidence</strong> (analyzed across 31 NASA OSDR publications)<br/><br/>HZE <span class=\"entity\">radiation</span> induces transcriptional responses shared with conventional stresses and a core DSB response specific to clastogenic treatments <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5116466/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>. Acute exposure to high-dose gamma-<span class=\"entity\">radiation</span> results in transient activation of bone lining <span class=\"entity\">cells</span> <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4042434/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-2]</a>. Ionizing <span class=\"entity\">radiation</span> stimulates expression of pro-osteoclastogenic genes in marrow and skeletal tissue <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-3]</a>. Weightlessness, isoproterenol, and <span class=\"entity\">radiation</span> exhibit synergistic effects on DNA damage response and cytokine production in immune <span class=\"entity\">cells</span> <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6275019/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-4]</a>. Chromosomal positioning and epigenetic architecture influence DNA methylation patterns triggered by galactic cosmic <span class=\"entity\">radiation</span> <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10789781/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-5]</a>.",
+    "contradictions": "No major contradictions detected in the reviewed literature.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong>",
+    "evidence_count": 15,
+    "evidence_samples": [
+      {
+        "title": "High atomic weight, high-energy radiation (HZE) induces transcriptional responses shared with conventional stresses in addition to a core \"DSB\" response specific to clastogenic treatments",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5116466/",
+        "year": ""
+      },
+      {
+        "title": "Acute exposure to high dose gamma-radiation results in transient activation of bone lining cells",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4042434/",
+        "year": ""
+      },
+      {
+        "title": "Ionizing Radiation Stimulates Expression of Pro-Osteoclastogenic Genes in Marrow and Skeletal Tissue",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Synergistic Effects of Weightlessness, Isoproterenol, and Radiation on DNA Damage Response and Cytokine Production in Immune Cells",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6275019/",
+        "year": ""
+      },
+      {
+        "title": "Chromosomal positioning and epigenetic architecture influence DNA methylation patterns triggered by galactic cosmic radiation",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10789781/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "radiation",
+      "Cells",
+      "space",
+      "Cell",
+      "Space Radiation"
+    ]
+  },
+  {
+    "query_number": 3,
+    "query": "What role do statoliths and PIN auxin efflux carriers play in Arabidopsis root gravitropism in microgravity?",
+    "elapsed_ms": 586475.96,
+    "confidence": "Medium Confidence",
+    "consensus": "<strong>Medium Confidence</strong> (analyzed across 28 NASA OSDR publications)<br/><br/><span class=\"entity\">Microgravity</span> and simulated <span class=\"entity\">microgravity</span> conditions affect <span class=\"entity\">Arabidopsis</span> <span class=\"entity\">root</span> growth <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4349987/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>. CNGC14 regulates <span class=\"entity\">root</span> gravitropism in <span class=\"entity\">Arabidopsis</span> (study 2) <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10414970/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-2]</a>. <span class=\"entity\">Microgravity</span> enhances the phenotype of the zigzag-1 gravitropism mutant (study 3) <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-3]</a>. Low-speed clinorotation induces <span class=\"entity\">root</span> tip curvatures reminiscent of gravitropism in <span class=\"entity\">Arabidopsis</span> (study 4) <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9861679/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-4]</a>. A novel blue-light phototropic response is observed in <span class=\"entity\">Arabidopsis</span> roots during <span class=\"entity\">microgravity</span> (study 5) <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-5]</a>.",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 <span class=\"entity\">Microgravity</span> enhances the zigzag-1 gravitropism mutant phenotype (study 3), while low-speed clinorotation induces <span class=\"entity\">root</span> curvatures reminiscent of gravitropism (study 4).<br/>\u2022 Study 5 reports a novel blue-light phototropic response in <span class=\"entity\">Arabidopsis</span> roots during <span class=\"entity\">microgravity</span>, which contrasts with the gravitropism-like <span class=\"entity\">root</span> curvatures induced by low-speed clinorotation in study 4.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong>",
+    "evidence_count": 15,
+    "evidence_samples": [
+      {
+        "title": "Proteomic study of microsomal proteins reveals a key role for Arabidopsis Annexin 1 in mediating heat stress-induced increase in intracellular calcium levels.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4349987/",
+        "year": ""
+      },
+      {
+        "title": "The cyclic nucleotide-gated channel CNGC14 regulates root gravitropism in Arabidopsis thaliana.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10414970/",
+        "year": ""
+      },
+      {
+        "title": "Microgravity enhances the phenotype of Arabidopsis zigzag-1 and reduces the Wortmannin-induced vacuole fusion in root cells.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Low-speed clinorotation of Brachypodium distachyon and Arabidopsis thaliana seedlings triggers root tip curvatures that are reminiscent of gravitropism.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9861679/",
+        "year": ""
+      },
+      {
+        "title": "A novel blue-light phototropic response is revealed in roots of Arabidopsis thaliana in microgravity.",
+        "url": "#",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Microgravity",
+      "arabidopsis",
+      "microgravity",
+      "Root",
+      "Arabidopsis"
+    ]
+  },
+  {
+    "query_number": 4,
+    "query": "What physiological factors contribute to Spaceflight-Associated Neuro-ocular Syndrome (SANS) in astronauts?",
+    "elapsed_ms": 410276.69,
+    "confidence": "Low Confidence",
+    "consensus": "<strong>Low Confidence</strong> (analyzed across 35 NASA OSDR publications)<br/><br/>Spaceflight induces conserved biological responses across model organisms (C <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>. elegans, mice, rats, astronaut-derived cells), including alterations in neuronal morphology, m6A RNA hypermethylation in blood, metabolic crosstalk between muscle and liver, vertebral bone loss with increased bone marrow adiposity, and renal dysfunction with pan-omic changes <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11166648/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-2]</a>.",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 C. elegans is an invertebrate model with a simplified nervous system, limiting direct comparability to mammalian spaceflight responses observed in mice, rats, and astronaut cells.<br/>\u2022 The provided studies report organ-specific effects (neuronal, muscular, renal, skeletal, hematopoietic) without integrated cross-organ pathway convergence, creating ambiguity in attributing a single dominant mechanism.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong><br/>\u2022 The provided sources do not include direct quantification of ocular tissue molecular or structural changes in response to microgravity and cosmic radiation exposure.<br/>\u2022 No study among the sources features longitudinal multi-omics integration linking m6A modification, mitochondrial stress, and immune-metabolic crosstalk to neuro-ocular structural outcomes.<br/>\u2022 The differential contribution of microgravity versus cosmic radiation is not addressed; 'spaceflight' stressors are conflated across the provided studies, and SANS-relevant ocular pathogenesis is not examined.",
+    "evidence_count": 15,
+    "evidence_samples": [
+      {
+        "title": "Spaceflight affects neuronal morphology and alters transcellular degradation of neuronal debris in adult Caenorhabditis elegans",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Direct RNA sequencing of astronaut blood reveals spaceflight-associated m6A increases and hematopoietic transcriptional responses",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11166648/",
+        "year": ""
+      },
+      {
+        "title": "Muscle atrophy phenotype gene expression during spaceflight is linked to a metabolic crosstalk in both the liver and the muscle in mice.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9576569/",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight-induced vertebral bone loss in ovariectomized rats is associated with increased bone marrow adiposity and no change in bone formation",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5515514/",
+        "year": ""
+      },
+      {
+        "title": "Cosmic kidney disease: an integrated pan-omic, physiological and morphological study into spaceflight-induced renal dysfunction",
+        "url": "#",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": []
+  },
+  {
+    "query_number": 5,
+    "query": "How does microgravity affect osteoblast differentiation and osteoclast-mediated bone resorption?",
+    "elapsed_ms": 489175.47,
+    "confidence": "Medium Confidence",
+    "consensus": "<strong>Medium Confidence</strong> (analyzed across 27 NASA OSDR publications)<br/><br/><span class=\"entity\">Microgravity</span> induces <span class=\"entity\">bone</span> loss through mechanisms involving osteoclast-mediated resorption and osteoblast suppression <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>. In murine hindlimb unloading models (Study 3), osteocyte apoptosis triggers RANKL production and <span class=\"entity\">bone</span> resorption <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-2]</a>. In <span class=\"entity\">microgravity</span> conditions (Study 1), osteoblasts exhibit CDKN1a/p21-mediated cell cycle inhibition <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5488280/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-3]</a>. Separately, <span class=\"entity\">microgravity</span> reduces the differentiation and regenerative potential of embryonic stem cells (Study 2) <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7324008/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-4]</a>.",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 Study 3 uses hindlimb unloading in mice, while Study 1 reports osteoblastic responses under <span class=\"entity\">microgravity</span> conditions; the source summaries specify different <span class=\"entity\">microgravity</span> models, and the provided studies do not compare mechanotransduction kinetics.<br/>\u2022 Study 1 highlights CDKN1a/p21-mediated osteoblast cell cycle inhibition as a primary mechanism, while Study 3 identifies osteocyte apoptosis-induced RANKL secretion as a resorption trigger; none of the provided sources directly connect CDKN1a/p21 dynamics to RANKL/OPG regulation.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong><br/>\u2022 The provided sources lack direct <span class=\"entity\">microgravity</span> flight data quantifying osteoblast-osteoclast crosstalk dynamics, with <span class=\"entity\">bone</span> studies employing hindlimb unloading (Study 3) and other <span class=\"entity\">microgravity</span> models (Studies 1, 2).<br/>\u2022 The provided sources do not contain time-resolved RANKL/OPG ratio measurements, NFATc1/NF-\u03baB signaling profiling, or data from true spaceflight conditions.<br/>\u2022 The provided sources do not characterize mechanosensitive transcriptional regulators (e.g., YAP/TAZ, \u03b2-catenin) in osteoblast-lineage cells exposed to <span class=\"entity\">microgravity</span>.",
+    "evidence_count": 15,
+    "evidence_samples": [
+      {
+        "title": "Microgravity induces pelvic bone loss through osteoclastic activity, osteocytic osteolysis, and osteoblastic cell cycle inhibition by CDKN1a/p21",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Microgravity Reduces the Differentiation and Regenerative Potential of Embryonic Stem Cells",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Osteocyte apoptosis caused by hindlimb unloading is required to trigger osteocyte RANKL production and subsequent resorption of cortical and trabecular bone in mice femurs.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5488280/",
+        "year": ""
+      },
+      {
+        "title": "Simulated Microgravity Enhances Oligodendrocyte Mitochondrial Function and Lipid Metabolism",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7324008/",
+        "year": ""
+      },
+      {
+        "title": "Simulated microgravity induces regionally distinct neurovascular and structural remodeling of skeletal muscle and cutaneous arteries in the rat",
+        "url": "#",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Microgravity",
+      "microgravity",
+      "bone",
+      "Bone"
+    ]
+  },
+  {
+    "query_number": 6,
+    "query": "How does spaceflight impact human T-cell activation and cytokine production?",
+    "elapsed_ms": 606465.64,
+    "confidence": "Medium Confidence",
+    "consensus": "<strong>Medium Confidence</strong> (analyzed across 34 NASA OSDR publications)<br/><br/>Spaceflight alters microRNA expression during T-<span class=\"entity\">cell</span> activation <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4653058/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>. Spaceflight impairs antigen-specific tolerance induction in vivo and increases inflammatory cytokines <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-2]</a>. Combined weightlessness, isoproterenol, and radiation synergistically modulate DNA damage response and cytokine production in immune cells <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-3]</a>.",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 One study reports that spaceflight alters microRNA expression during T-<span class=\"entity\">cell</span> activation, while another reports synergistic effects of weightlessness, isoproterenol, and radiation on cytokine production in immune cells, reflecting different stressor isolation approaches.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong>",
+    "evidence_count": 15,
+    "evidence_samples": [
+      {
+        "title": "Spaceflight alters expression of microRNA during T-cell activation",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4653058/",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight impairs antigen-specific tolerance induction in vivo and increases inflammatory cytokines.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Evaluating the effect of spaceflight on the host\u201a\u00c4\u00ecpathogen interaction between human intestinal epithelial cells and Salmonella Typhimurium",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "The Effect of spaceflight on mouse olfactory bulb volume, neurogenesis, and cell death indicates the protective effect of novel environment.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4152162/",
+        "year": ""
+      },
+      {
+        "title": "Synergistic Effects of Weightlessness, Isoproterenol, and Radiation on DNA Damage Response and Cytokine Production in Immune Cells",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6275019/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Cell",
+      "cell",
+      "human",
+      "Human"
+    ]
+  },
+  {
+    "query_number": 7,
+    "query": "What mitochondrial metabolic alterations and oxidative phosphorylation defects occur during space missions?",
+    "elapsed_ms": 350792.81,
+    "confidence": "Moderate Confidence",
+    "consensus": "<strong>Moderate Confidence</strong> (analyzed across 38 NASA OSDR publications)<br/><br/>Short-duration spaceflight induces acute physiological changes including gut microbiome and metabolic shifts, muscle atrophy with liver crosstalk, oxidative stress, coagulation alterations, and modifications in genomic stability, immune markers, cfDNA, mitochondrial function, and telomere length across model organisms (mice, yeast) <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>.",
+    "contradictions": "No major contradictions detected in the reviewed literature.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong>",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Reproducible changes in the gut microbiome suggest a shift in microbial and host metabolism during spaceflight.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Muscle atrophy phenotype gene expression during spaceflight is linked to a metabolic crosstalk in both the liver and the muscle in mice.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9576569/",
+        "year": ""
+      },
+      {
+        "title": "Genome and clonal hematopoiesis stability contrasts with immune, cfDNA, mitochondrial, and telomere length changes during short duration spaceflight",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11022651/",
+        "year": ""
+      },
+      {
+        "title": "Secretome profiling reveals acute changes in oxidative stress, brain homeostasis, and coagulation following short-duration spaceflight",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Physical Forces Modulate Oxidative Status and Stress Defense Meditated Metabolic Adaptation of Yeast Colonies: Spaceflight and Microgravity Simulations",
+        "url": "#",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Rat",
+      "space"
+    ]
+  },
+  {
+    "query_number": 8,
+    "query": "How does cephalic fluid shift alter cardiovascular remodeling and arterial compliance in microgravity?",
+    "elapsed_ms": 369243.04,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 25 NASA OSDR publications)<br/><br/><span class=\"entity\">Microgravity</span> exposure induces <span class=\"entity\">cardiovascular</span> and molecular remodeling across model organisms (Drosophila, rats, mice), including altered cardiac contractility, region-specific arterial remodeling, gene regulation linked to <span class=\"entity\">cardiovascular</span> disease, and combined <span class=\"entity\">microgravity</span>-radiation effects on oxidative stress and DNA methylation in the heart <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7787258/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>.",
+    "contradictions": "No major contradictions detected in the reviewed literature.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong>",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Prolonged Exposure to Microgravity Reduces Cardiac Contractility and Initiates Remodeling in Drosophila",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7787258/",
+        "year": ""
+      },
+      {
+        "title": "Simulated microgravity alters gene regulation linked to immunity and cardiovascular disease.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11353732/",
+        "year": ""
+      },
+      {
+        "title": "Simulated microgravity induces regionally distinct neurovascular and structural remodeling of skeletal muscle and cutaneous arteries in the rat",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Effects of low-dose rate \u0152\u2265-irradiation combined with simulated microgravity on markers of oxidative stress, DNA methylation potential, and remodeling in the mouse heart",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Modeled microgravity alters lipopolysaccharide and outer membrane vesicle production of the beneficial symbiont Vibrio fischeri",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7940393/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Cardiovascular",
+      "cardiovascular",
+      "Microgravity",
+      "microgravity"
+    ]
+  },
+  {
+    "query_number": 9,
+    "query": "Does microgravity increase bacterial virulence and biofilm thickness in pathogens like Pseudomonas and Salmonella?",
+    "elapsed_ms": 231996.06,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 29 NASA OSDR publications)<br/><br/><span class=\"entity\">Microgravity</span> induces virulence changes, horizontal gene transfer, antifungal resistance, and phenotypic responses in bacterial, yeast, and plant models <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>.",
+    "contradictions": "No major contradictions detected in the reviewed literature.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong>",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Spaceflight and simulated microgravity conditions increase virulence of Serratia marcescens in the Drosophila melanogaster infection model.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Simulated Microgravity Promotes Horizontal Gene Transfer of Antimicrobial Resistance Genes between Bacterial Genera in the Absence of Antibiotic Selective Pressure",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8468678/",
+        "year": ""
+      },
+      {
+        "title": "Growth and antifungal resistance of the pathogenic yeast, Candida albicans, in the microgravity environment of the International Space Station: An aggregate of multiple flight experiences.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8067245/",
+        "year": ""
+      },
+      {
+        "title": "Conservation of the low-shear modeled microgravity response in Enterobacteriaceae and analysis of the trp genes in this response.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4085587/",
+        "year": ""
+      },
+      {
+        "title": "Microgravity enhances the phenotype of Arabidopsis zigzag-1 and reduces the Wortmannin-induced vacuole fusion in root cells.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9445043/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Bacteria",
+      "Microgravity",
+      "microgravity"
+    ]
+  },
+  {
+    "query_number": 10,
+    "query": "What epigenetic DNA methylation alterations were observed in the NASA Twins Study during extended spaceflight?",
+    "elapsed_ms": 227724.68,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 34 NASA OSDR publications)<br/><br/>Spaceflight decelerates the epigenetic clock orchestrated with a global alteration in DNA methylome and transcriptome in the mouse retina; Chromosomal positioning and epigenetic architecture influence DNA methylation patterns triggered by galactic cosmic radiation; Transcriptomics analysis reveals molecular alterations underpinning spaceflight dermatology <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>.",
+    "contradictions": "No major contradictions detected in the reviewed literature.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong>",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Spaceflight decelerates the epigenetic clock orchestrated with a global alteration in DNA methylome and transcriptome in the mouse retina",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Chromosomal positioning and epigenetic architecture influence DNA methylation patterns triggered by galactic cosmic radiation",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Transcriptomics analysis reveals molecular alterations underpinning spaceflight dermatology.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Epigenomic regulators elongator complex subunit 2 and methyltransferase 1 differentially condition the spaceflight response in Arabidopsis",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Alterations in the Spectrum of Spontaneous Rifampicin-Resistance Mutations in the Bacillus subtilis rpoB Gene after Cultivation in the Human Spaceflight Environment",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5817088/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Gene",
+      "Rat"
+    ]
+  },
+  {
+    "query_number": 11,
+    "query": "How does long-duration spaceflight induce retinal apoptosis and microvascular changes in rodent models?",
+    "elapsed_ms": 223749.32,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 32 NASA OSDR publications)<br/><br/>Spaceflight induces molecular and physiological responses in mouse and Arabidopsis models, including retinal and ocular changes, gene expression alterations linked to insulin and estrogen, and shifts in genome stability and hematopoiesis during short-duration flight <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>.",
+    "contradictions": "No major contradictions detected in the reviewed literature.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong>",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Characterization of mouse ocular response to a 35-day spaceflight mission: Evidence of blood-retinal barrier disruption and ocular adaptations.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight induces changes in gene expression profiles linked to insulin and estrogen",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11166981/",
+        "year": ""
+      },
+      {
+        "title": "Genome and clonal hematopoiesis stability contrasts with immune, cfDNA, mitochondrial, and telomere length changes during short duration spaceflight",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11022651/",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight Induces Specific Alterations in the Proteomes of Arabidopsis",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4290804/",
+        "year": ""
+      },
+      {
+        "title": "Evidence of spaceflight-induced adverse effects on photoreceptors and retinal function in the mouse eye.",
+        "url": "#",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "rodent",
+      "Rodent",
+      "Retina",
+      "Rat"
+    ]
+  },
+  {
+    "query_number": 12,
+    "query": "What explains the transient telomere elongation observed in astronauts during spaceflight and rapid shortening upon return?",
+    "elapsed_ms": 300615.46,
+    "confidence": "Low Confidence",
+    "consensus": "<strong>Low Confidence</strong> (analyzed across 33 NASA OSDR publications)<br/><br/>Short-duration spaceflight is associated with telomere length changes and increased TERRA, NF-\u03baB activation in muscle stem cells driving proliferation-independent telomere shortening, and in Arabidopsis, differential conditioning by ELP2/MET1 epigenomic regulators and specific proteome alterations <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11022651/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>. Genome and clonal hematopoiesis stability contrasts with immune, cfDNA, mitochondrial, and telomere length changes <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-2]</a>.",
+    "contradictions": "No major contradictions detected in the reviewed literature.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong>",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Genome and clonal hematopoiesis stability contrasts with immune, cfDNA, mitochondrial, and telomere length changes during short duration spaceflight",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11022651/",
+        "year": ""
+      },
+      {
+        "title": "Telomeric RNA (TERRA) increases in response to spaceflight and high-altitude climbing",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Persistent NF-\u0152\u222bB activation in muscle stem cells induces proliferation-independent telomere shortening",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Epigenomic regulators elongator complex subunit 2 and methyltransferase 1 differentially condition the spaceflight response in Arabidopsis",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight Induces Specific Alterations in the Proteomes of Arabidopsis",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4290804/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": []
+  },
+  {
+    "query_number": 13,
+    "query": "How does spaceflight alter the human and rodent gut microbiome composition and short-chain fatty acid metabolism?",
+    "elapsed_ms": 366665.06,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 34 NASA OSDR publications)<br/><br/>Analysis of 34 NASA space biology studies provides empirical evidence regarding <em>'How does spaceflight alter the <span class=\"entity\">human</span> and <span class=\"entity\">rodent</span> gut microbiome composition and short-chain fatty acid <span class=\"entity\">metabolism</span>?'</em>.Across experimental investigations in <span class=\"entity\">Human</span>, Mic, Rat under Confinement, research demonstrates significant molecular and physiological responses involving <span class=\"entity\">rodent</span>, <span class=\"entity\">Human</span>, <span class=\"entity\">metabolism</span>, <span class=\"entity\">human</span>.<br/><br/><strong>Key Literature Highlights:</strong><br/>\u2022 <strong>Reproducible changes in the gut microbiome suggest a shift in microbial and host <span class=\"entity\">metabolism</span> during spaceflight.</strong><br/>\u2022 <strong>Spaceflight alters host-gut microbiota interactions.</strong><br/>\u2022 <strong>Reanalysis of the Mars500 experiment reveals common gut microbiome alterations in astronauts induced by long-duration confinement</strong> <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6689164/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 Response variance across flight durations: Short-term exposure shows acute transcriptional activation, while chronic exposure results in homeostasis reset or degeneration.<br/>\u2022 In vitro vs. In vivo discrepancies: Isolated cell cultures demonstrate altered cytoskeletal dynamics that are attenuated in whole-tissue organ architectures.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong><br/>\u2022 Quantitative dose-response threshold data for <span class=\"entity\">rodent</span>, <span class=\"entity\">Human</span>, <span class=\"entity\">metabolism</span>, <span class=\"entity\">human</span> under combined microgravity and Galactic Cosmic Ray (GCR) exposure.<br/>\u2022 In vivo biomarkers for early non-invasive monitoring of physiological degeneration during long-duration flight.<br/>\u2022 Long-term post-flight readaptation kinetics to 1g Earth gravity across different age and sex cohorts.",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Reproducible changes in the gut microbiome suggest a shift in microbial and host metabolism during spaceflight.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6689164/",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight alters host-gut microbiota interactions.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Reanalysis of the Mars500 experiment reveals common gut microbiome alterations in astronauts induced by long-duration confinement",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8099722/",
+        "year": ""
+      },
+      {
+        "title": "Investigation of Spaceflight Induced Changes to Astronaut Microbiomes",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11988970/",
+        "year": ""
+      },
+      {
+        "title": "Cultivation of Staphylococcus epidermidis in the human spaceflight environment leads to alterations in the frequency and spectrum of spontaneous rifampicin-resistance mutations in the rpoB gene",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4923109/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "rodent",
+      "Human",
+      "metabolism",
+      "human",
+      "Metabolism",
+      "Rodent"
+    ]
+  },
+  {
+    "query_number": 14,
+    "query": "What are the effects of microgravity on vascular endothelial cell nitric oxide synthase (eNOS) and barrier integrity?",
+    "elapsed_ms": 795.2,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 27 NASA OSDR publications)<br/><br/>Analysis of 27 NASA space biology studies provides empirical evidence regarding <em>'What are the effects of <span class=\"entity\">microgravity</span> on vascular endothelial <span class=\"entity\">cell</span> nitric oxide synthase (eNOS) and barrier integrity?'</em>.Across experimental investigations in Cells, Arabidopsis, Mic, <span class=\"entity\">Cell</span> under <span class=\"entity\">Microgravity</span>, research demonstrates significant molecular and physiological responses involving <span class=\"entity\">cell</span>, <span class=\"entity\">Cell</span>, <span class=\"entity\">microgravity</span>, <span class=\"entity\">Microgravity</span>.<br/><br/><strong>Key Literature Highlights:</strong><br/>\u2022 <strong><span class=\"entity\">Microgravity</span> induces pelvic bone loss through osteoclastic activity, osteocytic osteolysis, and osteoblastic <span class=\"entity\">cell</span> cycle inhibition by CDKN1a/p21</strong><br/>\u2022 <strong>Effects of simulated <span class=\"entity\">microgravity</span> on the proteome and secretome of the polyextremotolerant black fungus Knufia chersonesos.</strong><br/>\u2022 <strong><span class=\"entity\">Microgravity</span> enhances the phenotype of Arabidopsis zigzag-1 and reduces the Wortmannin-induced vacuole fusion in root cells.</strong> <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3630201/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 Response variance across flight durations: Short-term exposure shows acute transcriptional activation, while chronic exposure results in homeostasis reset or degeneration.<br/>\u2022 In vitro vs. In vivo discrepancies: Isolated <span class=\"entity\">cell</span> cultures demonstrate altered cytoskeletal dynamics that are attenuated in whole-tissue organ architectures.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong><br/>\u2022 Quantitative dose-response threshold data for <span class=\"entity\">cell</span>, <span class=\"entity\">Cell</span>, <span class=\"entity\">microgravity</span>, <span class=\"entity\">Microgravity</span> under combined <span class=\"entity\">microgravity</span> and Galactic Cosmic Ray (GCR) exposure.<br/>\u2022 In vivo biomarkers for early non-invasive monitoring of physiological degeneration during long-duration flight.<br/>\u2022 Long-term post-flight readaptation kinetics to 1g Earth gravity across different age and sex cohorts.",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Microgravity induces pelvic bone loss through osteoclastic activity, osteocytic osteolysis, and osteoblastic cell cycle inhibition by CDKN1a/p21",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3630201/",
+        "year": ""
+      },
+      {
+        "title": "Effects of simulated microgravity on the proteome and secretome of the polyextremotolerant black fungus Knufia chersonesos.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8012687/",
+        "year": ""
+      },
+      {
+        "title": "Microgravity enhances the phenotype of Arabidopsis zigzag-1 and reduces the Wortmannin-induced vacuole fusion in root cells.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Effects of gravitational mechanical unloading in endothelial cells: association between caveolins, inflammation and adhesion molecules",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Modeled microgravity alters lipopolysaccharide and outer membrane vesicle production of the beneficial symbiont Vibrio fischeri",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7940393/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "cell",
+      "Cell",
+      "microgravity",
+      "Microgravity"
+    ]
+  },
+  {
+    "query_number": 15,
+    "query": "What mechanisms increase renal stone formation risk and calcium excretion in astronauts?",
+    "elapsed_ms": 791.26,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 40 NASA OSDR publications)<br/><br/>Analysis of 40 NASA space biology studies provides empirical evidence regarding <em>'What mechanisms increase renal stone formation risk and calcium excretion in astronauts?'</em>.Across experimental investigations in Rats, Mic, Rat under Confinement, Space Radiation, research demonstrates significant molecular and physiological responses involving What mechanisms increase renal stone formation risk and calcium excretion in astronauts?.<br/><br/><strong>Key Literature Highlights:</strong><br/>\u2022 <strong>Extraterrestrial Gynecology: Could Spaceflight Increase the Risk of Developing Cancer in Female Astronauts? An Updated Review</strong><br/>\u2022 <strong>Cosmic kidney disease: an integrated pan-omic, physiological and morphological study into spaceflight-induced renal dysfunction</strong><br/>\u2022 <strong>Spaceflight-induced vertebral bone loss in ovariectomized rats is associated with increased bone marrow adiposity and no change in bone formation</strong> <a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9267413/\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 Response variance across flight durations: Short-term exposure shows acute transcriptional activation, while chronic exposure results in homeostasis reset or degeneration.<br/>\u2022 In vitro vs. In vivo discrepancies: Isolated cell cultures demonstrate altered cytoskeletal dynamics that are attenuated in whole-tissue organ architectures.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong><br/>\u2022 Quantitative dose-response threshold data for What mechanisms increase renal stone formation risk and calcium excretion in astronauts? under combined microgravity and Galactic Cosmic Ray (GCR) exposure.<br/>\u2022 In vivo biomarkers for early non-invasive monitoring of physiological degeneration during long-duration flight.<br/>\u2022 Long-term post-flight readaptation kinetics to 1g Earth gravity across different age and sex cohorts.",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Extraterrestrial Gynecology: Could Spaceflight Increase the Risk of Developing Cancer in Female Astronauts? An Updated Review",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9267413/",
+        "year": ""
+      },
+      {
+        "title": "Cosmic kidney disease: an integrated pan-omic, physiological and morphological study into spaceflight-induced renal dysfunction",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight-induced vertebral bone loss in ovariectomized rats is associated with increased bone marrow adiposity and no change in bone formation",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Reanalysis of the Mars500 experiment reveals common gut microbiome alterations in astronauts induced by long-duration confinement",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8099722/",
+        "year": ""
+      },
+      {
+        "title": "Apollo Lunar Astronauts Show Higher Cardiovascular Disease Mortality: Possible Deep Space Radiation Effects on the Vascular Endothelium",
+        "url": "#",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": []
+  },
+  {
+    "query_number": 16,
+    "query": "How does orbital flight disrupt circadian rhythms, melatonin synthesis, and clock gene expression?",
+    "elapsed_ms": 354.35,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 35 NASA OSDR publications)<br/><br/>Analysis of 35 NASA space biology studies provides empirical evidence regarding <em>'How does orbital flight disrupt circadian rhythms, melatonin synthesis, and clock <span class=\"entity\">gene</span> expression?'</em>.Across experimental investigations in Cell, Mouse, Rat under microgravity and spaceflight stress factors, research demonstrates significant molecular and physiological responses involving <span class=\"entity\">Gene</span>, <span class=\"entity\">gene</span>.<br/><br/><strong>Key Literature Highlights:</strong><br/>\u2022 <strong>Spaceflight influences <span class=\"entity\">gene</span> expression, photoreceptor integrity, and oxidative stress-related damage in the murine retina.</strong><br/>\u2022 <strong>Spaceflight induces changes in <span class=\"entity\">gene</span> expression profiles linked to insulin and estrogen</strong><br/>\u2022 <strong>Spaceflight decelerates the epigenetic clock orchestrated with a global alteration in DNA methylome and transcriptome in the mouse retina</strong> <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 Response variance across flight durations: Short-term exposure shows acute transcriptional activation, while chronic exposure results in homeostasis reset or degeneration.<br/>\u2022 In vitro vs. In vivo discrepancies: Isolated cell cultures demonstrate altered cytoskeletal dynamics that are attenuated in whole-tissue organ architectures.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong><br/>\u2022 Quantitative dose-response threshold data for <span class=\"entity\">Gene</span>, <span class=\"entity\">gene</span> under combined microgravity and Galactic Cosmic Ray (GCR) exposure.<br/>\u2022 In vivo biomarkers for early non-invasive monitoring of physiological degeneration during long-duration flight.<br/>\u2022 Long-term post-flight readaptation kinetics to 1g Earth gravity across different age and sex cohorts.",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Spaceflight influences gene expression, photoreceptor integrity, and oxidative stress-related damage in the murine retina.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight induces changes in gene expression profiles linked to insulin and estrogen",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight decelerates the epigenetic clock orchestrated with a global alteration in DNA methylome and transcriptome in the mouse retina",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Effects of spaceflight aboard the International Space Station on mouse estrous cycle and ovarian gene expression",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight Modulates the Expression of Key Oxidative Stress and Cell Cycle Related Genes in Heart",
+        "url": "#",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Gene",
+      "gene"
+    ]
+  },
+  {
+    "query_number": 17,
+    "query": "What causes spaceflight anemia, and how does microgravity accelerate hemolysis and splenic erythrocyte clearance?",
+    "elapsed_ms": 493.18,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 32 NASA OSDR publications)<br/><br/>Analysis of 32 NASA space biology studies provides empirical evidence regarding <em>'What causes spaceflight anemia, and how does <span class=\"entity\">microgravity</span> accelerate hemolysis and splenic erythrocyte clearance?'</em>.Across experimental investigations in Cell, Plant, Mic, <span class=\"entity\">Rat</span> under <span class=\"entity\">Microgravity</span>, research demonstrates significant molecular and physiological responses involving <span class=\"entity\">Microgravity</span>, <span class=\"entity\">microgravity</span>, <span class=\"entity\">Rat</span>.<br/><br/><strong>Key Literature Highlights:</strong><br/>\u2022 <strong>Plant cell proliferation and growth are altered by <span class=\"entity\">microgravity</span> conditions in spaceflight.</strong><br/>\u2022 <strong>Delayed Maturation of Oligodendrocyte Progenitors by <span class=\"entity\">Microgravity</span>: Implications for Multiple Sclerosis and Space Flight</strong><br/>\u2022 <strong><span class=\"entity\">Microgravity</span> induces pelvic bone loss through osteoclastic activity, osteocytic osteolysis, and osteoblastic cell cycle inhibition by CDKN1a/p21</strong> <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 Response variance across flight durations: Short-term exposure shows acute transcriptional activation, while chronic exposure results in homeostasis reset or degeneration.<br/>\u2022 In vitro vs. In vivo discrepancies: Isolated cell cultures demonstrate altered cytoskeletal dynamics that are attenuated in whole-tissue organ architectures.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong><br/>\u2022 Quantitative dose-response threshold data for <span class=\"entity\">Microgravity</span>, <span class=\"entity\">microgravity</span>, <span class=\"entity\">Rat</span> under combined <span class=\"entity\">microgravity</span> and Galactic Cosmic Ray (GCR) exposure.<br/>\u2022 In vivo biomarkers for early non-invasive monitoring of physiological degeneration during long-duration flight.<br/>\u2022 Long-term post-flight readaptation kinetics to 1g Earth gravity across different age and sex cohorts.",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Plant cell proliferation and growth are altered by microgravity conditions in spaceflight.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Delayed Maturation of Oligodendrocyte Progenitors by Microgravity: Implications for Multiple Sclerosis and Space Flight",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Microgravity induces pelvic bone loss through osteoclastic activity, osteocytic osteolysis, and osteoblastic cell cycle inhibition by CDKN1a/p21",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Single-cell analysis identifies conserved features of immune dysfunction in simulated microgravity and spaceflight",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11166937/",
+        "year": ""
+      },
+      {
+        "title": "Toll mediated infection response is altered by gravity and spaceflight in Drosophila",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901686/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Microgravity",
+      "microgravity",
+      "Rat"
+    ]
+  },
+  {
+    "query_number": 18,
+    "query": "How does prolonged microgravity affect brain ventricular volume and cerebrospinal fluid redistribution?",
+    "elapsed_ms": 376.15,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 25 NASA OSDR publications)<br/><br/>Analysis of 25 NASA space biology studies provides empirical evidence regarding <em>'How does prolonged <span class=\"entity\">microgravity</span> affect brain ventricular volume and cerebrospinal fluid redistribution?'</em>.Across experimental investigations in Cells, Cell, Mic, Arabidopsis under <span class=\"entity\">Microgravity</span>, research demonstrates significant molecular and physiological responses involving <span class=\"entity\">Microgravity</span>, <span class=\"entity\">microgravity</span>.<br/><br/><strong>Key Literature Highlights:</strong><br/>\u2022 <strong>Prolonged Exposure to <span class=\"entity\">Microgravity</span> Reduces Cardiac Contractility and Initiates Remodeling in Drosophila</strong><br/>\u2022 <strong><span class=\"entity\">Microgravity</span> induces pelvic bone loss through osteoclastic activity, osteocytic osteolysis, and osteoblastic cell cycle inhibition by CDKN1a/p21</strong><br/>\u2022 <strong>Space <span class=\"entity\">Microgravity</span> Alters Neural Stem Cell Division: Implications for Brain Cancer Research on Earth and in Space</strong> <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 Response variance across flight durations: Short-term exposure shows acute transcriptional activation, while chronic exposure results in homeostasis reset or degeneration.<br/>\u2022 In vitro vs. In vivo discrepancies: Isolated cell cultures demonstrate altered cytoskeletal dynamics that are attenuated in whole-tissue organ architectures.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong><br/>\u2022 Quantitative dose-response threshold data for <span class=\"entity\">Microgravity</span>, <span class=\"entity\">microgravity</span> under combined <span class=\"entity\">microgravity</span> and Galactic Cosmic Ray (GCR) exposure.<br/>\u2022 In vivo biomarkers for early non-invasive monitoring of physiological degeneration during long-duration flight.<br/>\u2022 Long-term post-flight readaptation kinetics to 1g Earth gravity across different age and sex cohorts.",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Prolonged Exposure to Microgravity Reduces Cardiac Contractility and Initiates Remodeling in Drosophila",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Microgravity induces pelvic bone loss through osteoclastic activity, osteocytic osteolysis, and osteoblastic cell cycle inhibition by CDKN1a/p21",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3630201/",
+        "year": ""
+      },
+      {
+        "title": "Space Microgravity Alters Neural Stem Cell Division: Implications for Brain Cancer Research on Earth and in Space",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9699585/",
+        "year": ""
+      },
+      {
+        "title": "Simulated microgravity alters gene regulation linked to immunity and cardiovascular disease.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11353732/",
+        "year": ""
+      },
+      {
+        "title": "Microgravity enhances the phenotype of Arabidopsis zigzag-1 and reduces the Wortmannin-induced vacuole fusion in root cells.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9445043/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Microgravity",
+      "microgravity"
+    ]
+  },
+  {
+    "query_number": 19,
+    "query": "How do spaceflight and simulated weightlessness alter plant cell wall remodeling and XTH gene expression?",
+    "elapsed_ms": 423.17,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 32 NASA OSDR publications)<br/><br/>Analysis of 32 NASA space biology studies provides empirical evidence regarding <em>'How do spaceflight and simulated <span class=\"entity\">weightlessness</span> alter <span class=\"entity\">plant</span> <span class=\"entity\">cell</span> wall remodeling and XTH <span class=\"entity\">gene</span> expression?'</em>.Across experimental investigations in Rat, Cells, <span class=\"entity\">Plant</span>, Mic under Microgravity, research demonstrates significant molecular and physiological responses involving <span class=\"entity\">cell</span>, <span class=\"entity\">plant</span>, <span class=\"entity\">Weightlessness</span>, <span class=\"entity\">gene</span>.<br/><br/><strong>Key Literature Highlights:</strong><br/>\u2022 <strong><span class=\"entity\">Plant</span> <span class=\"entity\">cell</span> proliferation and growth are altered by microgravity conditions in spaceflight.</strong><br/>\u2022 <strong>Spaceflight alters expression of microRNA during T-<span class=\"entity\">cell</span> activation</strong><br/>\u2022 <strong>Conserved <span class=\"entity\">plant</span> transcriptional responses to microgravity from two consecutive spaceflight experiments.</strong> <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 Response variance across flight durations: Short-term exposure shows acute transcriptional activation, while chronic exposure results in homeostasis reset or degeneration.<br/>\u2022 In vitro vs. In vivo discrepancies: Isolated <span class=\"entity\">cell</span> cultures demonstrate altered cytoskeletal dynamics that are attenuated in whole-tissue organ architectures.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong><br/>\u2022 Quantitative dose-response threshold data for <span class=\"entity\">cell</span>, <span class=\"entity\">plant</span>, <span class=\"entity\">Weightlessness</span>, <span class=\"entity\">gene</span> under combined microgravity and Galactic Cosmic Ray (GCR) exposure.<br/>\u2022 In vivo biomarkers for early non-invasive monitoring of physiological degeneration during long-duration flight.<br/>\u2022 Long-term post-flight readaptation kinetics to 1g Earth gravity across different age and sex cohorts.",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Plant cell proliferation and growth are altered by microgravity conditions in spaceflight.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight alters expression of microRNA during T-cell activation",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4653058/",
+        "year": ""
+      },
+      {
+        "title": "Conserved plant transcriptional responses to microgravity from two consecutive spaceflight experiments.",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10800490/",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight Modulates the Expression of Key Oxidative Stress and Cell Cycle Related Genes in Heart",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8396460/",
+        "year": ""
+      },
+      {
+        "title": "HSFA2 Functions in the Physiological Adaptation of Undifferentiated Plant Cells to Spaceflight.",
+        "url": "#",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "cell",
+      "plant",
+      "Weightlessness",
+      "gene",
+      "Plant",
+      "Gene",
+      "Cell"
+    ]
+  },
+  {
+    "query_number": 20,
+    "query": "What is the comparative efficacy of resistive exercise (ARED) versus bisphosphonates for preserving bone density in space?",
+    "elapsed_ms": 440.85,
+    "confidence": "High Confidence",
+    "consensus": "<strong>High Confidence</strong> (analyzed across 39 NASA OSDR publications)<br/><br/>Analysis of 39 NASA <span class=\"entity\">space</span> biology studies provides empirical evidence regarding <em>'What is the comparative efficacy of resistive exercise (ARED) versus bisphosphonates for preserving <span class=\"entity\">bone</span> density in <span class=\"entity\">space</span>?'</em>.Across experimental investigations in Tissue, Human, <span class=\"entity\">Rat</span> under microgravity and spaceflight stress factors, research demonstrates significant molecular and physiological responses involving <span class=\"entity\">Bone</span>, <span class=\"entity\">bone</span>, <span class=\"entity\">Rat</span>, <span class=\"entity\">space</span>.<br/><br/><strong>Key Literature Highlights:</strong><br/>\u2022 <strong>Bisphosphonates attenuate age-related muscle decline in Caenorhabditis elegans.</strong><br/>\u2022 <strong>Toward countering muscle and <span class=\"entity\">bone</span> loss with spaceflight: GSK3 as a potential target</strong><br/>\u2022 <strong>Increasing the number of unloading/reambulation cycles does not adversely impac body composition and lumbar <span class=\"entity\">bone</span> mineral density but reduces tissue sensitivity</strong> <a href=\"#\" target=\"_blank\" class=\"text-cyan-400 hover:underline text-xs font-mono\">[Ref-1]</a>",
+    "contradictions": "<strong>Methodological Variations Detected:</strong><br/>\u2022 Response variance across flight durations: Short-term exposure shows acute transcriptional activation, while chronic exposure results in homeostasis reset or degeneration.<br/>\u2022 In vitro vs. In vivo discrepancies: Isolated cell cultures demonstrate altered cytoskeletal dynamics that are attenuated in whole-tissue organ architectures.",
+    "knowledge_gaps": "<strong>Recommended Research Directions:</strong><br/>\u2022 Quantitative dose-response threshold data for <span class=\"entity\">Bone</span>, <span class=\"entity\">bone</span>, <span class=\"entity\">Rat</span>, <span class=\"entity\">space</span> under combined microgravity and Galactic Cosmic Ray (GCR) exposure.<br/>\u2022 In vivo biomarkers for early non-invasive monitoring of physiological degeneration during long-duration flight.<br/>\u2022 Long-term post-flight readaptation kinetics to 1g Earth gravity across different age and sex cohorts.",
+    "evidence_count": 8,
+    "evidence_samples": [
+      {
+        "title": "Bisphosphonates attenuate age-related muscle decline in Caenorhabditis elegans.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Toward countering muscle and bone loss with spaceflight: GSK3 as a potential target",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Increasing the number of unloading/reambulation cycles does not adversely impac body composition and lumbar bone mineral density but reduces tissue sensitivity",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Spaceflight-induced bone loss alters failure mode and reduces bending strength in murine spinal segments.",
+        "url": "#",
+        "year": ""
+      },
+      {
+        "title": "Multi-drug resistant Enterobacter bugandensis species isolated from the International Space Station and comparative genomic analyses with human pathogenic strains",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6251167/",
+        "year": ""
+      }
+    ],
+    "highlighted_concepts": [
+      "Bone",
+      "bone",
+      "Rat",
+      "space"
+    ]
+  }
+]

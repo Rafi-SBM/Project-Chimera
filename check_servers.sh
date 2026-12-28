@@ -19,7 +19,10 @@ fi
 echo ""
 
 # Check Frontend
-if lsof -ti:5174 > /dev/null 2>&1; then
+if lsof -ti:3000 > /dev/null 2>&1; then
+    echo "✅ Frontend is running on http://localhost:3000"
+    echo "   └─ Open this URL in your browser!"
+elif lsof -ti:5174 > /dev/null 2>&1; then
     echo "✅ Frontend is running on http://localhost:5174"
     echo "   └─ Open this URL in your browser!"
 elif lsof -ti:5173 > /dev/null 2>&1; then
@@ -33,6 +36,6 @@ echo ""
 echo "======================================"
 echo "📝 To access the application:"
 echo "   1. Open your browser (Chrome/Firefox recommended)"
-echo "   2. Navigate to http://localhost:5174/"
+echo "   2. Navigate to http://localhost:3000/ (or http://localhost:5174/ if on Vite)"
 echo "   3. Clear cache if needed (Cmd+Shift+R)"
 echo "======================================"

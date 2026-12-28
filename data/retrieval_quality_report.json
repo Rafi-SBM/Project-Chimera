@@ -1,0 +1,572 @@
+{
+  "measured_at": "2026-12-28T13:23:51.603083+00:00",
+  "scope": "Known-paper retrieval checks using PubMed-verified anchor articles; not an exhaustive relevance or scientific correctness benchmark",
+  "limit": 8,
+  "known_paper_cases": 15,
+  "negative_controls": 3,
+  "anchor_hit_rate": 1.0,
+  "mrr": 1.0,
+  "identity_mismatches": 0,
+  "negative_controls_rejected": 3,
+  "median_uncached_ms": 348.834,
+  "corpus": {
+    "total_publications": 8946,
+    "searchable_publications": 8689,
+    "quarantined_publications": 257,
+    "subjects": [
+      "Arabidopsis",
+      "Bacteria",
+      "Cell",
+      "Cells",
+      "Fungus",
+      "Human",
+      "Humans",
+      "Lettuce",
+      "Mice",
+      "Mouse",
+      "Nematode",
+      "Plant",
+      "Plants",
+      "Rat",
+      "Rats",
+      "Rodent",
+      "Rodents",
+      "Tissue",
+      "Tissues",
+      "Wheat",
+      "Yeast"
+    ],
+    "stressors": [
+      "Cold",
+      "Confinement",
+      "Cosmic Ray",
+      "Cosmic Rays",
+      "Heat",
+      "Hypoxia",
+      "Isolation",
+      "Microgravity",
+      "Solar Particle",
+      "Solar Particles",
+      "Space Radiation",
+      "Temperature",
+      "Weightlessness"
+    ],
+    "year_range": "1958-2026",
+    "indexed_keywords": 34529,
+    "bm25_enabled": true,
+    "bm25_documents": 8689,
+    "dataset_records": 639,
+    "sparse_ranker": "bm25",
+    "search_ready": true,
+    "semantic_search_enabled": true,
+    "reranking_enabled": true
+  },
+  "cases": [
+    {
+      "id": "bone",
+      "query": "How does microgravity induce pelvic bone loss through osteoclasts and CDKN1a p21 in mice?",
+      "pmids": [
+        "23637819",
+        "32462291",
+        "32787688",
+        "22390930",
+        "20589403",
+        "41565412",
+        "24976243",
+        "27666961"
+      ],
+      "expected_pmids": [
+        "23637819"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 8.434198379516602,
+      "abstained": false,
+      "uncached_ms": 525.914,
+      "timings": {
+        "bm25_ms": 4.047499998705462,
+        "dense_ms": 24.783250002656132,
+        "graph_ms": 59.83324999397155,
+        "fusion_ms": 2.2868329979246482,
+        "rerank_ms": 396.2573750031879
+      }
+    },
+    {
+      "id": "radiation",
+      "query": "Dose and ion dependent oxidative stress response to space-like radiation exposure in the skeletal system",
+      "pmids": [
+        "28994728",
+        "39268222",
+        "29023398",
+        "15624312",
+        "42059871",
+        "29035346",
+        "25800120",
+        "23928451"
+      ],
+      "expected_pmids": [
+        "28994728"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 8.961922645568848,
+      "abstained": false,
+      "uncached_ms": 381.896,
+      "timings": {
+        "bm25_ms": 2.5202499964507297,
+        "dense_ms": 13.948290987173095,
+        "graph_ms": 30.339249991811812,
+        "fusion_ms": 1.2850420025642961,
+        "rerank_ms": 312.2424589964794
+      }
+    },
+    {
+      "id": "plant-trafficking",
+      "query": "How does TNO1 affect salt tolerance and vacuolar trafficking in Arabidopsis?",
+      "pmids": [
+        "21521696",
+        "35972350",
+        "25915922",
+        "25374148",
+        "25403917",
+        "32733502",
+        "20808807",
+        "38499552"
+      ],
+      "expected_pmids": [
+        "21521696"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 7.8106207847595215,
+      "abstained": false,
+      "uncached_ms": 453.397,
+      "timings": {
+        "bm25_ms": 2.402250000159256,
+        "dense_ms": 17.196790999150835,
+        "graph_ms": 13.466542004607618,
+        "fusion_ms": 1.2126660003559664,
+        "rerank_ms": 390.76695799303707
+      }
+    },
+    {
+      "id": "plant-gravity",
+      "query": "TNO1 trans Golgi network protein gravitropism and lateral root emergence",
+      "pmids": [
+        "26617617",
+        "21521696",
+        "32733502",
+        "26941089",
+        "12024228",
+        "11541870"
+      ],
+      "expected_pmids": [
+        "26617617"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 9.857218742370605,
+      "abstained": false,
+      "uncached_ms": 416.926,
+      "timings": {
+        "bm25_ms": 2.4253330047940835,
+        "dense_ms": 16.606499993940815,
+        "graph_ms": 22.778541009756736,
+        "fusion_ms": 0.9887909982353449,
+        "rerank_ms": 345.98574999836273
+      }
+    },
+    {
+      "id": "cardiovascular",
+      "query": "GeneLab space radiation cardiovascular system FYN reactive oxygen species",
+      "pmids": [
+        "30717456",
+        "38631648",
+        "28317013",
+        "16187784",
+        "32775602",
+        "17511301",
+        "41629319",
+        "32718688"
+      ],
+      "expected_pmids": [
+        "30717456"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 7.501655578613281,
+      "abstained": false,
+      "uncached_ms": 394.004,
+      "timings": {
+        "bm25_ms": 2.9190420027589425,
+        "dense_ms": 18.404000002192333,
+        "graph_ms": 39.594125002622604,
+        "fusion_ms": 0.9979159949580207,
+        "rerank_ms": 303.92033301177435
+      }
+    },
+    {
+      "id": "rodent-mission",
+      "query": "How were mice trained and selected for the Bion-M 1 space mission?",
+      "pmids": [
+        "25133741",
+        "34843743",
+        "28554506",
+        "25033610",
+        "26553634",
+        "32047211",
+        "25084757",
+        "22470446"
+      ],
+      "expected_pmids": [
+        "25133741"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 7.602749824523926,
+      "abstained": false,
+      "uncached_ms": 422.041,
+      "timings": {
+        "bm25_ms": 2.730374995735474,
+        "dense_ms": 17.973958994843997,
+        "graph_ms": 29.178291995776817,
+        "fusion_ms": 1.8318750080652535,
+        "rerank_ms": 344.19033300946467
+      }
+    },
+    {
+      "id": "qpcr",
+      "query": "RNA isolation multiplex quantitative real time PCR gene expression validation on the International Space Station",
+      "pmids": [
+        "28877184",
+        "21090239",
+        "26276131",
+        "38442491",
+        "30379894",
+        "33467183",
+        "36830740",
+        "40080486"
+      ],
+      "expected_pmids": [
+        "28877184"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 8.549943923950195,
+      "abstained": false,
+      "uncached_ms": 355.891,
+      "timings": {
+        "bm25_ms": 2.6327499945182353,
+        "dense_ms": 13.639291006256826,
+        "graph_ms": 15.809916003490798,
+        "fusion_ms": 1.3388329971348867,
+        "rerank_ms": 297.0024999958696
+      }
+    },
+    {
+      "id": "collagen",
+      "query": "Ex vivo ionizing radiation collagen structure mechanical properties mouse vertebrae",
+      "pmids": [
+        "31445224",
+        "34761148",
+        "26191778",
+        "30417036",
+        "36121701",
+        "30465120",
+        "32718688",
+        "30601851"
+      ],
+      "expected_pmids": [
+        "31445224"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 9.405619621276855,
+      "abstained": false,
+      "uncached_ms": 352.683,
+      "timings": {
+        "bm25_ms": 1.9535829924279824,
+        "dense_ms": 14.160459002596326,
+        "graph_ms": 24.782125008641742,
+        "fusion_ms": 1.0651250049704686,
+        "rerank_ms": 282.3522079997929
+      }
+    },
+    {
+      "id": "immune",
+      "query": "Immune cfDNA mitochondrial and telomere length changes during short duration spaceflight",
+      "pmids": [
+        "38634106",
+        "41289992",
+        "33242406",
+        "33242411",
+        "30975860",
+        "37714858",
+        "33242416",
+        "16765996"
+      ],
+      "expected_pmids": [
+        "38634106"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 8.765904426574707,
+      "abstained": false,
+      "uncached_ms": 322.729,
+      "timings": {
+        "bm25_ms": 2.2303750010905787,
+        "dense_ms": 13.324582992936485,
+        "graph_ms": 7.643958000699058,
+        "fusion_ms": 0.7459159969585016,
+        "rerank_ms": 278.1223749916535
+      }
+    },
+    {
+      "id": "biofilm",
+      "query": "Does spaceflight promote biofilm formation by Pseudomonas aeruginosa?",
+      "pmids": [
+        "23658630",
+        "37587131",
+        "24192060",
+        "31414557",
+        "30535586",
+        "27185296",
+        "21169425",
+        "30379419"
+      ],
+      "expected_pmids": [
+        "23658630"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 10.494377136230469,
+      "abstained": false,
+      "uncached_ms": 324.609,
+      "timings": {
+        "bm25_ms": 2.092083013849333,
+        "dense_ms": 12.044417002471164,
+        "graph_ms": 2.602084001409821,
+        "fusion_ms": 0.5712910060537979,
+        "rerank_ms": 281.71654099423904
+      }
+    },
+    {
+      "id": "photosynthesis",
+      "query": "Advanced Plant Habitat ISS hardware validation canopy photosynthesis reduced gravity",
+      "pmids": [
+        "32625217",
+        "16160842",
+        "23217113",
+        "41577717",
+        "24433330",
+        "23889757"
+      ],
+      "expected_pmids": [
+        "32625217"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 10.131638526916504,
+      "abstained": false,
+      "uncached_ms": 342.76,
+      "timings": {
+        "bm25_ms": 2.0772080024471506,
+        "dense_ms": 18.37470800091978,
+        "graph_ms": 9.386042002006434,
+        "fusion_ms": 0.9249160066246986,
+        "rerank_ms": 292.0854580006562
+      }
+    },
+    {
+      "id": "muscle",
+      "query": "Mouse muscle atrophy during spaceflight metabolic crosstalk between liver and muscle",
+      "pmids": [
+        "36267920",
+        "28590761",
+        "18445701",
+        "32511780",
+        "31238017",
+        "35940689",
+        "25656502",
+        "15987873"
+      ],
+      "expected_pmids": [
+        "36267920"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 8.779144287109375,
+      "abstained": false,
+      "uncached_ms": 344.985,
+      "timings": {
+        "bm25_ms": 2.6436250045662746,
+        "dense_ms": 9.380667004734278,
+        "graph_ms": 14.992541997344233,
+        "fusion_ms": 1.0392499971203506,
+        "rerank_ms": 285.3957080078544
+      }
+    },
+    {
+      "id": "circadian",
+      "query": "Circadian misalignment sleep and medication use before and during spaceflight",
+      "pmids": [
+        "28725719",
+        "37533816",
+        "27607152",
+        "25127232",
+        "23616693",
+        "38114500",
+        "9125693",
+        "1915692"
+      ],
+      "expected_pmids": [
+        "28725719"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 10.119114875793457,
+      "abstained": false,
+      "uncached_ms": 340.608,
+      "timings": {
+        "bm25_ms": 2.7103339962195605,
+        "dense_ms": 18.806458989274688,
+        "graph_ms": 13.351040994166397,
+        "fusion_ms": 0.568290997762233,
+        "rerank_ms": 282.14999999909196
+      }
+    },
+    {
+      "id": "mitochondria",
+      "query": "Multi-omics mitochondrial stress central biological hub spaceflight impact",
+      "pmids": [
+        "33242417",
+        "42214505",
+        "41735320",
+        "36388986",
+        "38403094",
+        "39546268",
+        "41531387",
+        "42533568"
+      ],
+      "expected_pmids": [
+        "33242417"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 9.245462417602539,
+      "abstained": false,
+      "uncached_ms": 333.273,
+      "timings": {
+        "bm25_ms": 2.2533750016009435,
+        "dense_ms": 10.60562499333173,
+        "graph_ms": 16.829625004902482,
+        "fusion_ms": 0.8278330060420558,
+        "rerank_ms": 276.5825000096811
+      }
+    },
+    {
+      "id": "tardigrade",
+      "query": "TARDIKISS spaceflight antioxidant molecules in dry tardigrades",
+      "pmids": [
+        "25654086",
+        "34556658",
+        "36405058",
+        "42112470",
+        "41668989",
+        "12361786",
+        "12361782",
+        "17571653"
+      ],
+      "expected_pmids": [
+        "25654086"
+      ],
+      "anchor_hit": true,
+      "reciprocal_rank": 1.0,
+      "identity_mismatches": 0,
+      "top_reranker_score": 8.593570709228516,
+      "abstained": false,
+      "uncached_ms": 330.784,
+      "timings": {
+        "bm25_ms": 2.2659999958705157,
+        "dense_ms": 11.432291998062283,
+        "graph_ms": 14.811958011705428,
+        "fusion_ms": 0.6805829907534644,
+        "rerank_ms": 278.15054201346356
+      }
+    },
+    {
+      "id": "recipe",
+      "query": "Give me a chocolate cake recipe with baking temperatures",
+      "pmids": [],
+      "expected_pmids": [],
+      "anchor_hit": null,
+      "reciprocal_rank": 0,
+      "identity_mismatches": 0,
+      "top_reranker_score": -10.98405647277832,
+      "abstained": true,
+      "uncached_ms": 306.236,
+      "timings": {
+        "bm25_ms": 2.0111670019105077,
+        "dense_ms": 8.067707996815443,
+        "graph_ms": 5.3006670059403405,
+        "fusion_ms": 0.8924589928938076,
+        "rerank_ms": 272.15925000200514
+      }
+    },
+    {
+      "id": "football",
+      "query": "Who won yesterday's football match?",
+      "pmids": [],
+      "expected_pmids": [],
+      "anchor_hit": null,
+      "reciprocal_rank": 0,
+      "identity_mismatches": 0,
+      "top_reranker_score": -10.968745231628418,
+      "abstained": true,
+      "uncached_ms": 342.682,
+      "timings": {
+        "bm25_ms": 1.3361250021262094,
+        "dense_ms": 7.268500005011447,
+        "graph_ms": 5.379082998842932,
+        "fusion_ms": 0.753790998714976,
+        "rerank_ms": 308.18337500386406
+      }
+    },
+    {
+      "id": "nonsense",
+      "query": "zxqv plutonium unicorn bookkeeping spreadsheet",
+      "pmids": [],
+      "expected_pmids": [],
+      "anchor_hit": null,
+      "reciprocal_rank": 0,
+      "identity_mismatches": 0,
+      "top_reranker_score": -10.968437194824219,
+      "abstained": true,
+      "uncached_ms": 377.51,
+      "timings": {
+        "bm25_ms": 1.2270409933989868,
+        "dense_ms": 18.266708008013666,
+        "graph_ms": 9.694749998743646,
+        "fusion_ms": 0.5289999971864745,
+        "rerank_ms": 316.1625419888878
+      }
+    }
+  ],
+  "graph_nodes": 53936,
+  "graph_edges": 222465,
+  "graph_communities": 709
+}

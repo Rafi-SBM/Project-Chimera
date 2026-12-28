@@ -1,0 +1,92 @@
+[
+  {
+    "id": "NASA-EVAL-001",
+    "domain": "Skeletal Biology & Microgravity",
+    "question": "How does microgravity induce pelvic bone loss and affect osteoclastic vs osteoblastic activity?",
+    "ground_truth_concepts": ["osteoclasts", "osteoblasts", "CDKN1a/p21", "pelvic bone loss", "microgravity"],
+    "expected_publication_keywords": ["Microgravity induces pelvic bone loss", "CDKN1a/p21", "osteoclastic activity"],
+    "reference_consensus": "Microgravity induces pronounced pelvic bone loss through heightened osteoclastic bone resorption, osteocytic osteolysis, and cell cycle arrest in osteoblasts regulated by CDKN1a/p21 expression.",
+    "expected_confidence": "High Confidence"
+  },
+  {
+    "id": "NASA-EVAL-002",
+    "domain": "Radiation Biology & Skeletal Stress",
+    "question": "What are the dose- and ion-dependent effects of space-like radiation exposure on oxidative stress in the skeletal system?",
+    "ground_truth_concepts": ["oxidative stress", "ionizing radiation", "skeletal system", "heavy ions", "reactive oxygen species"],
+    "expected_publication_keywords": ["Dose- and Ion-Dependent Effects in the Oxidative Stress Response to Space-Like Radiation", "Skeletal System"],
+    "reference_consensus": "Space radiation exposure causes dose- and ion-dependent elevation of reactive oxygen species (ROS) in skeletal tissue, degrading whole-bone mechanical strength and altering collagen matrix integrity.",
+    "expected_confidence": "High Confidence"
+  },
+  {
+    "id": "NASA-EVAL-003",
+    "domain": "Plant Space Biology",
+    "question": "How does Arabidopsis thaliana adapt root skewing, vacuolar trafficking, and SNARE protein expression in microgravity?",
+    "ground_truth_concepts": ["Arabidopsis thaliana", "TNO1", "SNARE", "root skewing", "vacuolar trafficking"],
+    "expected_publication_keywords": ["TNO1", "Arabidopsis thaliana", "root skewing", "vacuolar trafficking"],
+    "reference_consensus": "Arabidopsis thaliana relies on trans-Golgi network proteins like TNO1 and SNARE complexes to modulate cellular trafficking and directional root skewing in altered gravitational fields.",
+    "expected_confidence": "High Confidence"
+  },
+  {
+    "id": "NASA-EVAL-004",
+    "domain": "Stem Cells & Tissue Regeneration",
+    "question": "Does prolonged microgravity reduce the differentiation and regenerative potential of embryonic and adult stem cells?",
+    "ground_truth_concepts": ["stem cells", "differentiation", "tissue regeneration", "pluripotency", "embryonic stem cells"],
+    "expected_publication_keywords": ["Microgravity Reduces the Differentiation and Regenerative Potential of Embryonic Stem Cells", "Stem Cell Health"],
+    "reference_consensus": "Simulated and spaceflight microgravity impairs the differentiation capacity of embryonic and adult stem cells, hindering regenerative potential and tissue remodeling pathways.",
+    "expected_confidence": "High Confidence"
+  },
+  {
+    "id": "NASA-EVAL-005",
+    "domain": "Cardiovascular & GeneLab Omics",
+    "question": "What mechanisms link space radiation to long-term cardiovascular damage through FYN activation and oxidative stress?",
+    "ground_truth_concepts": ["cardiovascular", "FYN kinase", "GeneLab", "reactive oxygen species", "space radiation"],
+    "expected_publication_keywords": ["GeneLab database analyses suggest long-term impact of space radiation on the cardiovascular system", "FYN"],
+    "reference_consensus": "NASA GeneLab omics data reveals that cosmic radiation triggers chronic reactive oxygen species generation, activating FYN kinase cascades that promote vascular inflammation and endothelial dysfunction.",
+    "expected_confidence": "High Confidence"
+  },
+  {
+    "id": "NASA-EVAL-006",
+    "domain": "Rodent Spaceflight Models",
+    "question": "What behavioral, physiological, and genomic adaptations were observed in mice during the Bion-M 1 space mission?",
+    "ground_truth_concepts": ["Bion-M 1", "mice", "rodent models", "spaceflight adaptation", "training"],
+    "expected_publication_keywords": ["Mice in Bion-M 1 space mission", "training and selection"],
+    "reference_consensus": "Mice in the 30-day Bion-M 1 orbital mission exhibited systemic metabolic and muscular remodeling, with pre-flight conditioning playing a vital role in flight payload viability.",
+    "expected_confidence": "High Confidence"
+  },
+  {
+    "id": "NASA-EVAL-007",
+    "domain": "Spaceflight Molecular Diagnostics",
+    "question": "How is quantitative real-time PCR (qPCR) and RNA isolation validated for on-orbit gene expression analysis on the ISS?",
+    "ground_truth_concepts": ["RNA isolation", "RT-PCR", "qPCR", "gene expression", "ISS"],
+    "expected_publication_keywords": ["Microgravity validation of a novel system for RNA isolation and multiplex quantitative real time PCR", "International Space Station"],
+    "reference_consensus": "Novel on-orbit RNA isolation protocols demonstrate that multiplex qPCR can be reliably conducted in microgravity without fluidic bubbles compromising amplification precision.",
+    "expected_confidence": "High Confidence"
+  },
+  {
+    "id": "NASA-EVAL-008",
+    "domain": "Biochemical Collagen Structure",
+    "question": "How does ex vivo ionizing radiation alter collagen cross-linking and mechanical properties of mouse vertebrae?",
+    "ground_truth_concepts": ["ionizing radiation", "collagen", "mouse vertebrae", "mechanical properties", "fracture risk"],
+    "expected_publication_keywords": ["Effects of ex vivo ionizing radiation on collagen structure and whole-bone mechanical properties of mouse vertebrae"],
+    "reference_consensus": "Ex vivo ionizing radiation directly disrupts collagen cross-linking within vertebrae, causing embrittlement and significantly diminishing whole-bone failure loads.",
+    "expected_confidence": "High Confidence"
+  },
+  {
+    "id": "NASA-EVAL-009",
+    "domain": "Immune Dysregulation & Spaceflight",
+    "question": "What molecular and cellular immune dysregulations occur in astronauts during prolonged space missions?",
+    "ground_truth_concepts": ["immune dysregulation", "T-cells", "lymphocytes", "cytokines", "viral reactivation"],
+    "expected_publication_keywords": ["immune", "lymphocyte", "spaceflight", "cellular"],
+    "reference_consensus": "Spaceflight suppresses cell-mediated immunity through decreased T-cell proliferation and altered cytokine signaling, creating vulnerability to latent viral reactivation.",
+    "expected_confidence": "Medium Confidence"
+  },
+  {
+    "id": "NASA-EVAL-010",
+    "domain": "Spaceflight Microbiology & Biofilms",
+    "question": "How do bacterial virulence and biofilm formation dynamics change in spaceflight environments?",
+    "ground_truth_concepts": ["biofilm", "bacteria", "microorganism", "virulence", "antimicrobial resistance"],
+    "expected_publication_keywords": ["bacteria", "microbe", "biofilm", "space flight"],
+    "reference_consensus": "Spaceflight conditions promote thicker, architectural biofilm matrices and can transiently elevate bacterial virulence and resistance to standard sanitization protocols.",
+    "expected_confidence": "Medium Confidence"
+  }
+]

@@ -1,0 +1,199 @@
+{
+  "question": "Which organism was studied in the Bion-M 1 training and selection paper? Answer in one short sentence.",
+  "persona": "Research Scientist",
+  "seconds": 221.353,
+  "cached_answer": false,
+  "roles": [
+    "orchestrator",
+    "nasa_data",
+    "librarian",
+    "cartographer",
+    "analyst",
+    "communicator",
+    "reviewer",
+    "auditor",
+    "orchestrator",
+    "nasa_data",
+    "librarian",
+    "cartographer",
+    "analyst",
+    "communicator",
+    "reviewer",
+    "auditor"
+  ],
+  "expected_no_evidence": false,
+  "source_pmids": [
+    "25133741",
+    "28554506",
+    "11537807"
+  ],
+  "audit": {
+    "grounding_score": 1.0,
+    "is_grounded": true,
+    "needs_correction": false,
+    "reflexion_note": "Every checked claim has a model-selected, exact source quote. This is automated source-support checking, not independent scientific validation.",
+    "audit_status": "PASSED",
+    "claim_checks": [
+      {
+        "claim_id": "C1",
+        "source_id": "S1",
+        "evidence_id": "S1:E7",
+        "quote": "Male C57/BL6 mice group housed in space habitats were flown aboard the Bion-M 1 biosatellite, or remained on ground in the control experiment that replicated environmental and housing conditions in the spacecraft.",
+        "supported": true
+      },
+      {
+        "claim_id": "C2",
+        "source_id": "S1",
+        "evidence_id": "S1:E9",
+        "quote": "Mice training included the co-adaptation in housing groups and mice adaptation to paste food diet.",
+        "supported": true
+      },
+      {
+        "claim_id": "C3",
+        "source_id": "S2",
+        "evidence_id": "S2:E6",
+        "quote": "For the first time, heart rate (HR) and blood pressure (BP) were continuously monitored using implantable telemetry during spaceflight and recovery.",
+        "supported": true
+      }
+    ],
+    "score_basis": "claims_with_valid_source_quotes",
+    "generation_metrics": {
+      "input_tokens": 1540,
+      "cached_input_tokens": 1252,
+      "output_tokens": 229,
+      "model_load_ms": 505.473,
+      "prompt_eval_ms": 2438.817,
+      "generation_ms": 21269.028,
+      "total_ms": 24654.24
+    },
+    "identity_verification": "verified"
+  },
+  "retrieval": {
+    "strategy": "graph_rrf_rerank",
+    "graph_candidates": 32,
+    "reranked_candidates": 20,
+    "reranker_cache_hits": 18,
+    "best_reranker_score": 4.3942975997924805,
+    "minimum_reranker_score": -5.0,
+    "relevance_rejections": 17,
+    "rejection_reason": null,
+    "timings": {
+      "bm25_ms": 925.1935419742949,
+      "dense_ms": 971.8666669796221,
+      "graph_ms": 608.9055000338703,
+      "fusion_ms": 1.1899999808520079,
+      "rerank_ms": 659.4806250068359
+    },
+    "semantic_candidates": 20,
+    "keyword_candidates": 20,
+    "phrase_candidates": 0,
+    "fused_candidates": 60,
+    "returned": 3,
+    "reranking_enabled": true,
+    "matched_entities": [
+      {
+        "id": "mesh_term:D018579",
+        "name": "Patient Selection"
+      },
+      {
+        "id": "mesh_term:D007318",
+        "name": "Inservice Training"
+      },
+      {
+        "id": "mesh_term:D010560",
+        "name": "Personnel Selection"
+      },
+      {
+        "id": "mesh_term:D055070",
+        "name": "Resistance Training"
+      }
+    ],
+    "communities": [
+      {
+        "id": 18,
+        "entities": [
+          "Astronauts",
+          "Aerospace Medicine",
+          "United States",
+          "Equipment Design",
+          "Isolation",
+          "Brain",
+          "United States National Aeronautics and Space Administration",
+          "Confinement"
+        ],
+        "method": "Louvain on publication/entity edges"
+      },
+      {
+        "id": 7,
+        "entities": [
+          "Adult",
+          "Rats",
+          "Weightlessness",
+          "Time Factors",
+          "Humans",
+          "Rats",
+          "Adaptation, Physiological",
+          "Middle Aged"
+        ],
+        "method": "Louvain on publication/entity edges"
+      },
+      {
+        "id": 2,
+        "entities": [
+          "Tissue",
+          "Cells, Cultured",
+          "Tissues",
+          "apoptosis",
+          "Cell Differentiation",
+          "Signal Transduction",
+          "Cell Proliferation",
+          "Cell Line"
+        ],
+        "method": "Louvain on publication/entity edges"
+      }
+    ],
+    "graph_nodes": 53936,
+    "graph_edges": 222465,
+    "community_count": 709,
+    "method": "two-hop graph expansion + Louvain community retrieval",
+    "identity_counts": {
+      "verified": 3
+    }
+  },
+  "persona_synthesis": {
+    "status": "generated",
+    "objective": "Prioritize study design, organisms, exposure conditions, biological mechanisms, conflicting evidence, and experiments needed to resolve uncertainty. Retain relevant scientific terminology.",
+    "origin": "analyst"
+  },
+  "generation_metrics": {
+    "analyst": {
+      "input_tokens": 2477,
+      "cached_input_tokens": 565,
+      "output_tokens": 182,
+      "model_load_ms": 62.43,
+      "prompt_eval_ms": 14463.896,
+      "generation_ms": 27692.489,
+      "total_ms": 45391.703
+    },
+    "reviewer": {
+      "input_tokens": 1797,
+      "cached_input_tokens": 1250,
+      "output_tokens": 261,
+      "model_load_ms": 524.889,
+      "prompt_eval_ms": 9281.318,
+      "generation_ms": 32178.039,
+      "total_ms": 49713.849
+    },
+    "auditor": {
+      "input_tokens": 1540,
+      "cached_input_tokens": 1252,
+      "output_tokens": 229,
+      "model_load_ms": 505.473,
+      "prompt_eval_ms": 2438.817,
+      "generation_ms": 21269.028,
+      "total_ms": 24654.24
+    }
+  },
+  "errors": [],
+  "passed": true
+}
